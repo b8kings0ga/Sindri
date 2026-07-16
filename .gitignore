@@ -1,0 +1,24 @@
+node_modules/
+__pycache__/
+.pytest_cache/
+*.log
+.DS_Store
+.env*
+
+# Module-local build and runtime state
+modules/*/.next/
+modules/*/.vinext/
+modules/*/dist/
+modules/*/.wrangler/
+modules/*/.venv/
+modules/*/.agentcad/
+modules/*/outputs/
+modules/*/work/
+modules/*/runtime/
+modules/*/artifacts/
+modules/*/cad/.agentcad/
+modules/*/cad/v*_*/
+products/*/artifacts/
+
+# Local credentials never belong in the repository.
+*.pem

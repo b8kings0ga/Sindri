@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schemas/module.schema.json",
+  "id": "manufacturing.3d-printing",
+  "name": "3D Printing",
+  "version": "0.1.0",
+  "description": "Generate, validate, inspect and human-approve printable 3D products.",
+  "inputs": [
+    "product.prompt",
+    "product.dimensions",
+    "product.material_constraints",
+    "product.fit_tolerances",
+    "manufacturing.printer_profile"
+  ],
+  "artifacts": [
+    "cad.step",
+    "mesh.stl",
+    "preview.glb",
+    "print.3mf",
+    "print.gcode_3mf",
+    "validation.geometry",
+    "validation.slice"
+  ],
+  "commands": {
+    "develop": {
+      "argv": ["npm", "run", "local"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "publish": {
+      "argv": ["npm", "run", "cad:publish", "--"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "test": {
+      "argv": ["npm", "test"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "print-status": {
+      "argv": ["npm", "run", "print:status", "--"],
+      "cwd": ".",
+      "effect": "read"
+    },
+    "print-prepare": {
+      "argv": ["npm", "run", "print:prepare", "--"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "print-approve": {
+      "argv": ["npm", "run", "print:approve", "--"],
+      "cwd": ".",
+      "effect": "physical"
+    }
+  },
+  "localApi": {
+    "baseUrl": "http://127.0.0.1:8789",
+    "events": "/api/events",
+    "state": "/api/state"
+  },
+  "safety": {
+    "physicalSideEffect": true,
+    "humanApprovalRequired": true,
+    "approvalBinding": [
+      "job_id",
+      "artifact_sha256",
+      "one_time_nonce",
+      "plate_clear",
+      "printer_idle",
+      "ams_fingerprint"
+    ]
+  }
+}

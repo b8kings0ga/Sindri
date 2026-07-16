@@ -1,0 +1,26 @@
+{
+  "type": "process",
+  "name": "Sindri A1 mini PLA efficient support",
+  "inherits": "0.20mm Standard @BBL A1M",
+  "from": "User",
+  "instantiation": "true",
+  "compatible_printers": [
+    "Bambu Lab A1 mini 0.4 nozzle"
+  ],
+  "enable_support": "1",
+  "support_type": "normal(auto)",
+  "support_style": "snug",
+  "support_on_build_plate_only": "1",
+  "support_threshold_angle": "30",
+  "support_base_pattern": "rectilinear",
+  "support_base_pattern_spacing": "3.5",
+  "support_interface_top_layers": "2",
+  "support_interface_spacing": "0.5",
+  "support_top_z_distance": "0.2",
+  "support_object_xy_distance": "0.35",
+  "sparse_infill_density": "10%",
+  "sparse_infill_pattern": "gyroid",
+  "wall_loops": "4",
+  "brim_type": "no_brim",
+  "curr_bed_type": "Textured PEI Plate"
+}

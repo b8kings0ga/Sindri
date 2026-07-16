@@ -1,0 +1,50 @@
+{
+  "name": "@sindri/3d-printing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "setup": "uv sync",
+    "dev": "vinext dev",
+    "api": "node server/local-cad-server.mjs",
+    "local": "concurrently -k -n VIEWER,CAD -c cyan,green \"npm:dev\" \"npm:api\"",
+    "cad:publish": "node server/publish.mjs",
+    "print:setup": "node scripts/setup-printer.mjs",
+    "print:import-studio": "node scripts/import-bambu-studio.mjs",
+    "print:prepare": "node scripts/print.mjs prepare",
+    "print:status": "node scripts/print.mjs status",
+    "print:approve": "node scripts/print.mjs approve",
+    "print:preflight": "node scripts/printer-preflight.mjs",
+    "build": "vinext build",
+    "start": "vinext start",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "bambu-printer-mcp": "https://github.com/DMontgomery40/bambu-printer-mcp/archive/a7a4444b413beb9d343b9ff3544e112b3ffe67af.tar.gz",
+    "jszip": "3.10.1",
+    "next": "16.2.6",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@types/three": "0.185.1",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "concurrently": "10.0.3",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.6",
+    "react-server-dom-webpack": "19.2.6",
+    "typescript": "5.9.3",
+    "vinext": "0.0.50",
+    "vite": "8.1.5"
+  }
+}

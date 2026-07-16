@@ -1,0 +1,26 @@
+{
+  "name": "sindri",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "modules/*"
+  ],
+  "scripts": {
+    "sindri": "node scripts/sindri.mjs",
+    "3d:setup": "npm --workspace @sindri/3d-printing run setup",
+    "3d:dev": "npm --workspace @sindri/3d-printing run local",
+    "3d:publish": "npm --workspace @sindri/3d-printing run cad:publish --",
+    "3d:test": "npm --workspace @sindri/3d-printing test",
+    "fem:test": "cd modules/fem && uv run pytest",
+    "module:validate": "node scripts/validate-modules.mjs",
+    "test:cli": "node --test tests/*.test.mjs",
+    "test": "npm run module:validate && npm run test:cli && npm run 3d:test && npm run fem:test",
+    "lint": "npm --workspace @sindri/3d-printing run lint"
+  },
+  "devDependencies": {
+    "ajv": "8.20.0"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  }
+}

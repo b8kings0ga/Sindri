@@ -1,0 +1,130 @@
+schema_version: "1.0"
+metadata:
+  name: 3030 equipment workbench demo
+  description: 1200 x 600 x 750 mm non-human-support workbench
+  units: mm-N-MPa
+  intended_use: Stationary equipment workbench rated for 100 kg; no sitting, standing, climbing or lifting.
+  human_support: false
+
+materials:
+  - id: aluminum-6063-t5-demo
+    elastic_modulus_mpa: 69000
+    shear_modulus_mpa: 25800
+    poisson_ratio: 0.33
+    unit_weight_n_per_mm3: 0.0000265
+    yield_strength_mpa: 110
+    source: Demo-only generic 6063-T5 values; replace with supplier certificate.
+    verified: false
+
+sections:
+  - id: 3030-hollow-equivalent-demo
+    area_mm2: 224
+    iy_mm4: 29472
+    iz_mm4: 29472
+    torsion_j_mm4: 58944
+    extreme_y_mm: 15
+    extreme_z_mm: 15
+    source: Demo-only 30 x 30 x 2 mm hollow equivalent; not an extrusion supplier profile.
+    verified: false
+
+connections:
+  - id: m6-corner-demo
+    capacities:
+      fx_n: 3000
+      fy_n: 3000
+      fz_n: 3000
+      mx_nmm: 150000
+      my_nmm: 150000
+      mz_nmm: 150000
+    stiffness:
+      kx_n_per_mm: 20000
+      ky_n_per_mm: 20000
+      kz_n_per_mm: 20000
+      krx_nmm_per_rad: 500000
+      kry_nmm_per_rad: 500000
+      krz_nmm_per_rad: 500000
+    source: Demo-only M6 corner envelope; replace with supplier or controlled coupon data.
+    verified: false
+
+nodes:
+  - {id: BLF, x_mm: 0, y_mm: 0, z_mm: 0, support: {dx: true, dy: true, dz: true, rx: true, ry: true, rz: true}}
+  - {id: BRF, x_mm: 1200, y_mm: 0, z_mm: 0, support: {dx: true, dy: true, dz: true, rx: true, ry: true, rz: true}}
+  - {id: BLB, x_mm: 0, y_mm: 0, z_mm: 600, support: {dx: true, dy: true, dz: true, rx: true, ry: true, rz: true}}
+  - {id: BRB, x_mm: 1200, y_mm: 0, z_mm: 600, support: {dx: true, dy: true, dz: true, rx: true, ry: true, rz: true}}
+  - {id: TLF, x_mm: 0, y_mm: 750, z_mm: 0}
+  - {id: TMF, x_mm: 600, y_mm: 750, z_mm: 0}
+  - {id: TRF, x_mm: 1200, y_mm: 750, z_mm: 0}
+  - {id: TLB, x_mm: 0, y_mm: 750, z_mm: 600}
+  - {id: TMC, x_mm: 600, y_mm: 750, z_mm: 300}
+  - {id: TMB, x_mm: 600, y_mm: 750, z_mm: 600}
+  - {id: TRB, x_mm: 1200, y_mm: 750, z_mm: 600}
+
+members:
+  - {id: LEG_FL, node_i: BLF, node_j: TLF, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: LEG_FR, node_i: BRF, node_j: TRF, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: LEG_BL, node_i: BLB, node_j: TLB, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: LEG_BR, node_i: BRB, node_j: TRB, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: FRONT_L, node_i: TLF, node_j: TMF, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: FRONT_R, node_i: TMF, node_j: TRF, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: BACK_L, node_i: TLB, node_j: TMB, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: BACK_R, node_i: TMB, node_j: TRB, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: SIDE_L, node_i: TLF, node_j: TLB, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: SIDE_R, node_i: TRF, node_j: TRB, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: CENTER_F, node_i: TMF, node_j: TMC, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+  - {id: CENTER_B, node_i: TMC, node_j: TMB, material: aluminum-6063-t5-demo, section: 3030-hollow-equivalent-demo, connection_i: m6-corner-demo, connection_j: m6-corner-demo}
+
+load_cases:
+  - id: self_weight
+    description: Frame self-weight only
+    include_self_weight: true
+  - id: distributed_100kg
+    description: 981 N distributed over all top rails
+    include_self_weight: true
+    member_distributed_loads:
+      - {member: FRONT_L, direction: FY, start_n_per_mm: -0.2335714, end_n_per_mm: -0.2335714}
+      - {member: FRONT_R, direction: FY, start_n_per_mm: -0.2335714, end_n_per_mm: -0.2335714}
+      - {member: BACK_L, direction: FY, start_n_per_mm: -0.2335714, end_n_per_mm: -0.2335714}
+      - {member: BACK_R, direction: FY, start_n_per_mm: -0.2335714, end_n_per_mm: -0.2335714}
+      - {member: SIDE_L, direction: FY, start_n_per_mm: -0.2335714, end_n_per_mm: -0.2335714}
+      - {member: SIDE_R, direction: FY, start_n_per_mm: -0.2335714, end_n_per_mm: -0.2335714}
+      - {member: CENTER_F, direction: FY, start_n_per_mm: -0.2335714, end_n_per_mm: -0.2335714}
+      - {member: CENTER_B, direction: FY, start_n_per_mm: -0.2335714, end_n_per_mm: -0.2335714}
+  - id: center_100kg
+    description: 981 N concentrated at the worktop center
+    include_self_weight: true
+    nodal_loads:
+      - {node: TMC, fy_n: -981, source_system: equipment-layout}
+  - id: front_edge_100kg
+    description: 981 N concentrated at the front edge center
+    include_self_weight: true
+    nodal_loads:
+      - {node: TMF, fy_n: -981, source_system: equipment-layout}
+  - id: corner_100kg
+    description: 981 N concentrated at the front-left corner
+    include_self_weight: true
+    nodal_loads:
+      - {node: TLF, fy_n: -981, source_system: equipment-layout}
+  - id: lateral_x_300n
+    description: 300 N lateral push along workbench width
+    include_self_weight: true
+    nodal_loads:
+      - {node: TLF, fx_n: 150, source_system: handling}
+      - {node: TLB, fx_n: 150, source_system: handling}
+  - id: lateral_z_300n
+    description: 300 N lateral push along workbench depth
+    include_self_weight: true
+    nodal_loads:
+      - {node: TLF, fz_n: 150, source_system: handling}
+      - {node: TRF, fz_n: 150, source_system: handling}
+
+limits:
+  safety_factor: 3
+  max_deflection_mm: 3
+  max_joint_translation_mm: 0.25
+  max_joint_rotation_deg: 0.5
+  proof_load_factor: 1.5
+  equilibrium_tolerance_n: 0.1
+
+local_solid_analysis:
+  enabled: false
+  backend: gmsh-calculix

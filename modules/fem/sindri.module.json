@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schemas/module.schema.json",
+  "id": "engineering.fem",
+  "name": "Structural FEM",
+  "version": "0.1.0",
+  "description": "Validate modular furniture frames, joints, stability and proof-load requirements.",
+  "inputs": [
+    "structure.nodes",
+    "structure.members",
+    "structure.connections",
+    "structure.materials",
+    "assembly.mount_loads",
+    "product.load_requirements"
+  ],
+  "artifacts": [
+    "validation.structural",
+    "report.fem_json",
+    "report.fem_html",
+    "validation.proof_load_plan"
+  ],
+  "commands": {
+    "validate": {
+      "argv": ["uv", "run", "sindri-fem", "validate"],
+      "cwd": ".",
+      "effect": "read"
+    },
+    "analyze": {
+      "argv": ["uv", "run", "sindri-fem", "analyze"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "demo": {
+      "argv": ["uv", "run", "sindri-fem", "analyze", "examples/3030-workbench.yaml", "--out", "artifacts/demo"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "test": {
+      "argv": ["uv", "run", "pytest"],
+      "cwd": ".",
+      "effect": "artifacts"
+    }
+  },
+  "safety": {
+    "physicalSideEffect": false,
+    "humanApprovalRequired": false,
+    "approvalBinding": []
+  }
+}

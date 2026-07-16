@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sindri.local/schemas/module.schema.json",
+  "title": "Sindri capability module",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "version", "description", "inputs", "artifacts", "commands", "safety"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "description": { "type": "string", "minLength": 1 },
+    "inputs": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "artifacts": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "commands": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9-]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["argv", "cwd", "effect"],
+        "properties": {
+          "argv": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 },
+            "minItems": 1
+          },
+          "cwd": { "type": "string", "minLength": 1 },
+          "effect": { "enum": ["read", "artifacts", "physical"] }
+        }
+      },
+      "minProperties": 1
+    },
+    "localApi": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["physicalSideEffect", "humanApprovalRequired", "approvalBinding"],
+      "properties": {
+        "physicalSideEffect": { "type": "boolean" },
+        "humanApprovalRequired": { "type": "boolean" },
+        "approvalBinding": { "type": "array", "items": { "type": "string" }, "uniqueItems": true }
+      }
+    }
+  }
+}
