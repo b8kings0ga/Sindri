@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "variables_file": "interfaces.json",
+  "design_id": "minimum-cost-monitor-arm-print-kit",
+  "title": "Minimum-cost monitor arm non-structural cable clips",
+  "revision": 1,
+  "package": "print-kit.3mf",
+  "printer_envelope_mm": [170, 170, 170],
+  "structure_interface": "Clips snap over the formed steel arm only for cable routing; no printed part carries monitor, spring or clamp load.",
+  "engineering_notes": [
+    "The clips are prototype aids and may be omitted for minimum factory cost by using two reusable hook-and-loop ties.",
+    "Verify actual cable diameter and arm-channel edge radius before release.",
+    "No physical print is started by generation."
+  ],
+  "parts": [
+    {
+      "id": "cable-clip",
+      "quantity": 2,
+      "interface": "7 mm cable on a 42 mm formed steel arm channel",
+      "recipe": {
+        "kind": "cable_clip",
+        "dimensions_mm": ["cable_clip_width_mm", "cable_clip_depth_mm", "cable_clip_height_mm"],
+        "channel": {"size_mm": [14, 18, 9], "position_mm": [5, -1, 5]},
+        "relief": {"size_mm": [6, 18, 8], "position_mm": [9, -1, 8]}
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.1",
+  "source": {"page_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32g474re.html", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [10, 10], "pin_count": 64, "package_family": "LQFP"}
+}

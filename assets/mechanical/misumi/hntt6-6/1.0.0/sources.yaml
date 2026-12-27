@@ -1,0 +1,12 @@
+schema_version: '1.0'
+sources:
+- type: manufacturer-dimensional-drawing
+  url: https://us.misumi-ec.com/pdf/fa/2019/2019_US_2756.pdf
+  verified: true
+- type: manufacturer-application-table
+  url: https://us.misumi-ec.com/pdf/fa/2019/2019_US_2734.pdf
+  verified: true
+limitations:
+- Geometry is reconstructed from the official dimensional drawing; casting fillets
+  and screw threads are simplified.
+- This package is not a redistributed MISUMI manufacturing CAD file.

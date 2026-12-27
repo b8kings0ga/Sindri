@@ -1,0 +1,89 @@
+{
+  "asset_id": "espressif.esp32-s3-devkitc-1-v1.1",
+  "revision": "1.0.2",
+  "manufacturer": "Espressif Systems",
+  "manufacturer_slug": "espressif",
+  "mpn": "ESP32-S3-DevKitC-1 v1.1",
+  "mpn_slug": "esp32-s3-devkitc-1-v1.1",
+  "category": "development-board",
+  "package": "dual-row-dev-board",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "Official ESP32-S3 development board with ESP32-S3-WROOM module and dual USB ports",
+  "capabilities": {
+    "interfaces": ["wifi-4", "bluetooth-le", "gpio", "spi", "i2c", "uart", "usb", "usb-to-uart"],
+    "buttons": ["reset", "boot"],
+    "subject_level": "development-board"
+  },
+  "mechanical": {
+    "form_factor": "breadboard-development-board",
+    "header_rows": 2
+  },
+  "source": {
+    "page_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+    "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/ESP32-S3-DevKitC-1_v2-annotated-photo.png",
+    "type": "manufacturer-product-image",
+    "redistribution": "local-only",
+    "selection": {
+      "subject_match": "exact",
+      "subject_level": "development-board",
+      "image_role": "product",
+      "view": "orthographic-top",
+      "review": "pixel-inspected",
+      "annotation": "manufacturer-callout-overlay"
+    },
+    "additional_views": [
+      {
+        "name": "isometric",
+        "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/esp32-s3-devkitc-1-v1.1-isometric.png",
+        "type": "manufacturer-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "isometric-front",
+          "review": "pixel-inspected"
+        }
+      },
+      {
+        "name": "pinout",
+        "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/ESP32-S3_DevKitC-1_pinlayout_v1.1.jpg",
+        "type": "manufacturer-technical-diagram",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "diagram",
+          "view": "pinout-diagram",
+          "review": "pixel-inspected",
+          "revision_evidence": "v1.1 filename and GPIO38 pin assignment"
+        }
+      },
+      {
+        "name": "system-block",
+        "url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/ESP32-S3-DevKitC-1_v2-SystemBlock.png",
+        "type": "manufacturer-technical-diagram",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "diagram",
+          "view": "system-block-diagram",
+          "review": "pixel-inspected"
+        }
+      }
+    ]
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Espressif Systems",
+      "url": "https://www.espressif.com/en/products/devkits/esp32-s3-devkitc-1/overview"
+    }
+  ]
+}

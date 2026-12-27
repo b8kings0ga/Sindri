@@ -1,0 +1,15 @@
+schema_version: '1.0'
+sources:
+- type: manufacturer-product-page
+  url: https://www.ganternorm.com/en/products/product-family/Stainless-Steel-Quality-Class-1/GN-31-Leveling-Feet-Stainless-Steel-with-Rubber-Pad
+  verified: true
+- type: manufacturer-dimensional-drawing
+  url: https://live-katalog.ganternorm.com/pdf/ganter/EN/31.pdf
+  verified: true
+- type: manufacturer-load-rating
+  url: https://live-katalog.ganternorm.com/pdf/ganter/en/31_bel.pdf
+  verified: true
+limitations:
+- Geometry is reconstructed from the official dimensional table; threads, swivel interface and fillets are simplified.
+- This package is not a redistributed Ganter manufacturing CAD file.
+- Inverted use as a ceiling compression foot and its M12 profile-end adapter require project-specific verification.

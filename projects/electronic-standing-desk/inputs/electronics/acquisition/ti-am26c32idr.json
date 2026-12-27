@@ -1,0 +1,12 @@
+{
+  "asset_id": "ti.am26c32idr", "revision": "1.0.0",
+  "manufacturer": "Texas Instruments", "manufacturer_slug": "ti",
+  "mpn": "AM26C32IDR", "mpn_slug": "am26c32idr",
+  "category": "differential-line-receiver", "package": "SOIC-16", "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED", "description": "Quadruple RS-422 differential line receiver",
+  "capabilities": {"interfaces": ["rs-422"], "supply_voltage_v": 5, "receiver_count": 4, "signaling_rate_mbps": 10},
+  "mechanical": {"envelope_mm": [9.9, 6, 1.75]},
+  "source": {"page_url": "https://www.ti.com/product/AM26C32/part-details/AM26C32IDR", "acquire_image_from_page": true, "type": "manufacturer-product-image", "redistribution": "local-only"},
+  "pin_map": {"coordinate_status": "VISUAL_SUGGESTION", "electrical_status": "UNVERIFIED", "pins": []},
+  "procurement": [{"supplier": "Texas Instruments", "url": "https://www.ti.com/product/AM26C32/part-details/AM26C32IDR"}]
+}

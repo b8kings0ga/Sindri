@@ -1,0 +1,63 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "analog-devices.tmc5160a-ta",
+  "capabilities": {
+    "interfaces": [
+      "spi",
+      "uart",
+      "step-dir",
+      "encoder",
+      "reference-switch"
+    ],
+    "voltage_v": 60
+  },
+  "category": "motor-driver-ic",
+  "description": "High-power stepper motor controller and driver IC using external N-channel MOSFETs.",
+  "files": [
+    {
+      "bytes": 129074,
+      "path": "appearance.webp",
+      "sha256": "92a7e97e4a21b2fd2fbdf647b16aa23a2a4ddbd7014ca909ac1e5aa3a5adc5ca"
+    },
+    {
+      "bytes": 310,
+      "path": "symbol.svg",
+      "sha256": "e14a1d73c5aa8646c45dc659b45f46bd94b11dd5652d2efb58be7984030201a4"
+    },
+    {
+      "bytes": 3422,
+      "path": "pins.json",
+      "sha256": "77dd6ab69ddc88f52f240d3a4f51c1dacaae6bc5b96a96132bfb6f1e6ec86f34"
+    },
+    {
+      "bytes": 683,
+      "path": "sources.json",
+      "sha256": "4b0fd014f7ce7e72e14a7522e13c8450ddf4d7552112d63c4cfa5123e66549d8"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Analog Devices",
+  "manufacturer_slug": "analog-devices",
+  "mechanical": {
+    "envelope_mm": [
+      9,
+      9,
+      1.6
+    ]
+  },
+  "mpn": "TMC5160A-TA",
+  "mpn_slug": "tmc5160a-ta",
+  "package": "eTQFP48-EP-7x7",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Analog Devices",
+      "url": "https://www.analog.com/en/products/TMC5160.html"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

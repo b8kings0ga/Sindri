@@ -1,0 +1,107 @@
+{
+  "derived": {
+    "appearance_sha256": "69c5018fa9057b59fe2aeba48084607b1c687693178815c81ea56d9b24736f60",
+    "height": 359,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 798
+  },
+  "derived_views": {
+    "isometric": {
+      "appearance_sha256": "2699b743325ce0cf4c5827d582c93c3cdfbaa3e40047542fba103f9132aa1a1d",
+      "height": 563,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 662
+    },
+    "pinout": {
+      "appearance_sha256": "b714ae0892f14517d0281553228aaec57cb778644ef09c41e43a9d12864c3f4d",
+      "height": 1080,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 1576
+    },
+    "primary": {
+      "appearance_sha256": "69c5018fa9057b59fe2aeba48084607b1c687693178815c81ea56d9b24736f60",
+      "height": 359,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 798
+    },
+    "system-block": {
+      "appearance_sha256": "ffa354f17810f24c5e7382a6c83f202d581fbd819bb4d5316596b828ceb9d1ea",
+      "height": 477,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 695
+    }
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "37452262d8f6a924f8bd55552b94c668e7f88ea2e3b0df5992a29527b529ba0e",
+      "page_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "redistribution": "local-only",
+      "resource_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/ESP32-S3-DevKitC-1_v2-annotated-photo.png",
+      "retrieved_at": "2026-07-22T09:05:37.935660+00:00",
+      "selection": {
+        "annotation": "manufacturer-callout-overlay",
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "orthographic-top"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "primary"
+    },
+    {
+      "media_type": "image/png",
+      "original_sha256": "0fc0c2a32ea79b02cb3ea5552e677386b97385d84473f3da379a877b602e1d04",
+      "page_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "redistribution": "local-only",
+      "resource_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/esp32-s3-devkitc-1-v1.1-isometric.png",
+      "retrieved_at": "2026-07-22T09:05:40.888717+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "isometric-front"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "isometric"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "3237fd9183a10d686a5bdd2268e40fb6f5624526a85132e717b8ada8b5cbdf7b",
+      "page_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "redistribution": "local-only",
+      "resource_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/ESP32-S3_DevKitC-1_pinlayout_v1.1.jpg",
+      "retrieved_at": "2026-07-22T09:05:44.030383+00:00",
+      "selection": {
+        "image_role": "diagram",
+        "review": "pixel-inspected",
+        "revision_evidence": "v1.1 filename and GPIO38 pin assignment",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "pinout-diagram"
+      },
+      "type": "manufacturer-technical-diagram",
+      "view_name": "pinout"
+    },
+    {
+      "media_type": "image/png",
+      "original_sha256": "f3bebdc79a94b9b664aa85748bf6c559d01de6e7bf247cd5ba2e5f9311564697",
+      "page_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "redistribution": "local-only",
+      "resource_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/ESP32-S3-DevKitC-1_v2-SystemBlock.png",
+      "retrieved_at": "2026-07-22T09:05:45.902129+00:00",
+      "selection": {
+        "image_role": "diagram",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "system-block-diagram"
+      },
+      "type": "manufacturer-technical-diagram",
+      "view_name": "system-block"
+    }
+  ]
+}

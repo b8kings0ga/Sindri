@@ -1,0 +1,56 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "sindri-custom.standing-desk-driver",
+  "capabilities": {
+    "current_a": 4.2,
+    "interfaces": [
+      "step-dir",
+      "motor-4wire"
+    ],
+    "voltage_v": 35
+  },
+  "category": "motor-driver-board",
+  "description": "Project-specific dual-channel power stage; the TMC5160A controller IC is locked separately in the BOM.",
+  "files": [
+    {
+      "bytes": 4514,
+      "path": "appearance.webp",
+      "sha256": "f58262f106d59f7c47d3c17cbc1f7225761030bd9845d78e34cda50e8b062d73"
+    },
+    {
+      "bytes": 486,
+      "path": "symbol.svg",
+      "sha256": "ec7428c2ea4244a788882e9e947526408656967fdd02ddb3407e6db89b931cc8"
+    },
+    {
+      "bytes": 882,
+      "path": "pins.json",
+      "sha256": "c7657ce250fa946b3dddc8c4c8f431bd6c6f99af30d4bb522824cf51badbf4a6"
+    },
+    {
+      "bytes": 502,
+      "path": "sources.json",
+      "sha256": "4c1ad16345c611a4f4bd1389bcbb2066e8fdad9c35b500c32ecb84716c88be38"
+    }
+  ],
+  "lifecycle": "custom",
+  "manufacturer": "Sindri Custom",
+  "manufacturer_slug": "sindri-custom",
+  "mechanical": {
+    "envelope_mm": [
+      85,
+      60,
+      25
+    ]
+  },
+  "mpn": "STANDING-DESK-DRIVER",
+  "mpn_slug": "standing-desk-driver",
+  "package": "custom-assembly",
+  "pins": "pins.json",
+  "procurement": [],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

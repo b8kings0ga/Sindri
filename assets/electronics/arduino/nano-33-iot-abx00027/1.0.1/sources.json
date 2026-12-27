@@ -1,0 +1,59 @@
+{
+  "derived": {
+    "appearance_sha256": "7a7223eb8e226057aac3c926e031fb1e8524268975fcd673456cdff4b4d197d7",
+    "height": 408,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 940
+  },
+  "derived_views": {
+    "isometric": {
+      "appearance_sha256": "5d034c77c38cfab3df8a9d152d031bee12814c17188cb5466036249eca6fb8fa",
+      "height": 638,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 876
+    },
+    "primary": {
+      "appearance_sha256": "7a7223eb8e226057aac3c926e031fb1e8524268975fcd673456cdff4b4d197d7",
+      "height": 408,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 940
+    }
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/webp",
+      "original_sha256": "4c49364a4a388503c63eb28e72be39b6eee71e3b848f5e30c7151c9afac51a65",
+      "page_url": "https://store.arduino.cc/products/arduino-nano-33-iot",
+      "redistribution": "local-only",
+      "resource_url": "https://store.arduino.cc/cdn/shop/files/ABX00027_03.front_1200x900.jpg?v=1727098292",
+      "retrieved_at": "2026-07-22T08:21:43.763638+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "orthographic-top"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "primary"
+    },
+    {
+      "media_type": "image/webp",
+      "original_sha256": "12d3a2cc6675459875e9fc581cc19c040d719a49694c03449455e4c6142213d8",
+      "page_url": "https://store.arduino.cc/products/arduino-nano-33-iot",
+      "redistribution": "local-only",
+      "resource_url": "https://store.arduino.cc/cdn/shop/files/ABX00027_01.iso_934x700.jpg?v=1727098291",
+      "retrieved_at": "2026-07-22T08:21:45.280284+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "isometric-front"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "isometric"
+    }
+  ]
+}

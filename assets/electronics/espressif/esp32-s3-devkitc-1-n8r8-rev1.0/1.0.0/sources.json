@@ -1,0 +1,85 @@
+{
+  "derived": {
+    "appearance_sha256": "f9a6d3acd56586466e52472d0e2c21f44c9f7790b8ae33611c5b8fa02350cb3e",
+    "height": 728,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 970
+  },
+  "derived_views": {
+    "bottom": {
+      "appearance_sha256": "bfddea86ff6cafe4bcffe74e6edc764836abad42261ea3faf62c66bae99bfc14",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    },
+    "isometric": {
+      "appearance_sha256": "d4b15dad21253996cc293709642ffeeb3f80661c3d2c2b25cfac0e50cee2699d",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    },
+    "primary": {
+      "appearance_sha256": "f9a6d3acd56586466e52472d0e2c21f44c9f7790b8ae33611c5b8fa02350cb3e",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    }
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "18d029d28cefe0f84d4602cb851ed1723bc623e61a6a1ce9550dc1460c3fda74",
+      "page_url": "https://www.adafruit.com/product/5336",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/5336-02.jpg",
+      "retrieved_at": "2026-07-22T08:45:17.749777+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "revision_evidence": "RGB@IO48 silkscreen; reseller description states RGB LED GPIO48",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "orthographic-top"
+      },
+      "type": "specialist-reseller-product-image",
+      "view_name": "primary"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "51cab14bc58395b88347d8d94374663b34c6f428ab7af6e450ba53e04525d677",
+      "page_url": "https://www.adafruit.com/product/5336",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/5336-00.jpg",
+      "retrieved_at": "2026-07-22T08:45:19.519324+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "revision_evidence": "RGB@IO48 silkscreen",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "isometric-front"
+      },
+      "type": "specialist-reseller-product-image",
+      "view_name": "isometric"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "2ded476074598b84692b2faea794f3fdfdb98f3fce5dcc75e1a93fc0b56596ca",
+      "page_url": "https://www.adafruit.com/product/5336",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/5336-03.jpg",
+      "retrieved_at": "2026-07-22T08:45:21.648379+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "revision_evidence": "ESP32-S3-DevKitC-1 v1.0 backside silkscreen",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "orthographic-bottom"
+      },
+      "type": "specialist-reseller-product-image",
+      "view_name": "bottom"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "mean-well.lrs-350-24",
+  "capabilities": {
+    "current_a": 14.6,
+    "interfaces": [
+      "ac-input",
+      "24v-dc"
+    ],
+    "power_w": 350.4,
+    "voltage_v": 24
+  },
+  "category": "power-supply",
+  "description": "",
+  "files": [
+    {
+      "bytes": 2506,
+      "path": "appearance.webp",
+      "sha256": "b1b9de80659327ab845d71ebeea4d18deb6dcf204ac3ab2bc403bf7b65902b0b"
+    },
+    {
+      "bytes": 606,
+      "path": "symbol.svg",
+      "sha256": "1fe91e5fff35951891c8a7a275b2f179ea0fd3659dff80dbffe7c6a01780a814"
+    },
+    {
+      "bytes": 495,
+      "path": "pins.json",
+      "sha256": "a4ba0df99621bc195efe7e366a96ae5857d259bd101c93f7cb018c60d9f95f18"
+    },
+    {
+      "bytes": 550,
+      "path": "sources.json",
+      "sha256": "853b4f92b4703980de671e4621a976ff0d80404341a36d57ef5d345318906acf"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Mean Well",
+  "manufacturer_slug": "mean-well",
+  "mechanical": {
+    "envelope_mm": [
+      215,
+      115,
+      30
+    ]
+  },
+  "mpn": "LRS-350-24",
+  "mpn_slug": "lrs-350-24",
+  "package": "assembly",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Mean Well",
+      "url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

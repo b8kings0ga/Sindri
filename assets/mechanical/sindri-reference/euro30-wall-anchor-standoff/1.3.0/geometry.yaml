@@ -1,0 +1,17 @@
+schema_version: '1.0'
+kind: wall-anchor-plate
+units: mm
+visual_fidelity: representative
+parameters:
+  envelope_mm: [80, 50, 3]
+  hole_diameter_mm: 8
+  hole_spacing_mm: 50
+  standoff_length_mm: 7
+  standoff_diameter_mm: 12
+  profile_plate_envelope_mm: [80, 30, 4]
+  profile_hole_diameter_mm: 6.5
+  profile_hole_spacing_mm: 24
+  profile_fastener_head_diameter_mm: 10
+  profile_fastener_head_height_mm: 6
+  profile_fastener_socket_width_mm: 5
+  profile_fastener_socket_depth_mm: 3

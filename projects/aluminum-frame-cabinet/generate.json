@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 2,
+  "revision": 27,
+  "commands": [
+    {
+      "id": "structure",
+      "module": "engineering.structure-planning",
+      "command": "build",
+      "args": [
+        "../../projects/aluminum-frame-cabinet/inputs/assembly.yaml",
+        "--out",
+        "artifacts/aluminum-frame-cabinet/generated-v2"
+      ]
+    },
+    {
+      "id": "fem",
+      "module": "engineering.fem",
+      "command": "analyze",
+      "dependsOn": [
+        "structure"
+      ],
+      "args": [
+        "../structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/fem-input.yaml",
+        "--out",
+        "artifacts/aluminum-frame-cabinet/generated-v2"
+      ],
+      "acceptedExitCodes": [
+        0,
+        3,
+        4
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "optimization.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/optimization.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "plan.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/plan.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "bom.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/bom.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "procurement.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/procurement.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "lock.mechanical_assets",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/mechanical-asset-lock.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "lock.product_preset",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/preset-lock.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "report.asset_coverage",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/asset-coverage.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.structure_csv",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/cut-list.csv"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.extrusion_csv",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/extrusion-cut-list.csv"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "nesting.extrusion_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/extrusion-nesting.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.panel_csv",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/panel-cut-list.csv"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "layout.panel_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/panel-layout.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "layout.panel_svg",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/panel-layout.svg"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "assembly.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/assembly.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "preview.structure_glb",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/candidates/default-frame-system/preview.glb"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "cad.structure_step",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/assembly.step"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "model.fem_input",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/fem-input.yaml"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "validation.structure_screening",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/screening.json"
+    },
+    {
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "dimensions.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/dimensions.json"
+    },
+    {
+      "task": "analyze-frame",
+      "module": "engineering.fem",
+      "type": "report.fem_json",
+      "path": "modules/fem/artifacts/aluminum-frame-cabinet/generated-v2/report.json"
+    },
+    {
+      "task": "analyze-frame",
+      "module": "engineering.fem",
+      "type": "report.fem_html",
+      "path": "modules/fem/artifacts/aluminum-frame-cabinet/generated-v2/report.html"
+    }
+  ]
+}

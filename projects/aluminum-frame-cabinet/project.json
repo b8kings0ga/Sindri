@@ -1,0 +1,290 @@
+{
+  "id": "aluminum-frame-cabinet",
+  "prompt": "把现有1200毫米支撑宽度、500×2400毫米深高的柜体改为无背板靠墙置物架，用两根3030前沿立柱顶天立地，层板后沿由墙撑承托，配置三层左右延伸至1800毫米的18毫米桦木海洋板并保持可拆装。",
+  "title": "双立柱 3030 顶天立地靠墙置物架",
+  "objective": "生成无背板双立柱靠墙置物架的可检查3D模型、开料、购货清单、装配步骤和结构校核。",
+  "status": "active",
+  "successCriteria": [
+    "输出整机GLB与STEP",
+    "输出6米型材排料和1220×2440板材排料",
+    "购货清单区分供应商中立规格与已映射SKU",
+    "顶紧、调平和防倾倒要求可审计"
+  ],
+  "constraints": {
+    "humanSupport": false,
+    "profile": "sindri-reference.euro30-frame-system@1.1.0",
+    "panel": "sindri-reference.birch-marine-plywood-18@1.0.0",
+    "uprightCount": 2,
+    "shelfCount": 3,
+    "shelfWidthMm": 1800,
+    "frameSupportWidthMm": 1200,
+    "unsupportedOverhangEachSideMm": 310,
+    "backPanel": false,
+    "transportMemberLimitMm": 2400,
+    "physicalActions": false
+  },
+  "assumptions": [
+    "天花为实体混凝土楼板，最终安装前必须现场复核",
+    "内置目录为供应商中立规格，不能视为已采购型号",
+    "每层按300牛均布服务载荷进行代表性校核，实际额定载荷需结合墙体锚固和实物试载确认",
+    "墙连接板只提供防倾倒和平移约束，基层锚栓必须按现场墙体选择",
+    "每侧约310毫米板材悬挑只允许轻载；当前FEM不包含悬挑边缘集中载荷"
+  ],
+  "openQuestions": [],
+  "decisions": [
+    {
+      "id": "two-post-wall-shelf",
+      "decision": "取消背板；两根通高立柱放在层板前沿，墙面位于层板后沿。每层底撑采用左右两根纵梁加一根中央横梁的俯视工字型；层板扩大为1800×460毫米，框架居中，每侧形成约310毫米轻载悬挑。",
+      "reason": "在不增加型材和连接件的情况下扩大可用层板宽度，并直观看到允许少量无支撑悬挑的比例。"
+    }
+  ],
+  "viewer": {
+    "designHighlights": [
+      "两根3030通高立柱位于层板前沿，墙面位于相反的后沿；层板跨在立柱侧与墙侧之间",
+      "三块1800×460毫米桦木板居中覆盖1200毫米工字底架，每侧约310毫米轻载悬挑；前沿止于立柱后表面，板材不承担整架抗侧摆职责",
+      "每层底架为左右两根纵梁加中央横梁的旋转工字型；两根纵梁直接连接前立柱与后墙撑，中央横梁通过两个HBLFSN6角码连接左右纵梁",
+      "两只调平地脚、两只顶部顶紧件和每层后沿左右各一只圆盘墙撑均作为可点选Asset实体进入GLB、STEP与BOM",
+      "所有输出仅用于设计和采购准备，不启动实体加工"
+    ],
+    "referenceImages": []
+  },
+  "tasks": [],
+  "artifacts": [
+    {
+      "id": "artifact-0001",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "optimization.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/optimization.json",
+      "bytes": 117005,
+      "sha256": "dfed98777a35f6e34642ba6444489304613bdf2bd893f9953a9564c9a3d7e9b5",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0002",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "plan.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/plan.json",
+      "bytes": 85332,
+      "sha256": "ad85eec5f09e378768afd82622397ff2ae1c913cf050e786932e60e93eefc785",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0003",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "bom.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/bom.json",
+      "bytes": 3841,
+      "sha256": "1fc9de39c460280e39f18dceb5f086da9750c9d782ddbdeefe82179fa5a1903f",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0004",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "procurement.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/procurement.json",
+      "bytes": 5037,
+      "sha256": "2ce2a9a81d004513e531efff28daec0faee2c8595d67987bdebab46b7e52961a",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0005",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "lock.mechanical_assets",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/mechanical-asset-lock.json",
+      "bytes": 12957,
+      "sha256": "bb6d0f8873e5b1aa6b743821b127d2674a0be60f6548096626c65f48635255a2",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0006",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "lock.product_preset",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/preset-lock.json",
+      "bytes": 332,
+      "sha256": "89dc2617ce5c634bc4b1fe195dc66c3e583a5e9afbc9bc67e1bdfc1caf77cae5",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0007",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "report.asset_coverage",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/asset-coverage.json",
+      "bytes": 797,
+      "sha256": "42981afa5c99e17d01e84f59c1636c3e349f5651d73da3aa64bc2aeb75636263",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0008",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.structure_csv",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/cut-list.csv",
+      "bytes": 1292,
+      "sha256": "20fe9b2dd2e3e77a2aad4cad0ff7f46cdfec2ba40956332ac793c2a44c26aefd",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0009",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.extrusion_csv",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/extrusion-cut-list.csv",
+      "bytes": 1265,
+      "sha256": "d2d500c3ccadc90cf0721fd1029f7a068775246ce92751c726d73d155d53466a",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0010",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "nesting.extrusion_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/extrusion-nesting.json",
+      "bytes": 1824,
+      "sha256": "8d06b39e0ad89c7146f2f093019db71bc8d9e9d8ac10a781637530ca08c08f91",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0011",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.panel_csv",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/panel-cut-list.csv",
+      "bytes": 340,
+      "sha256": "e58292463e8d30773ed46c7762ae7d2ca8f87bc6b0d102889e7b7548fe0be77e",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0012",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "layout.panel_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/panel-layout.json",
+      "bytes": 970,
+      "sha256": "45fa3ba7f280aca3d86722388c834cd05ec84cbea3a80907bc7d32ac49c55641",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0013",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "layout.panel_svg",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/panel-layout.svg",
+      "bytes": 801,
+      "sha256": "f1ced40d169677663fe3730b807c8d1e36f95f4c8284b838084f36aa3a91facc",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0014",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "assembly.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/assembly.json",
+      "bytes": 9828,
+      "sha256": "d4574f218fc763d144938667d9d44319f4898e308f39d55967ab354528b9b1e0",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0015",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "preview.structure_glb",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/candidates/default-frame-system/preview.glb",
+      "bytes": 3127588,
+      "sha256": "9bef836b6947b1ee14c69d693bdb2bc2bc93ca03be6042671fbe7dee0b62bc74",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0016",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "cad.structure_step",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/assembly.step",
+      "bytes": 6540372,
+      "sha256": "11227706681cdb7587e7bf32ca84bab17f0bc7f68e09ab1643a0f71280faec73",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0017",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "model.fem_input",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/fem-input.yaml",
+      "bytes": 18644,
+      "sha256": "f6d9260230888420d8df9bc48f61d9c12806bf910d82fabdd2051ddb81e897a8",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0018",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "validation.structure_screening",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/screening.json",
+      "bytes": 1163,
+      "sha256": "7bf8bf297dfbcfe9672a4c278121371e9fe0c97572107a46f4635c44e9dc6cec",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0019",
+      "task": "generate-frame",
+      "module": "engineering.structure-planning",
+      "type": "dimensions.structure_json",
+      "path": "modules/structure-planning/artifacts/aluminum-frame-cabinet/generated-v2/dimensions.json",
+      "bytes": 16201,
+      "sha256": "051c94099423975bc1f15f7908c4822cd69070eeebd75466624015357216d708",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0020",
+      "task": "analyze-frame",
+      "module": "engineering.fem",
+      "type": "report.fem_json",
+      "path": "modules/fem/artifacts/aluminum-frame-cabinet/generated-v2/report.json",
+      "bytes": 138612,
+      "sha256": "0455577cb15e901916bb957124b159d5d7ef9ae51d2350ba3751c11f146eb717",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    },
+    {
+      "id": "artifact-0021",
+      "task": "analyze-frame",
+      "module": "engineering.fem",
+      "type": "report.fem_html",
+      "path": "modules/fem/artifacts/aluminum-frame-cabinet/generated-v2/report.html",
+      "bytes": 4896917,
+      "sha256": "ca24bab4effe4c149d166d3ac9bd4616330a554a306bcdd3921f8ba26a5428b7",
+      "recordedAt": "2026-07-20T06:45:03.768Z"
+    }
+  ],
+  "createdAt": "2026-07-18T00:00:00.000Z",
+  "updatedAt": "2026-07-20T06:45:03.768Z",
+  "generation": {
+    "status": "generated",
+    "revision": 27,
+    "plannedAt": "2026-07-20T06:45:03.768Z",
+    "generatedAt": "2026-07-20T06:45:03.768Z",
+    "recipe": "projects/aluminum-frame-cabinet/generate.json",
+    "steps": [
+      {
+        "id": "structure",
+        "module": "engineering.structure-planning",
+        "command": "build",
+        "dependsOn": []
+      },
+      {
+        "id": "fem",
+        "module": "engineering.fem",
+        "command": "analyze",
+        "dependsOn": [
+          "structure"
+        ]
+      }
+    ],
+    "outputs": 21
+  }
+}

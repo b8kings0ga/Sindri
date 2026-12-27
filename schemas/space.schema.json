@@ -1,0 +1,75 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sindri.local/schemas/space.schema.json",
+  "title": "Sindri parametric site space",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "capture_id", "coordinate_system", "units", "status", "working_corner", "surfaces", "obstacles", "required_confirmations", "evidence"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schema_version": { "const": "1.0" },
+    "capture_id": { "type": "string", "minLength": 1 },
+    "coordinate_system": { "const": "right-handed-y-up" },
+    "units": { "const": "mm" },
+    "status": { "enum": ["SCANNED_UNVERIFIED", "MEASURED_CONFIRMED"] },
+    "accuracy_target_mm": { "const": 10 },
+    "working_corner": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["origin_mm", "floor", "walls", "confidence"],
+      "properties": {
+        "origin_mm": { "$ref": "#/definitions/vector3" },
+        "floor": { "type": "string" },
+        "walls": { "type": "array", "items": { "type": "string" }, "minItems": 2, "maxItems": 2 },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+      }
+    },
+    "surfaces": { "type": "array", "items": { "$ref": "#/definitions/surface" } },
+    "openings": { "type": "array", "items": { "$ref": "#/definitions/region" } },
+    "obstacles": { "type": "array", "items": { "$ref": "#/definitions/region" } },
+    "installable_regions": { "type": "array", "items": { "$ref": "#/definitions/region" } },
+    "required_confirmations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "value_mm", "confirmed"],
+        "properties": {
+          "id": { "type": "string" }, "label": { "type": "string" },
+          "value_mm": { "type": "number", "minimum": 0 }, "confirmed": { "type": "boolean" },
+          "source": { "type": "string" }, "uncertainty_mm": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": ["capture_manifest", "model", "coverage", "validation"],
+      "properties": {
+        "capture_manifest": { "type": "string" }, "model": { "type": "string" },
+        "coverage": { "type": "string" }, "validation": { "type": "string" }
+      }
+    }
+  },
+  "definitions": {
+    "vector3": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 },
+    "surface": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "kind", "origin_mm", "normal", "size_mm", "confidence", "confirmed"],
+      "properties": {
+        "id": { "type": "string" }, "kind": { "enum": ["floor", "wall", "ceiling", "other"] },
+        "origin_mm": { "$ref": "#/definitions/vector3" }, "normal": { "$ref": "#/definitions/vector3" },
+        "size_mm": { "type": "array", "items": { "type": "number", "minimum": 0 }, "minItems": 2, "maxItems": 2 },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 }, "confirmed": { "type": "boolean" },
+        "residual_mm": { "type": "number", "minimum": 0 }
+      }
+    },
+    "region": {
+      "type": "object", "additionalProperties": true,
+      "required": ["id", "kind", "surface", "origin_mm", "size_mm", "confirmed"],
+      "properties": {
+        "id": { "type": "string" }, "kind": { "type": "string" }, "surface": { "type": "string" },
+        "origin_mm": { "$ref": "#/definitions/vector3" }, "size_mm": { "$ref": "#/definitions/vector3" },
+        "confirmed": { "type": "boolean" }
+      }
+    }
+  }
+}

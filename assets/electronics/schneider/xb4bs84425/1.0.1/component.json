@@ -1,0 +1,58 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "schneider.xb4bs84425",
+  "capabilities": {
+    "interfaces": [
+      "normally-closed-contact"
+    ]
+  },
+  "category": "emergency-stop",
+  "description": "",
+  "files": [
+    {
+      "bytes": 374182,
+      "path": "appearance.webp",
+      "sha256": "5c584b3c1ec7e4fba0f7d08308f460bc0ffb264d94f5099fd9a2ed2d4c93928a"
+    },
+    {
+      "bytes": 309,
+      "path": "symbol.svg",
+      "sha256": "0f1f4074b6cc3246656e6eadc4063a309c99f621822074f4686e7279b78793b7"
+    },
+    {
+      "bytes": 255,
+      "path": "pins.json",
+      "sha256": "015aa7e29dd6ec550a3affb33c7413a01d64b46e59aa004d59f2d36c0d71f775"
+    },
+    {
+      "bytes": 828,
+      "path": "sources.json",
+      "sha256": "8a685dca94ad4735a01b8b69ffbb60b68f727d9795d6f4aaff6d035e4d52e559"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Schneider Electric",
+  "manufacturer_slug": "schneider",
+  "mechanical": {
+    "envelope_mm": [
+      40,
+      40,
+      70
+    ]
+  },
+  "mpn": "XB4BS84425",
+  "mpn_slug": "xb4bs84425",
+  "package": "22mm-panel",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Schneider Electric",
+      "url": "https://www.se.com/us/en/product/XB4BS84425/emergency-stop-switching-off-harmony-xb4-metal-red-mushroom-40mm-22mm-trigger-turn-to-release-1nc-compact-push-in/"
+    }
+  ],
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

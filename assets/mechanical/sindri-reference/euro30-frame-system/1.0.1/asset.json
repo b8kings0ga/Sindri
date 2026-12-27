@@ -1,0 +1,55 @@
+{
+  "asset_id": "sindri-reference.euro30-frame-system",
+  "category": "frame-system",
+  "compatibility": "compatibility.yaml",
+  "description": "Immutable supplier-neutral default frame system locking Euro 3030 slot-8 members and compatible hardware.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 494,
+      "path": "geometry.yaml",
+      "sha256": "676d85a36937601cb56c1f1a14ff374b9275a7bca625e3df5b7a8ec61ad51001"
+    },
+    {
+      "bytes": 189,
+      "path": "engineering.yaml",
+      "sha256": "8dff94449e13ea06bfa8c2d65f573d22c2b8dafd5ff7a1d9fa7d24a13533cd8e"
+    },
+    {
+      "bytes": 1019,
+      "path": "compatibility.yaml",
+      "sha256": "72584a00526b2cfacabcf1e8bfe9bfcf2c6a968f29b2814928b1bb10cbf78f8e"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 961900,
+      "path": "preview.glb",
+      "sha256": "1071115f308e1c6a19a4aa27d70cfdfb8d7732c9c921090558888d48617505f2"
+    },
+    {
+      "bytes": 526794,
+      "path": "model.step",
+      "sha256": "8645eb21c120b3050613d494f8d88cfdbb65595fa986ee26aa0c73ccccce71b4"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Frame System",
+  "model_file": "model.step",
+  "model_slug": "euro30-frame-system",
+  "preview": "preview.glb",
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "search": {
+    "series": "3030",
+    "slot_width_mm": 8
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

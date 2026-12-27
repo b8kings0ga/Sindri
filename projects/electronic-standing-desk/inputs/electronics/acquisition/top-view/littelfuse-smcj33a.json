@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.1",
+  "source": {"page_url": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smcj/smcj33a", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [6.22, 5.59], "pin_count": 2, "package_family": "DO-214AB"}
+}

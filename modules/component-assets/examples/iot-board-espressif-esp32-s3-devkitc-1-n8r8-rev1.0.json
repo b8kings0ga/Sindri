@@ -1,0 +1,94 @@
+{
+  "asset_id": "espressif.esp32-s3-devkitc-1-n8r8-rev1.0",
+  "revision": "1.0.1",
+  "manufacturer": "Espressif Systems",
+  "manufacturer_slug": "espressif",
+  "mpn": "ESP32-S3-DevKitC-1-N8R8 rev1.0",
+  "mpn_slug": "esp32-s3-devkitc-1-n8r8-rev1.0",
+  "category": "development-board",
+  "package": "dual-row-dev-board",
+  "lifecycle": "unknown",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "ESP32-S3-DevKitC-1 initial PCB revision with ESP32-S3-WROOM-1 N8R8 and RGB LED on GPIO48",
+  "capabilities": {
+    "interfaces": ["wifi-4", "bluetooth-le", "gpio", "spi", "i2c", "uart", "usb", "usb-to-uart"],
+    "buttons": ["reset", "boot"],
+    "subject_level": "development-board",
+    "pcb_revision": "1.0",
+    "rgb_led_gpio": 48
+  },
+  "mechanical": {
+    "envelope_mm": [62.74, 25.4],
+    "form_factor": "breadboard-development-board",
+    "header_rows": 2
+  },
+  "source": {
+    "page_url": "https://www.adafruit.com/product/5336",
+    "url": "https://cdn-shop.adafruit.com/970x728/5336-02.jpg",
+    "type": "specialist-reseller-product-image",
+    "redistribution": "local-only",
+    "selection": {
+      "subject_match": "exact",
+      "subject_level": "development-board",
+      "image_role": "product",
+      "view": "orthographic-top",
+      "review": "pixel-inspected",
+      "revision_evidence": "RGB@IO48 silkscreen; reseller description states RGB LED GPIO48"
+    },
+    "additional_views": [
+      {
+        "name": "isometric",
+        "url": "https://cdn-shop.adafruit.com/970x728/5336-00.jpg",
+        "type": "specialist-reseller-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "isometric-front",
+          "review": "pixel-inspected",
+          "revision_evidence": "RGB@IO48 silkscreen"
+        }
+      },
+      {
+        "name": "bottom",
+        "url": "https://cdn-shop.adafruit.com/970x728/5336-03.jpg",
+        "type": "specialist-reseller-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "orthographic-bottom",
+          "review": "pixel-inspected",
+          "revision_evidence": "ESP32-S3-DevKitC-1 v1.0 backside silkscreen"
+        }
+      },
+      {
+        "name": "connector-front",
+        "url": "https://cdn-shop.adafruit.com/970x728/5336-01.jpg",
+        "type": "specialist-reseller-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "connector-front",
+          "review": "pixel-inspected",
+          "revision_evidence": "dual Micro-USB initial PCB revision"
+        }
+      }
+    ]
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Adafruit Industries",
+      "url": "https://www.adafruit.com/product/5336"
+    }
+  ]
+}

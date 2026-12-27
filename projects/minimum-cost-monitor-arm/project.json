@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "id": "minimum-cost-monitor-arm",
+  "prompt": "成本最低的显示器力臂，可以实现随处悬停",
+  "title": "最低成本随处悬停显示器力臂",
+  "objective": "为常见 2–9 kg、VESA 75/100 显示器建立最低制造成本的桌夹式全动悬臂基线，在 500 mm 水平工作范围和约 320 mm 高度范围内可徒手移动并在松手后保持位置。",
+  "status": "generated_unverified",
+  "successCriteria": [
+    "2–9 kg 负载内可通过单一调力机构完成配重，松手后 10 秒漂移不超过 10 mm",
+    "底座回转、肘部回转、高度、俯仰和屏幕旋转均可调，覆盖 500 mm 最大伸距和约 320 mm 高度行程",
+    "额定负载、1.5 倍静载、桌夹滑移、弹簧防脱和 1000 次原型循环均有可重复验证记录",
+    "主承载、夹持和弹簧防脱路径均为金属，打印件只管理线缆",
+    "结构、BOM、装配、打印辅助件和锁定姿态 FEM 工件均有 SHA-256 登记"
+  ],
+  "constraints": {
+    "costDefinition": "79 元是小批量制造材料与标准件目标估算，不含模具、加工工装、包装、税、运输、认证和零售渠道；单只自制不以此成本为准。",
+    "load": "显示器本体 2–9 kg；超宽屏的偏心和尺寸必须另行核验，不能只看重量。",
+    "mount": "VESA 75×75 / 100×100 mm；桌夹基线适配 20–70 mm 桌板，但桌板边缘承载需单独确认。",
+    "manufacturing": "主承载件为冲压折弯钢件；当前工件是未验证概念，不得据此直接量产。",
+    "safety": "弹簧必须有独立防脱钢索或封闭护罩，所有肩轴必须有机械防退出结构。",
+    "physical": "本次只生成文件，不采购、不加工、不打印、不安装实体设备。"
+  },
+  "assumptions": [
+    "典型目标为 24–32 英寸平面显示器，重心距 VESA 安装面不超过 70 mm。",
+    "水平两个回转自由度与屏幕俯仰依靠可调干摩擦保持；垂直自由度由双拉簧平行四边形机构平衡。",
+    "最低制造成本优先于最轻手感、最低噪声、最薄外观和十年寿命。",
+    "当前仓库没有可锁定的显示器臂、拉簧、肩轴和桌夹机械资产，因此这些采购行保持 MISSING_ASSET，不能伪装成已选 SKU。"
+  ],
+  "openQuestions": [
+    "实际显示器型号、裸机重量、VESA 孔位凹陷和重心偏距",
+    "桌板厚度、材料、边缘到墙距离以及是否允许穿孔安装",
+    "目标是一只自用成品，还是准备做可量产产品"
+  ],
+  "decisions": [
+    {
+      "id": "decision-0001",
+      "question": "最低成本但仍要实现松手即停，应采用哪种主平衡机构？",
+      "decision": "量产基线采用可调双拉簧平行四边形臂；保留气弹簧和恒力弹簧候选。",
+      "rationale": "双拉簧与冲压钢臂的材料成本最低，可通过预紧螺杆覆盖负载区间；关节残余力矩由少量可调摩擦吸收。气弹簧手感更容易做顺滑，恒力弹簧更高级，但采购成本更高。",
+      "decidedAt": "2026-07-18T00:00:00+08:00"
+    },
+    {
+      "id": "decision-0002",
+      "question": "单只自用时是否也应自行制造？",
+      "decision": "不应。若目标只是获得一只成品，优先购买成熟 F80 级 2–9 kg 气弹簧臂。",
+      "rationale": "成熟产品的冲压模具、标准件和供应链成本已经摊薄，自制一只很难同时低于其价格并达到夹具、弹簧、疲劳和防脱安全水平。",
+      "decidedAt": "2026-07-18T00:00:01+08:00"
+    }
+  ],
+  "viewer": {
+    "designHighlights": [
+      "双拉簧平行四边形负责高度悬停，两个水平转轴和 VESA 俯仰关节使用可调摩擦",
+      "500 mm 最大伸距、约 320 mm 高度行程、2–9 kg 负载、VESA 75/100",
+      "双片冲压钢壳点焊成闭口连杆，形成全部承载路径；打印件只做可省略的线缆夹",
+      "79 元为小批量制造目标估算；单只购买优先选成熟 F80 级气弹簧臂"
+    ],
+    "referenceImages": [
+      {
+        "id": "nb-f80-reference",
+        "title": "North Bayou F80 商用品类基准",
+        "caption": "用于核对 2–9 kg 与 VESA 75/100 的成熟商品边界，不代表复制其内部结构。",
+        "sourceName": "North Bayou",
+        "sourceUrl": "https://www.northbayou.co.za/product/f80-gas-strut-desktop-mount/",
+        "imageUrl": null
+      },
+      {
+        "id": "ergotron-cf-reference",
+        "title": "Ergotron Constant Force 高端手感基准",
+        "caption": "用于对比恒力技术与最低成本双拉簧方案的定位差异。",
+        "sourceName": "Ergotron",
+        "sourceUrl": "https://www.ergotron.com/en-us/company/cf-technology",
+        "imageUrl": null
+      }
+    ]
+  },
+  "costBaseline": {
+    "currency": "CNY",
+    "basis": "small-batch target estimate, excluding tooling and channel costs",
+    "selectedTotal": 79,
+    "items": [
+      {
+        "item": "冲压折弯钢件与 VESA 板",
+        "estimate": 24
+      },
+      {
+        "item": "双拉簧与调力螺杆",
+        "estimate": 13
+      },
+      {
+        "item": "M8 肩轴、POM/金属垫片与防退件",
+        "estimate": 15
+      },
+      {
+        "item": "桌夹丝杆、压脚与防滑垫",
+        "estimate": 12
+      },
+      {
+        "item": "表面处理、线缆件与紧固件",
+        "estimate": 15
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "design-minimum-cost-arm",
+      "title": "生成最低成本结构、BOM、装配与候选比较",
+      "status": "generated",
+      "owner": "agent",
+      "capability": "engineering.structure-planning",
+      "dependsOn": [],
+      "tool": "engineering.structure-planning.optimize-assembly",
+      "inputs": [
+        "inputs/structure.yaml",
+        "inputs/interfaces.json"
+      ],
+      "outputs": [],
+      "acceptanceCriteria": [
+        "候选按成本优先排序",
+        "承载路径不使用打印件"
+      ],
+      "blockers": [
+        "拉簧、肩轴、桌夹和实际钢材尚无锁定机械 Asset"
+      ],
+      "executions": [],
+      "notes": []
+    },
+    {
+      "id": "model-cable-clips",
+      "title": "生成非承载线缆夹 STEP/STL/GLB/3MF",
+      "status": "generated",
+      "owner": "agent",
+      "capability": "manufacturing.3d-printing",
+      "dependsOn": [
+        "design-minimum-cost-arm"
+      ],
+      "tool": "manufacturing.3d-printing.generate-parts",
+      "inputs": [
+        "inputs/printing.json"
+      ],
+      "outputs": [],
+      "acceptanceCriteria": [
+        "单件适配 A1 mini",
+        "不进入承载路径"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": []
+    },
+    {
+      "id": "screen-locked-pose",
+      "title": "筛查满伸锁定姿态下的钢件强度和挠度",
+      "status": "generated_unverified",
+      "owner": "agent",
+      "capability": "engineering.fem",
+      "dependsOn": [
+        "design-minimum-cost-arm"
+      ],
+      "tool": "engineering.fem.analyze",
+      "inputs": [
+        "inputs/fem.yaml"
+      ],
+      "outputs": [],
+      "acceptanceCriteria": [
+        "额定载荷和侧向操作载荷都有报告",
+        "明确不把锁定姿态 FEM 当成运动与疲劳证明"
+      ],
+      "blockers": [
+        "需实物验证弹簧曲线、关节疲劳、夹具滑移和桌板承载"
+      ],
+      "executions": [],
+      "notes": []
+    }
+  ],
+  "outputs": [],
+  "validation": {
+    "status": "generated_unverified",
+    "notes": [
+      "锁定满伸姿态的梁单元筛查无失败项：最低安全系数 3.27，最大节点位移 0.503 mm。",
+      "材料、截面、肩轴与连接能力均为未验证输入，因此 FEM 状态保持 UNVERIFIED。",
+      "弹簧力矩曲线、关节摩擦与磨损、夹具滑移、桌板局部压溃和循环寿命必须通过实物样机验证。",
+      "Viewer 渲染不是设计放行证据。"
+    ]
+  },
+  "artifacts": [
+    {
+      "id": "artifact-0001",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "optimization.structure_json",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/optimization.json",
+      "bytes": 36496,
+      "sha256": "b5ad09ed57147f820d0630d591a747c750268e2aaee6df462775903c9366c854",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0002",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "plan.structure_json",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/plan.json",
+      "bytes": 9741,
+      "sha256": "51e2afa6712a6dc925831be752bc2dd0d53c6654d0189331ab3f8e174e8909a5",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0003",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "bom.structure_json",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/bom.json",
+      "bytes": 2222,
+      "sha256": "8f24a3a0f89432c0c1e5672ef3a104a244ed2673e3a7afd623a89df2b822521b",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0004",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.structure_csv",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/cut-list.csv",
+      "bytes": 1099,
+      "sha256": "6f831424818ce79fe1cdf4746e121709438407db3f14f9ac7d6651d588d2f801",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0005",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "assembly.structure_json",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/assembly.json",
+      "bytes": 3354,
+      "sha256": "e760143051e6f808bb045ca0752778cadd23888f63ef1e100af5c2776e037e65",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0006",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "preview.structure_glb",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/preview.glb",
+      "bytes": 20324,
+      "sha256": "8c9c84a40dd8dec6604c3c3895a84a964c9330815913f92eba358143bf38af74",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0007",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "preview.structure_glb",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/candidates/twin-extension-spring/preview.glb",
+      "bytes": 20324,
+      "sha256": "8c9c84a40dd8dec6604c3c3895a84a964c9330815913f92eba358143bf38af74",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0008",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "preview.structure_glb",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/candidates/commodity-gas-strut/preview.glb",
+      "bytes": 20324,
+      "sha256": "8c9c84a40dd8dec6604c3c3895a84a964c9330815913f92eba358143bf38af74",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0009",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "preview.structure_glb",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/candidates/constant-force-spring/preview.glb",
+      "bytes": 20324,
+      "sha256": "8c9c84a40dd8dec6604c3c3895a84a964c9330815913f92eba358143bf38af74",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0010",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "model.fem_input",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/fem-input.yaml",
+      "bytes": 3280,
+      "sha256": "f08efccb7b359d37072e984ca1d062031d09ba853e60d5c7c81ec18623243f25",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0011",
+      "task": "design-minimum-cost-arm",
+      "module": "engineering.structure-planning",
+      "type": "validation.structure_screening",
+      "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/screening.json",
+      "bytes": 196,
+      "sha256": "92fa5bef42d47cf50831de272e07dbe7312fb727035b15cf36649a3100c41ca0",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0012",
+      "task": "model-cable-clips",
+      "module": "manufacturing.3d-printing",
+      "type": "manifest.printed_kit",
+      "path": "modules/3d-printing/artifacts/minimum-cost-monitor-arm/generated-v1/kit.json",
+      "bytes": 1674,
+      "sha256": "bedf794cee84f190b8ba85fd6c0830c33711c870ab6815efd6248997dd9bfdf3",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0013",
+      "task": "model-cable-clips",
+      "module": "manufacturing.3d-printing",
+      "type": "preview.glb",
+      "path": "modules/3d-printing/artifacts/minimum-cost-monitor-arm/generated-v1/preview.glb",
+      "bytes": 1728,
+      "sha256": "4d6db62ac9630b6c67f777d8684189a822c05f9351177dab0532ae61fb2e3e09",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0014",
+      "task": "model-cable-clips",
+      "module": "manufacturing.3d-printing",
+      "type": "print.3mf",
+      "path": "modules/3d-printing/artifacts/minimum-cost-monitor-arm/generated-v1/print-kit.3mf",
+      "bytes": 1221,
+      "sha256": "e597423c1f24ba36df69d12493e753bae847d99f7bc89aa556f80154172b6a75",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0015",
+      "task": "model-cable-clips",
+      "module": "manufacturing.3d-printing",
+      "type": "validation.geometry",
+      "path": "modules/3d-printing/artifacts/minimum-cost-monitor-arm/generated-v1/validation.json",
+      "bytes": 385,
+      "sha256": "37b45b8319926d8b56af51a1186b522f278c88270926aff2b902c81f6c5ed9c1",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0016",
+      "task": "screen-locked-pose",
+      "module": "engineering.fem",
+      "type": "report.fem_json",
+      "path": "modules/fem/artifacts/minimum-cost-monitor-arm/generated-v1/report.json",
+      "bytes": 24298,
+      "sha256": "605728bf11aafbbd4a7d8124a6efac7f4145d422f837e454cc8c24ad58a94c4d",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    },
+    {
+      "id": "artifact-0017",
+      "task": "screen-locked-pose",
+      "module": "engineering.fem",
+      "type": "report.fem_html",
+      "path": "modules/fem/artifacts/minimum-cost-monitor-arm/generated-v1/report.html",
+      "bytes": 4865197,
+      "sha256": "ad0b023297acbb09845014322ab9ab38a7a77c66a6f278e5d1ff37b51b83e8e3",
+      "recordedAt": "2026-07-18T15:59:55.383Z"
+    }
+  ],
+  "generation": {
+    "status": "generated",
+    "revision": 1,
+    "plannedAt": "2026-07-18T15:59:55.383Z",
+    "generatedAt": "2026-07-18T15:59:55.383Z",
+    "recipe": "projects/minimum-cost-monitor-arm/generate.json",
+    "steps": [
+      {
+        "id": "structure",
+        "module": "engineering.structure-planning",
+        "command": "optimize-assembly",
+        "dependsOn": []
+      },
+      {
+        "id": "printing",
+        "module": "manufacturing.3d-printing",
+        "command": "generate-parts",
+        "dependsOn": [
+          "structure"
+        ]
+      },
+      {
+        "id": "fem",
+        "module": "engineering.fem",
+        "command": "analyze",
+        "dependsOn": [
+          "structure"
+        ]
+      }
+    ],
+    "outputs": 17
+  },
+  "updatedAt": "2026-07-18T15:59:55.383Z"
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "revision": 1,
+  "commands": [
+    {
+      "id": "electronics",
+      "module": "engineering.electronics-planning",
+      "command": "generate",
+      "dependsOn": [],
+      "args": [
+        "../../projects/esp32-s3-hil-fixture/inputs/electronics/design.json",
+        "--out",
+        "artifacts/esp32-s3-hil-fixture/linked-v1"
+      ]
+    }
+  ],
+  "artifacts": [
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "plan.electronics_json", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/plan.json"},
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "bom.electronics_json", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/bom.json"},
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "viewer.electronics_json", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/electronics-viewer.json"},
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "diagram.electronics_json", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/diagram.json"},
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "catalog.electronics_components", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/component-catalog.json"},
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "procurement.electronics_json", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/procurement.json"},
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "lock.electronics_assets", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/asset-lock.json"},
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "bundle.electronics", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/electronics-kit.json"},
+    {"task": "build-electronics", "module": "engineering.electronics-planning", "type": "validation.electronics", "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/validation.json"}
+  ]
+}

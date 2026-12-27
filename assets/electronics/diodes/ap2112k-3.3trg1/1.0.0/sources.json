@@ -1,0 +1,29 @@
+{
+  "derived": {
+    "appearance_sha256": "82c62e1c007413632e5de0f3ab32a6602ebde36589cec0841d0ea2560c4e2ff0",
+    "height": 700,
+    "processing": "manufacturer-package-data,orthographic-top-render",
+    "width": 900
+  },
+  "derived_views": {
+    "primary": {
+      "appearance_sha256": "82c62e1c007413632e5de0f3ab32a6602ebde36589cec0841d0ea2560c4e2ff0",
+      "height": 700,
+      "processing": "manufacturer-package-data,orthographic-top-render",
+      "width": 900
+    }
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": "https://www.diodes.com/datasheet/download/AP2112.pdf",
+      "redistribution": "local-only",
+      "resource_url": null,
+      "retrieved_at": "2026-11-10T10:41:44.291586+00:00",
+      "type": "manufacturer-package-data-derived",
+      "view_name": "primary"
+    }
+  ]
+}

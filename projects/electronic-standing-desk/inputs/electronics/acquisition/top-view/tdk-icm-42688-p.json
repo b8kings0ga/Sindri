@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.3",
+  "source": {"page_url": "https://www.invensense.tdk.com/en-us/products/6-axis/icm-42688-p", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [3, 2.5], "pin_count": 14, "package_family": "LGA", "hide_pads": true}
+}

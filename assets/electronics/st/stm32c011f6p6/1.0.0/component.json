@@ -1,0 +1,64 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "st.stm32c011f6p6",
+  "capabilities": {
+    "flash_kb": 32,
+    "interfaces": [
+      "i2c",
+      "spi",
+      "usart",
+      "crc",
+      "watchdog"
+    ],
+    "supply_voltage_max_v": 3.6
+  },
+  "category": "microcontroller",
+  "description": "48 MHz Cortex-M0+ low-power handset microcontroller",
+  "files": [
+    {
+      "bytes": 9734,
+      "path": "appearance.webp",
+      "sha256": "9ad051d6b437f4a31c9365ba30fe6bd9f581d61028e891b027a8fdc6c273f5d8"
+    },
+    {
+      "bytes": 312,
+      "path": "symbol.svg",
+      "sha256": "732140ffba732c1e59e2aaef7c4816f639c15c050805a104a56eaab418c6d93f"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 772,
+      "path": "sources.json",
+      "sha256": "5bb4746d41489ca469728414a9a0e01cd6090e760d64ea81b1e2b52cda4b0f2f"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "STMicroelectronics",
+  "manufacturer_slug": "st",
+  "mechanical": {
+    "envelope_mm": [
+      6.5,
+      6.4,
+      1.2
+    ]
+  },
+  "mpn": "STM32C011F6P6",
+  "mpn_slug": "stm32c011f6p6",
+  "package": "TSSOP-20",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "STMicroelectronics",
+      "url": "https://www.st.com/en/microcontrollers-microprocessors/stm32c011f6.html"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

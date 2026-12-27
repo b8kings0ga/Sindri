@@ -1,0 +1,43 @@
+{
+  "asset_id": "mean-well.gst25a05-p1j",
+  "revision": "1.0.0",
+  "manufacturer": "MEAN WELL",
+  "manufacturer_slug": "mean-well",
+  "mpn": "GST25A05-P1J",
+  "mpn_slug": "gst25a05-p1j",
+  "category": "external-power-supply",
+  "package": "desktop-adapter-2.1mm-dc-plug",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "External regulated 5V 4A desktop AC/DC adapter",
+  "capabilities": {
+    "interfaces": ["ac-input", "5v-dc"],
+    "voltage_v": 5,
+    "current_a": 4,
+    "power_w": 20
+  },
+  "mechanical": {
+    "envelope_mm": [79, 54, 33]
+  },
+  "render": {
+    "size": [640, 420],
+    "color": "#18221d",
+    "accent": "#b58b55"
+  },
+  "source": {
+    "page_url": "https://www.meanwell.com/webapp/product/search.aspx?prod=GST25A",
+    "type": "manufacturer-product-page",
+    "redistribution": "local-only"
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "SOURCE_VERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "MEAN WELL",
+      "url": "https://www.meanwell.com/webapp/product/search.aspx?prod=GST25A"
+    }
+  ]
+}

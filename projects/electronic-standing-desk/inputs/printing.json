@@ -1,0 +1,42 @@
+{
+  "schema_version": "2.0",
+  "variables_file": "interfaces.json",
+  "design_id": "electronic-standing-desk-print-kit",
+  "title": "Electronic standing desk printed parts",
+  "revision": 4,
+  "package": "print-kit.3mf",
+  "printer_envelope_mm": [170, 170, 170],
+  "structure_interface": "60 x 40 x 3 mm steel top rails; printed parts are non-structural guards, housings and routing aids.",
+  "engineering_notes": [
+    "Motor, PCB, display, switch and cable interfaces require first-article measurement before release.",
+    "No printed part has completed fit, thermal, fatigue or proof validation.",
+    "Printed parts must not carry the desktop or prevent collapse."
+  ],
+  "parts": [
+    {
+      "id": "controller-enclosure",
+      "quantity": 1,
+      "interface": "150 x 70 mm controller PCB envelope"
+    },
+    {
+      "id": "motor-cover",
+      "quantity": 2,
+      "interface": "57 x 57 x 57 mm NEMA23 motor and coupler guard"
+    },
+    {
+      "id": "handset-enclosure",
+      "quantity": 1,
+      "interface": "100 x 45 mm handset PCB/display envelope"
+    },
+    {
+      "id": "limit-switch-bracket",
+      "quantity": 2,
+      "interface": "24 x 18 x 12 mm sealed switch envelope"
+    },
+    {
+      "id": "cable-guide-clip",
+      "quantity": 6,
+      "interface": "6 mm moving cable bundle"
+    }
+  ]
+}

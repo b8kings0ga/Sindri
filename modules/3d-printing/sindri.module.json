@@ -2,32 +2,24 @@
   "$schema": "../../schemas/module.schema.json",
   "id": "manufacturing.3d-printing",
   "name": "3D Printing",
-  "version": "0.1.0",
-  "description": "Generate, validate, inspect and human-approve printable 3D products.",
+  "version": "0.2.0",
+  "description": "Package verified CAD, perform real slicing checks and enforce human-approved physical printing.",
   "inputs": [
-    "product.prompt",
-    "product.dimensions",
-    "product.material_constraints",
-    "product.fit_tolerances",
+    "manifest.cad",
+    "print.3mf",
     "manufacturing.printer_profile"
   ],
   "artifacts": [
-    "cad.step",
-    "mesh.stl",
     "preview.glb",
     "print.3mf",
     "print.gcode_3mf",
     "validation.geometry",
-    "validation.slice"
+    "validation.slice",
+    "manifest.printed_kit"
   ],
   "commands": {
-    "develop": {
-      "argv": ["npm", "run", "local"],
-      "cwd": ".",
-      "effect": "artifacts"
-    },
-    "publish": {
-      "argv": ["npm", "run", "cad:publish", "--"],
+    "package": {
+      "argv": ["uv", "run", "python", "scripts/package_print.py"],
       "cwd": ".",
       "effect": "artifacts"
     },
@@ -53,7 +45,7 @@
     }
   },
   "localApi": {
-    "baseUrl": "http://127.0.0.1:8789",
+    "baseUrl": "http://127.0.0.1:8791",
     "events": "/api/events",
     "state": "/api/state"
   },

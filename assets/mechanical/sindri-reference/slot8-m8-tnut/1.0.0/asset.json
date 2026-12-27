@@ -1,0 +1,61 @@
+{
+  "asset_id": "sindri-reference.slot8-m8-tnut",
+  "category": "t-nut",
+  "compatibility": "compatibility.yaml",
+  "description": "Representative M8 sliding T-nut for an 8 mm profile slot.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 135,
+      "path": "geometry.yaml",
+      "sha256": "c5f6c0d6e7d5995adbb17a9dd3dbfbba00a3431401c7e6ac0a671d5b550b2f42"
+    },
+    {
+      "bytes": 177,
+      "path": "engineering.yaml",
+      "sha256": "674ceac22e5ad27c674ec8a261e4b50da7006a9ee9eb8ceaae742c4533968105"
+    },
+    {
+      "bytes": 86,
+      "path": "compatibility.yaml",
+      "sha256": "1669520a4a3def599271349d227ee54bcc5026d88b86a4a78cabba485c9b309d"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 1468,
+      "path": "preview.glb",
+      "sha256": "cd3c846ada5f35437b7b82922d6830d1db0e5cb3115dc785ba9212781bcaf2bb"
+    },
+    {
+      "bytes": 18419,
+      "path": "model.step",
+      "sha256": "75d28718c4909349a04d9bd25d61f7f79ec512cda7dc37b1b9a4e84d16aff2a7"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Slot 8 M8 T Nut",
+  "model_file": "model.step",
+  "model_slug": "slot8-m8-tnut",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      16,
+      8,
+      5
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M8"
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

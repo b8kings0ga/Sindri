@@ -1,0 +1,61 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "stepperonline.23hs45-4204d-e1000",
+  "capabilities": {
+    "current_a": 4.2,
+    "holding_torque_nm": 3.0,
+    "interfaces": [
+      "motor-4wire",
+      "incremental-encoder"
+    ]
+  },
+  "category": "closed-loop-stepper",
+  "description": "",
+  "files": [
+    {
+      "bytes": 101248,
+      "path": "appearance.webp",
+      "sha256": "a63042187d06096ee0dd34c67c85ba9a196483eb33427d66637c6b6fb75b07b3"
+    },
+    {
+      "bytes": 439,
+      "path": "symbol.svg",
+      "sha256": "e1b037f6371fa263574f43c12b9c14748e22f691acde312d5e367d225a960747"
+    },
+    {
+      "bytes": 676,
+      "path": "pins.json",
+      "sha256": "97a3da812d9d57372a9542d6fb9bc1d40c8080028431b24473a1bd7167999d87"
+    },
+    {
+      "bytes": 801,
+      "path": "sources.json",
+      "sha256": "1bc10bbc505522ba22f99f0e01de4b62a95389546150717aae22bb69fa71d199"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "StepperOnline",
+  "manufacturer_slug": "stepperonline",
+  "mechanical": {
+    "envelope_mm": [
+      57,
+      57,
+      138
+    ]
+  },
+  "mpn": "23HS45-4204D-E1000",
+  "mpn_slug": "23hs45-4204d-e1000",
+  "package": "assembly",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "StepperOnline",
+      "url": "https://www.omc-stepperonline.com/nema-23-closed-loop-stepper-motor-3-0nm-424oz-in-encoder-1000ppr-4000cpr-23hs45-4204d-e1000"
+    }
+  ],
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

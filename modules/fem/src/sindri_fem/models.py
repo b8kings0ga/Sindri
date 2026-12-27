@@ -87,6 +87,8 @@ class Connection(StrictModel):
     stiffness: SixDofStiffness
     source: str
     verified: bool = False
+    max_joint_translation_mm: float | None = Field(default=None, gt=0)
+    max_joint_rotation_deg: float | None = Field(default=None, gt=0)
 
 
 class Member(StrictModel):

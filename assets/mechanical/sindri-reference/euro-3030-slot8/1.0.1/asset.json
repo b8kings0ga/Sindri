@@ -1,0 +1,60 @@
+{
+  "asset_id": "sindri-reference.euro-3030-slot8",
+  "category": "extrusion-profile",
+  "compatibility": "compatibility.yaml",
+  "description": "Supplier-neutral Euro metric 30 x 30 mm slot-8 extrusion profile.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 326,
+      "path": "geometry.yaml",
+      "sha256": "301375abaf0efbf167306285df3e5ba08005b895e6fde652d030fb9bf4fefd03"
+    },
+    {
+      "bytes": 389,
+      "path": "engineering.yaml",
+      "sha256": "95965e3e16920bc4895a83824ebed5faab87f086e3ab707e6997e22d3164f9d1"
+    },
+    {
+      "bytes": 110,
+      "path": "compatibility.yaml",
+      "sha256": "da98d872dd8c880b175771bdb5bd5cf47c68dff1ea35e44ae02c5f82ee63d4c0"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 328316,
+      "path": "preview.glb",
+      "sha256": "2e0579607bc004924665809d83a61fd26b72c8cc89110cde3c684f8190bf952e"
+    },
+    {
+      "bytes": 232611,
+      "path": "model.step",
+      "sha256": "5b19fb2befa6982fe93bb6e69f0c7183c8c1a1200f0b54b0b06e877098fdcbad"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 3030 Slot 8",
+  "model_file": "model.step",
+  "model_slug": "euro-3030-slot8",
+  "preview": "preview.glb",
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      30,
+      30,
+      6000
+    ],
+    "series": "3030",
+    "slot_width_mm": 8
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "81ef8f8a7df310f7851b6d601c547ae41a5a0f7def50473102984f313327e444",
+    "height": 290,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 623
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "45a0fa40cac81c5675d44a998d776e1d87882cb2e47e0360d7a80f04d4c9a510",
+      "page_url": "https://www.ti.com/product/AM26C32/part-details/AM26C32IDR",
+      "redistribution": "local-only",
+      "resource_url": "https://www.ti.com/content/dam/ticom/images/products/package/d/d0016a.png",
+      "retrieved_at": "2026-07-18T15:15:02.278759+00:00",
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

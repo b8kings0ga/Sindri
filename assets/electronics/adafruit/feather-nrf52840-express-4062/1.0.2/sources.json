@@ -1,0 +1,130 @@
+{
+  "derived": {
+    "appearance_sha256": "4d3d254d46366317592950b631975c06031d59450f442dd80b5e4abb850982b6",
+    "height": 728,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 970
+  },
+  "derived_views": {
+    "bottom": {
+      "appearance_sha256": "72c3fe9f73aa65c6aebee33eca16631d0eb8dc50404a047f5ae6bb263c452e9a",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    },
+    "connector-front": {
+      "appearance_sha256": "9b437510a001d7e61be417c6ce294a62b5e055e9a8be88033af5af89f0d6a685",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    },
+    "connector-side": {
+      "appearance_sha256": "bf1d7992dd696cae44475898261776ebceefca81540267e2f9e81bee7d29e942",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    },
+    "isometric": {
+      "appearance_sha256": "8bee5317340d0542bd002bdf61b85a6712aecadb424775b01802a7a4ba61a799",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    },
+    "primary": {
+      "appearance_sha256": "4d3d254d46366317592950b631975c06031d59450f442dd80b5e4abb850982b6",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    }
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "b339642a40b7dee35fdf671e481f00f9cd5e5cbad2481366a5ac1135b768e1d0",
+      "page_url": "https://www.adafruit.com/product/4062",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/4062-03.jpg",
+      "retrieved_at": "2026-07-22T09:05:21.784329+00:00",
+      "selection": {
+        "context": "official-kit-photo-with-loose-headers",
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "orthographic-top"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "primary"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "074809f735972837a3b00b05aef468e0b95bdcf9a3cf1176a20c7570fbc9229d",
+      "page_url": "https://www.adafruit.com/product/4062",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/4062-02.jpg",
+      "retrieved_at": "2026-07-22T09:05:23.601819+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "isometric-front"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "isometric"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "879120d266aad3f52965c0753bf6f60c32d374927948f3955e8baa1f1a46d5a5",
+      "page_url": "https://www.adafruit.com/product/4062",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/4062-00.jpg",
+      "retrieved_at": "2026-07-22T09:05:25.060209+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "connector-front"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "connector-front"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "1c1ecb9022fa198d438d01a7847a02286d85ce1f22f652d67eb90c4d9f2f2106",
+      "page_url": "https://www.adafruit.com/product/4062",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/4062-01.jpg",
+      "retrieved_at": "2026-07-22T09:05:26.705687+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "connector-side"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "connector-side"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "b3273131f921eb78294cf2a15594257e925f2075121f7151d793065f4a89279e",
+      "page_url": "https://www.adafruit.com/product/4062",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/4062-04.jpg",
+      "retrieved_at": "2026-07-22T09:05:28.681799+00:00",
+      "selection": {
+        "context": "official-scale-reference-photo",
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "orthographic-bottom"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "bottom"
+    }
+  ]
+}

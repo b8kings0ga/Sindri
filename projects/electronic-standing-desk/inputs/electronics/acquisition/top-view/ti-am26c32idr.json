@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.1",
+  "source": {"page_url": "https://www.ti.com/product/AM26C32/part-details/AM26C32IDR", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [9.9, 3.9], "pin_count": 16, "package_family": "SOIC"}
+}

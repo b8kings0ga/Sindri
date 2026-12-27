@@ -1,0 +1,17 @@
+schema_version: '1.0'
+material: 6063-T5 baseline
+elastic_modulus_mpa: 69000
+shear_modulus_mpa: 25800
+poisson_ratio: 0.33
+yield_strength_mpa: 110
+area_mm2: 224
+iy_mm4: 29472
+iz_mm4: 29472
+torsion_j_mm4: 58944
+mass_kg_per_m: 0.605
+cost_cny_per_m: 48
+stock_lengths_mm:
+- 6000
+verified: false
+source: Sindri supplier-neutral engineering baseline; verify against purchased supplier
+  evidence.

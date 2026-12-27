@@ -1,0 +1,14 @@
+schema_version: '1.0'
+kind: compression-jack
+units: mm
+visual_fidelity: official-drawing-derived
+parameters:
+  stem_diameter_mm: 12
+  adjustment_length_mm: 60
+  pad_diameter_mm: 50
+  pad_thickness_mm: 14.5
+  rubber_diameter_mm: 46
+  rubber_thickness_mm: 3.5
+  nut_across_flats_mm: 19
+  nut_height_mm: 10
+  nut_position_mm: 43

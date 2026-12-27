@@ -1,0 +1,47 @@
+{
+  "legacyReadOnly": true,
+  "schemaVersion": 2,
+  "revision": 1,
+  "commands": [
+    {
+      "id": "structure",
+      "module": "engineering.structure-planning",
+      "command": "optimize-assembly",
+      "args": ["../../projects/minimum-cost-monitor-arm/inputs/structure.yaml", "--out", "artifacts/minimum-cost-monitor-arm/generated-v1"]
+    },
+    {
+      "id": "printing",
+      "module": "manufacturing.3d-printing",
+      "command": "generate-parts",
+      "dependsOn": ["structure"],
+      "args": ["../../projects/minimum-cost-monitor-arm/inputs/printing.json", "--out", "artifacts/minimum-cost-monitor-arm/generated-v1"]
+    },
+    {
+      "id": "fem",
+      "module": "engineering.fem",
+      "command": "analyze",
+      "dependsOn": ["structure"],
+      "args": ["../structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/fem-input.yaml", "--out", "artifacts/minimum-cost-monitor-arm/generated-v1"],
+      "acceptedExitCodes": [0, 3, 4]
+    }
+  ],
+  "artifacts": [
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "optimization.structure_json", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/optimization.json"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "plan.structure_json", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/plan.json"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "bom.structure_json", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/bom.json"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "cut_list.structure_csv", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/cut-list.csv"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "assembly.structure_json", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/assembly.json"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "preview.structure_glb", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/preview.glb"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "preview.structure_glb", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/candidates/twin-extension-spring/preview.glb"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "preview.structure_glb", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/candidates/commodity-gas-strut/preview.glb"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "preview.structure_glb", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/candidates/constant-force-spring/preview.glb"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "model.fem_input", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/fem-input.yaml"},
+    {"task": "design-minimum-cost-arm", "module": "engineering.structure-planning", "type": "validation.structure_screening", "path": "modules/structure-planning/artifacts/minimum-cost-monitor-arm/generated-v1/screening.json"},
+    {"task": "model-cable-clips", "module": "manufacturing.3d-printing", "type": "manifest.printed_kit", "path": "modules/3d-printing/artifacts/minimum-cost-monitor-arm/generated-v1/kit.json"},
+    {"task": "model-cable-clips", "module": "manufacturing.3d-printing", "type": "preview.glb", "path": "modules/3d-printing/artifacts/minimum-cost-monitor-arm/generated-v1/preview.glb"},
+    {"task": "model-cable-clips", "module": "manufacturing.3d-printing", "type": "print.3mf", "path": "modules/3d-printing/artifacts/minimum-cost-monitor-arm/generated-v1/print-kit.3mf"},
+    {"task": "model-cable-clips", "module": "manufacturing.3d-printing", "type": "validation.geometry", "path": "modules/3d-printing/artifacts/minimum-cost-monitor-arm/generated-v1/validation.json"},
+    {"task": "screen-locked-pose", "module": "engineering.fem", "type": "report.fem_json", "path": "modules/fem/artifacts/minimum-cost-monitor-arm/generated-v1/report.json"},
+    {"task": "screen-locked-pose", "module": "engineering.fem", "type": "report.fem_html", "path": "modules/fem/artifacts/minimum-cost-monitor-arm/generated-v1/report.html"}
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "isometric-front",
+  "asset_id": "adafruit.feather-nrf52840-express-4062",
+  "capabilities": {
+    "battery_charging": true,
+    "interfaces": [
+      "bluetooth-le",
+      "gpio",
+      "spi",
+      "i2c",
+      "uart",
+      "usb",
+      "swd"
+    ],
+    "subject_level": "development-board"
+  },
+  "category": "development-board",
+  "description": "Adafruit Feather nRF52840 Express Bluetooth LE development board",
+  "files": [
+    {
+      "bytes": 514880,
+      "path": "appearance.webp",
+      "sha256": "8bee5317340d0542bd002bdf61b85a6712aecadb424775b01802a7a4ba61a799"
+    },
+    {
+      "bytes": 303,
+      "path": "symbol.svg",
+      "sha256": "361cc7cc9806518e2198e7ad7d245b01e0eb04e7c30cd160548c8cb7b4cd2041"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 878,
+      "path": "sources.json",
+      "sha256": "ec280edef4516ecd1f3f6d8ea3beeaed0dc32d871e8a09a1d0a755b601492834"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Adafruit Industries",
+  "manufacturer_slug": "adafruit",
+  "mechanical": {
+    "envelope_mm": [
+      51,
+      23,
+      7.2
+    ],
+    "form_factor": "adafruit-feather",
+    "header_rows": 2
+  },
+  "mpn": "4062",
+  "mpn_slug": "feather-nrf52840-express-4062",
+  "package": "adafruit-feather",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Adafruit Industries",
+      "url": "https://www.adafruit.com/product/4062"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

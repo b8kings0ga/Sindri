@@ -1,0 +1,9 @@
+schema_version: '1.0'
+sources:
+- type: generated-reference
+  retrieved_at: null
+  redistribution: repository
+  verified: false
+limitations:
+- Representative wide backing plate and tubular spacer geometry is not supplier manufacturing CAD.
+- Wall anchor bolts must be selected after the actual substrate is identified.

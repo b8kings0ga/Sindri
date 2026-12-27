@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.1",
+  "source": {"page_url": "https://www.allegromicro.com/en/products/sense/current-sensor-ics/integrated-current-sensors/acs724-5", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [10, 7.5], "pin_count": 8, "package_family": "SOIC"}
+}

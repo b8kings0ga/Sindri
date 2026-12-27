@@ -1,0 +1,92 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "appearances": [
+    {
+      "image_role": "product",
+      "name": "primary",
+      "path": "appearance.webp",
+      "view": "orthographic-top"
+    },
+    {
+      "image_role": "product",
+      "name": "isometric",
+      "path": "appearance-isometric.webp",
+      "view": "isometric-front"
+    }
+  ],
+  "asset_id": "raspberry-pi.pico-w-sc0918",
+  "capabilities": {
+    "buttons": [
+      "bootsel"
+    ],
+    "interfaces": [
+      "wifi-4",
+      "bluetooth-5.2",
+      "gpio",
+      "spi",
+      "i2c",
+      "uart",
+      "usb",
+      "pio"
+    ],
+    "onboard_flash_mb": 2,
+    "subject_level": "development-board"
+  },
+  "category": "development-board",
+  "description": "Raspberry Pi Pico W RP2040 wireless microcontroller board without headers",
+  "files": [
+    {
+      "bytes": 710406,
+      "path": "appearance.webp",
+      "sha256": "b6ee740236815b08c80c4db10e1b4f375848963b565cb184f208cdc250bfdaff"
+    },
+    {
+      "bytes": 120038,
+      "path": "appearance-isometric.webp",
+      "sha256": "7f1da2a8b95028408d8809f6c8e8391b9fd52521075c9586e7fa9f67f6e48b9f"
+    },
+    {
+      "bytes": 305,
+      "path": "symbol.svg",
+      "sha256": "e7b2e7abeabcc745054b4fd198b1c467fc4f00ff6a2a0d22030da1ea6021fb4e"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 2324,
+      "path": "sources.json",
+      "sha256": "b85fe7fc446fa75f7928ea4b5b153e296e39afbb4d1094c37c598eccc249fa1d"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Raspberry Pi Ltd",
+  "manufacturer_slug": "raspberry-pi",
+  "mechanical": {
+    "envelope_mm": [
+      51,
+      21,
+      3.9
+    ],
+    "form_factor": "raspberry-pi-pico",
+    "header_rows": 2
+  },
+  "mpn": "SC0918",
+  "mpn_slug": "pico-w-sc0918",
+  "package": "raspberry-pi-pico",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

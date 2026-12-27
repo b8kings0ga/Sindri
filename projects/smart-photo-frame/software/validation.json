@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "status": "GENERATED_UNVERIFIED",
+  "tested_at": "2026-07-22T12:11:49+08:00",
+  "automated_tests": {
+    "command": "uv run pytest",
+    "passed": 7,
+    "failed": 0
+  },
+  "headless_smoke": {
+    "video_driver": "dummy",
+    "display_enabled": true,
+    "health_endpoint": {"status": "ok", "photos": 0, "used_bytes": 0}
+  },
+  "physical_tests": {
+    "power": "NOT_PERFORMED",
+    "fit": "NOT_PERFORMED",
+    "thermal_soak": "NOT_PERFORMED",
+    "stand_stability": "NOT_PERFORMED"
+  }
+}

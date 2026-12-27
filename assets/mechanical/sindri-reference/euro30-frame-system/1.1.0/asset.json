@@ -1,0 +1,56 @@
+{
+  "asset_id": "sindri-reference.euro30-frame-system",
+  "category": "frame-system",
+  "compatibility": "compatibility.yaml",
+  "description": "Supplier-neutral Euro 3030 slot-8 frame system mapped to source-backed MISUMI HBLFSN6 M6 joint hardware.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 914,
+      "path": "compatibility.yaml",
+      "sha256": "619ef52fa7bb3a6fe678be818c5d4c13a5e479fe25489adc3bfa567e0947d3a0"
+    },
+    {
+      "bytes": 153,
+      "path": "engineering.yaml",
+      "sha256": "54c9396d4ff816ba0fe6c38a2b40a6f1a6a53b79ca01879d6f3d3bde1e3f7ed5"
+    },
+    {
+      "bytes": 520,
+      "path": "geometry.yaml",
+      "sha256": "79253f9ca6390e9151052474d00db6f1564f9eeb894839db7d310ad3c37ef48b"
+    },
+    {
+      "bytes": 554078,
+      "path": "model.step",
+      "sha256": "554be976182639432d2b056f540ff56bbdcb93c22dc669892c03a42e3c6afe35"
+    },
+    {
+      "bytes": 953548,
+      "path": "preview.glb",
+      "sha256": "738d48801acb8dbe1ea4f9aba260aaa8dce6a857b42dc25135404c51d21e1297"
+    },
+    {
+      "bytes": 615,
+      "path": "sources.yaml",
+      "sha256": "d10a9099050e3d37b476946a9755c9b6a1d8e344827d2da710154769b36b62a4"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Frame System",
+  "model_file": "model.step",
+  "model_slug": "euro30-frame-system",
+  "preview": "preview.glb",
+  "revision": "1.1.0",
+  "schema_version": "1.0",
+  "search": {
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M6"
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

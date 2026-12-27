@@ -1,22 +1,25 @@
-# Sindri 3D printing module
+# Sindri 3D printing safety module
 
-## Geometry
+## Capability boundary
 
-- Edit only `cad/model.py` when changing geometry.
-- Read `cad/CAD_RULES.md` before editing the model.
-- Keep human-adjustable dimensions as named top-level constants.
-- Call `show_object()` exactly once for one printable part unless the request
-  explicitly requires multiple parts.
-- Publish with `npm run cad:publish -- "short-label"`; never edit generated
-  `cad/v*_*/` snapshots.
+- This module consumes a hash-verified `engineering.cad` manifest and its
+  independent part STL/STEP/3MF records.
+- It may package, slice, inspect material/plate state and manage the physical
+  print state machine. It must not define, edit, publish or roll back CAD.
+- `print-prepare` resolves a registered `print.3mf` from
+  `projects/<slug>/project.json` and rechecks the caller-supplied SHA-256.
+- Bambu Studio expands declared quantities, arranges all parts, performs real
+  slicing and exports the native project 3MF. A generic CAD 3MF is never
+  presented as a slicer-validated print project.
+- Generated packages remain `GENERATED_UNVERIFIED` and
+  `UNVERIFIED_DO_NOT_PRINT` until the physical safety flow is completed.
 
-## Validation and physical printing
+## Physical printing
 
-- A publish must produce valid geometry, plausible dimensions, STEP/STL/GLB/3MF,
-  Z=0 placement and a layout inside the A1 mini 170 x 170 mm safe envelope.
-- CAD generation never starts a physical print.
+- Package generation never connects to or starts a printer.
 - Only the print state machine may upload or start a job.
-- Require immutable artifact hash, live printer and AMS checks, a ten-minute
-  one-time nonce and explicit human confirmation that the plate is clear.
+- Require the immutable artifact hash, live A1 mini and AMS checks, a
+  ten-minute one-time nonce and explicit human confirmation that the plate is
+  clear.
 - Credentials remain outside the repository in macOS Keychain and the user's
   local Sindri configuration directory.

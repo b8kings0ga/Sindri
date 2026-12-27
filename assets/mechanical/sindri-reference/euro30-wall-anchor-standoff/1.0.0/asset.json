@@ -1,0 +1,60 @@
+{
+  "asset_id": "sindri-reference.euro30-wall-anchor-standoff",
+  "category": "wall-anchor-plate",
+  "compatibility": "compatibility.yaml",
+  "description": "Supplier-neutral 80 x 30 mm anti-tip wall plate with two 7 mm tubular standoffs for a rear-set 3030 upright.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 75,
+      "path": "compatibility.yaml",
+      "sha256": "72781b407eee90b36d061b6e249f68cccb2edd27341be30d8a65203bbcca3284"
+    },
+    {
+      "bytes": 238,
+      "path": "engineering.yaml",
+      "sha256": "8616d0be8b72d3c1809310f35e3916c40c4f45eb20a8ff7ff810ede5968fe4a8"
+    },
+    {
+      "bytes": 222,
+      "path": "geometry.yaml",
+      "sha256": "2ac1f245e478b9bf53764c262527094e570c546817a777adeed611e789e1cfc1"
+    },
+    {
+      "bytes": 49444,
+      "path": "model.step",
+      "sha256": "e5797feade7eba761c5222e7fd1eada3c6856c2c88c244f81c906a0d5f8fa703"
+    },
+    {
+      "bytes": 163028,
+      "path": "preview.glb",
+      "sha256": "f1b0e28121b20d395230256f7fa002726e5d9a31656bff20f87b39c7730e2ebf"
+    },
+    {
+      "bytes": 305,
+      "path": "sources.yaml",
+      "sha256": "aa9311a28c48ca517d56ad6661ab51b130d05a09a6b12c06601a688f485c4df9"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Wall Anchor Standoff",
+  "model_file": "model.step",
+  "model_slug": "euro30-wall-anchor-standoff",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      80,
+      30,
+      10
+    ],
+    "series": "3030",
+    "slot_width_mm": 8
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

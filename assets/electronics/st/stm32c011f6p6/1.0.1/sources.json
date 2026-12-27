@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "af26501c20831305a39de08ec977cfad5b51f329960f6c962432cccb4d7fd89a",
+    "height": 700,
+    "processing": "manufacturer-package-data,orthographic-top-render",
+    "width": 900
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32c011f6.html",
+      "redistribution": "local-only",
+      "resource_url": null,
+      "retrieved_at": "2026-07-18T15:51:56.845143+00:00",
+      "type": "manufacturer-package-data-derived"
+    }
+  ]
+}

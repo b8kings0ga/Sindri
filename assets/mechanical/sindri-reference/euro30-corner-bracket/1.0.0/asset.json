@@ -1,0 +1,61 @@
+{
+  "asset_id": "sindri-reference.euro30-corner-bracket",
+  "category": "corner-bracket",
+  "compatibility": "compatibility.yaml",
+  "description": "Supplier-neutral external right-angle bracket for Euro 30-series slot-8 profiles.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 202,
+      "path": "geometry.yaml",
+      "sha256": "e7ec313a79a9d38a4d77081570f6ac7e2c55169ed46e194cbc4a381c2558b4e4"
+    },
+    {
+      "bytes": 333,
+      "path": "engineering.yaml",
+      "sha256": "5a602262d59ab97c56796b4d1e70ad202ae24b643996af2d495ccbb44d0907ec"
+    },
+    {
+      "bytes": 166,
+      "path": "compatibility.yaml",
+      "sha256": "791f4c23d772ae7e7c26dbf65ea49bfa18633257e9625108af4a93f49900882a"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 307308,
+      "path": "preview.glb",
+      "sha256": "7b7fb2da6c5e630663a109c67288f1afbea805e786fada444020e46c67374d4b"
+    },
+    {
+      "bytes": 44533,
+      "path": "model.step",
+      "sha256": "8fa307eca74726324580f3ae527b1c6533b35e8c6f76cc64df39d46398265205"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Corner Bracket",
+  "model_file": "model.step",
+  "model_slug": "euro30-corner-bracket",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      30,
+      28,
+      30
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M8"
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

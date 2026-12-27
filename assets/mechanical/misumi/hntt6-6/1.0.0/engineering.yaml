@@ -1,0 +1,8 @@
+schema_version: '1.0'
+material: 1010 carbon steel
+surface_treatment: trivalent chromate
+unit_mass_kg: 0.012
+unit_cost_cny: 1.5
+reference_tightening_torque_nm: 11.7
+verified: true
+source: https://us.misumi-ec.com/pdf/fa/2019/2019_US_2756.pdf

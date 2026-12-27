@@ -1,0 +1,65 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "appearances": [
+    {
+      "image_role": "unspecified",
+      "name": "primary",
+      "path": "appearance.webp",
+      "view": "orthographic-top"
+    }
+  ],
+  "asset_id": "diodes.ap2112k-3.3trg1",
+  "capabilities": {
+    "input_voltage_max_v": 6,
+    "interfaces": [
+      "power"
+    ],
+    "output_current_a": 0.6,
+    "output_voltage_v": 3.3
+  },
+  "category": "ldo-regulator",
+  "description": "Fixed 3.3 V AP2112 low dropout regulator in the SOT25 package",
+  "files": [
+    {
+      "bytes": 2488,
+      "path": "appearance.webp",
+      "sha256": "82c62e1c007413632e5de0f3ab32a6602ebde36589cec0841d0ea2560c4e2ff0"
+    },
+    {
+      "bytes": 314,
+      "path": "symbol.svg",
+      "sha256": "485ca37cd45d6e26e222475895bb35c5c2e2a29b655add1dddabc329be8dc86b"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 881,
+      "path": "sources.json",
+      "sha256": "1ef3c97311fb018bf3d47e5e5d556e7c841c6c0acbdc2627446545f2de23f2b2"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Diodes Incorporated",
+  "manufacturer_slug": "diodes",
+  "mechanical": {
+    "envelope_mm": [
+      3.0,
+      3.1,
+      1.45
+    ]
+  },
+  "mpn": "AP2112K-3.3TRG1",
+  "mpn_slug": "ap2112k-3.3trg1",
+  "package": "SOT-23-5",
+  "pins": "pins.json",
+  "procurement": [],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

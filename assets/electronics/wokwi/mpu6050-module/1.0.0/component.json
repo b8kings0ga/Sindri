@@ -1,0 +1,54 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "wokwi.mpu6050-module",
+  "capabilities": {
+    "interfaces": [
+      "i2c"
+    ],
+    "voltage_v": 3.3
+  },
+  "category": "imu",
+  "description": "",
+  "files": [
+    {
+      "bytes": 2672,
+      "path": "appearance.webp",
+      "sha256": "0735ac27d035323ef644668c615e9f9a27986a2cbc03fe18089f69a3714b5fbb"
+    },
+    {
+      "bytes": 313,
+      "path": "symbol.svg",
+      "sha256": "b20721c5fac38b37c63321edffe7b8244c6853dad88f365ba25b4b45e7932b8d"
+    },
+    {
+      "bytes": 383,
+      "path": "pins.json",
+      "sha256": "c9bde6a50577f49bec55ecfafb474cdd2c3077ec6b752fabdfbafa8963f9701c"
+    },
+    {
+      "bytes": 532,
+      "path": "sources.json",
+      "sha256": "239893bdab7146b762bd51ea2a5fd3a0ddc488144be83189673b78f5a3a64fbd"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Wokwi",
+  "manufacturer_slug": "wokwi",
+  "mechanical": {
+    "envelope_mm": [
+      20,
+      15,
+      3
+    ]
+  },
+  "mpn": "MPU6050-MODULE",
+  "mpn_slug": "mpu6050-module",
+  "package": "breakout-module",
+  "pins": "pins.json",
+  "procurement": [],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

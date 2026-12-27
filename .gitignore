@@ -15,10 +15,16 @@ modules/*/.agentcad/
 modules/*/outputs/
 modules/*/work/
 modules/*/runtime/
+runtime/
 modules/*/artifacts/
+apps/*/build/
 modules/*/cad/.agentcad/
 modules/*/cad/v*_*/
-products/*/artifacts/
+projects/*/artifacts/
+projects/*/.sindri/
+projects/*/captures/
+projects/*/inputs/site/confirmations.json
+modules/space-reconstruction/artifacts/
 
 # Local credentials never belong in the repository.
 *.pem

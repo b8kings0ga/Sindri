@@ -1,0 +1,13 @@
+schema_version: '1.0'
+kind: panel-stock
+units: mm
+visual_fidelity: representative
+parameters:
+  thickness_mm: 18
+  sheet_sizes_mm:
+  - - 1220
+    - 2440
+  preview_envelope_mm:
+  - 300
+  - 180
+  - 18

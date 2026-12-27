@@ -1,0 +1,61 @@
+{
+  "asset_id": "sindri-reference.euro30-wall-anchor-standoff",
+  "category": "wall-anchor-plate",
+  "compatibility": "compatibility.yaml",
+  "description": "Supplier-neutral 80 x 50 mm anti-tip wall foot with two 7 mm tubular spacers, an 80 x 30 mm profile-side clamp plate and two visible socket fasteners.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 75,
+      "path": "compatibility.yaml",
+      "sha256": "72781b407eee90b36d061b6e249f68cccb2edd27341be30d8a65203bbcca3284"
+    },
+    {
+      "bytes": 272,
+      "path": "engineering.yaml",
+      "sha256": "519356c4524085b683c13e8d32c1b0f8d785813b8d386fc08a525ae3e6ff12df"
+    },
+    {
+      "bytes": 478,
+      "path": "geometry.yaml",
+      "sha256": "98732e8f53cc2be0be4ce2463874f0436bc6bdac96f4e87a5c56c29600d4d9d2"
+    },
+    {
+      "bytes": 135588,
+      "path": "model.step",
+      "sha256": "9d3c44af6030b85ffe7a22834fc47ba4100f907df4c15d95c02377c6c959a4c7"
+    },
+    {
+      "bytes": 273000,
+      "path": "preview.glb",
+      "sha256": "afb685cb57ba3e6d8d0cb24efbeb1befd3d1d731a83a2e31b9a2b5f026ad42a6"
+    },
+    {
+      "bytes": 469,
+      "path": "sources.yaml",
+      "sha256": "f74d0a1285beb777027bdc8c1a5ee1c480e24a417314a599f2fb6cdfba556e51"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Wall Anchor Standoff",
+  "model_file": "model.step",
+  "model_slug": "euro30-wall-anchor-standoff",
+  "preview": "preview.glb",
+  "revision": "1.3.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      80,
+      50,
+      14
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M6"
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

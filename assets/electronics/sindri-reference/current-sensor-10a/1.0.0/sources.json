@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "abb0c7eae87cafcc533c6a1bca843e3412c28e525d58aeb319601490f272c782",
+    "height": 420,
+    "processing": "local-neutral-render",
+    "width": 640
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": null,
+      "redistribution": "local-only",
+      "resource_url": null,
+      "retrieved_at": "2026-07-18T00:00:00+08:00",
+      "type": "manufacturer-page"
+    }
+  ]
+}

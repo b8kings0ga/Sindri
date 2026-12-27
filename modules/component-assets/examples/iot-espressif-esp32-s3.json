@@ -1,0 +1,50 @@
+{
+  "asset_id": "espressif.esp32-s3",
+  "revision": "1.0.1",
+  "manufacturer": "Espressif Systems",
+  "manufacturer_slug": "espressif",
+  "mpn": "ESP32-S3",
+  "mpn_slug": "esp32-s3",
+  "category": "wireless-microcontroller",
+  "package": "QFN56-7x7",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "Dual-core Wi-Fi 4 and Bluetooth LE AIoT microcontroller",
+  "capabilities": {
+    "interfaces": ["wifi-4", "bluetooth-le", "spi", "i2c", "uart", "usb-otg"],
+    "cpu": "dual-core-xtensa-lx7"
+  },
+  "mechanical": {
+    "body_mm": [7, 7],
+    "pin_count": 56
+  },
+  "source": {
+    "page_url": "https://documentation.espressif.com/esp32-s3_datasheet_en.pdf",
+    "type": "manufacturer-package-data-derived",
+    "redistribution": "local-only",
+    "selection": {
+      "subject_match": "exact",
+      "image_role": "package",
+      "view": "orthographic-top",
+      "review": "official-datasheet-cross-check"
+    }
+  },
+  "render": {
+    "mode": "package-top-view",
+    "view": "orthographic-top",
+    "body_mm": [7, 7],
+    "pin_count": 56,
+    "package_family": "QFN"
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Espressif Systems",
+      "url": "https://www.espressif.com/en/products/socs/esp32-s3"
+    }
+  ]
+}

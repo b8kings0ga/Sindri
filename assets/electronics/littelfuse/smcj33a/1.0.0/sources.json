@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "90736c2806952299e0eb65a8035451a86164eecb1df6bd43c1544d91f9a6763e",
+    "height": 150,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 94
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/webp",
+      "original_sha256": "9d734f1fbd2e60d6366f1ddb511bdca575e808c32f3875fb1d2bfad814dc2f03",
+      "page_url": "https://www.mouser.com/en/ProductDetail/Littelfuse/SMCJ33A?qs=JJML70Qc14uOizgItquj%2Fw%3D%3D",
+      "redistribution": "local-only",
+      "resource_url": "https://www.mouser.com/images/littelfuse/images/DO_214AB_2_SMC_SPL.jpg",
+      "retrieved_at": "2026-07-18T15:30:02.323492+00:00",
+      "type": "authorized-distributor-product-image"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "derived": {
+    "appearance_sha256": "4d3d254d46366317592950b631975c06031d59450f442dd80b5e4abb850982b6",
+    "height": 728,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 970
+  },
+  "derived_views": {
+    "isometric": {
+      "appearance_sha256": "8bee5317340d0542bd002bdf61b85a6712aecadb424775b01802a7a4ba61a799",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    },
+    "primary": {
+      "appearance_sha256": "4d3d254d46366317592950b631975c06031d59450f442dd80b5e4abb850982b6",
+      "height": 728,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 970
+    }
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "b339642a40b7dee35fdf671e481f00f9cd5e5cbad2481366a5ac1135b768e1d0",
+      "page_url": "https://www.adafruit.com/product/4062",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/4062-03.jpg",
+      "retrieved_at": "2026-07-22T08:21:48.315623+00:00",
+      "selection": {
+        "context": "official-kit-photo-with-loose-headers",
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "orthographic-top"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "primary"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "074809f735972837a3b00b05aef468e0b95bdcf9a3cf1176a20c7570fbc9229d",
+      "page_url": "https://www.adafruit.com/product/4062",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/4062-02.jpg",
+      "retrieved_at": "2026-07-22T08:21:50.283042+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "isometric-front"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "isometric"
+    }
+  ]
+}

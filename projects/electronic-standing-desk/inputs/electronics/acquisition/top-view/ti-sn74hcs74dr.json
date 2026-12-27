@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.1",
+  "source": {"page_url": "https://www.ti.com/product/SN74HCS74/part-details/SN74HCS74DR", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [8.65, 3.9], "pin_count": 14, "package_family": "SOIC"}
+}

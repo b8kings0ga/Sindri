@@ -1,0 +1,60 @@
+{
+  "derived": {
+    "appearance_sha256": "b6ee740236815b08c80c4db10e1b4f375848963b565cb184f208cdc250bfdaff",
+    "height": 1200,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 484
+  },
+  "derived_views": {
+    "isometric": {
+      "appearance_sha256": "7f1da2a8b95028408d8809f6c8e8391b9fd52521075c9586e7fa9f67f6e48b9f",
+      "height": 305,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 481
+    },
+    "primary": {
+      "appearance_sha256": "b6ee740236815b08c80c4db10e1b4f375848963b565cb184f208cdc250bfdaff",
+      "height": 1200,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 484
+    }
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/webp",
+      "original_sha256": "eb6776b01f9d6ad2897607b160ab3c4d32b16cf111656e4e2b982b2f0ffdfc0e",
+      "page_url": "https://argon40.com/en-ca/products/copy-of-raspberry-pi-pico-w-board",
+      "redistribution": "local-only",
+      "resource_url": "https://argon40.com/cdn/shop/products/PICO_W_01.jpg?v=1655899038&width=1920",
+      "retrieved_at": "2026-07-22T08:45:25.401254+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "revision_evidence": "Pico W 2022 top silkscreen and wireless shield",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "orthographic-top"
+      },
+      "type": "specialist-reseller-product-image",
+      "view_name": "primary"
+    },
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "5eecd473547da7878e9d1c78b4992077640af8152b2ebef8fb055e0c1949e364",
+      "page_url": "https://www.raspberrystore.nl/PrestaShop/nl/raspberry-pi-pico/439-raspberry-pi-pico-w-met-wifi-zonder-headers-5056561803173.html",
+      "redistribution": "local-only",
+      "resource_url": "https://www.raspberrystore.nl/PrestaShop/1402-large_default/raspberry-pi-pico-w-met-wifi-zonder-headers.jpg",
+      "retrieved_at": "2026-07-22T08:45:27.064931+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "isometric-front"
+      },
+      "type": "specialist-reseller-product-image",
+      "view_name": "isometric"
+    }
+  ]
+}

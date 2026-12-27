@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "design_id": "esp32-s3-hil-fixture",
+  "status": "DESIGNED_UNVERIFIED",
+  "asset_lock": "asset-lock.json",
+  "viewer": {
+    "schemaVersion": 1,
+    "id": "esp32-s3-hil-fixture",
+    "diagram": "diagram.json",
+    "viewer": {
+      "name": "ESP32-S3 / ProMicro nRF52840 HIL",
+      "subtitle": "候选引脚逻辑；各自 USB 供电；仅公共 GND；接线前必须核对实物",
+      "partSizes": {
+        "board-frame-dut": {"width": 260, "height": 650},
+        "board-frame-fixture": {"width": 310, "height": 650},
+        "hil-gpio-guard": {"width": 230, "height": 155},
+        "hil-adc-rc": {"width": 230, "height": 105},
+        "hil-bus-guard": {"width": 230, "height": 285},
+        "hil-i2c-pullups": {"width": 230, "height": 105}
+      },
+      "boards": {},
+      "wiring": {
+        "boardPartIds": ["dut", "fixture"],
+        "sharedPins": ["dut:GND", "fixture:GND"],
+        "groundPins": ["dut:GND", "fixture:GND", "adc_rc:GND"],
+        "powerPins": ["fixture:3V3", "i2c_pullups:3V3"],
+        "partLabels": {
+          "dut": "ESP32-S3 DUT / GPIO4-GPIO13",
+          "fixture": "PROMICRO NRF52840 / CANDIDATE MAP",
+          "gpio_guard": "GPIO/PWM SERIES 1 kOhm x3",
+          "adc_rc": "ADC STIMULUS / 10 kOhm + 1 uF RC",
+          "bus_guard": "I2C/SPI SERIES 330 Ohm x6",
+          "i2c_pullups": "I2C PULL-UPS / 4.7 kOhm x2 TO FIXTURE 3V3"
+        },
+        "expectedConnections": [
+          ["dut:GPIO4_OUT", "gpio_guard:DUT_GPIO4"],
+          ["gpio_guard:FT_DIN0", "fixture:P0.17_D2"],
+          ["dut:GPIO5_IN", "gpio_guard:DUT_GPIO5"],
+          ["gpio_guard:FT_DOUT0", "fixture:P0.20_D3"],
+          ["dut:GPIO6_PWM", "gpio_guard:DUT_GPIO6"],
+          ["gpio_guard:FT_PWM_IN", "fixture:P0.22_D4"],
+          ["dut:GPIO7_ADC", "adc_rc:DUT_ADC"],
+          ["adc_rc:FT_PWM_DAC", "fixture:P1.15_D18"],
+          ["adc_rc:GND", "fixture:GND"],
+          ["dut:GPIO8_SDA", "bus_guard:DUT_SDA"],
+          ["bus_guard:FT_SDA", "fixture:P1.00_D6"],
+          ["dut:GPIO9_SCL", "bus_guard:DUT_SCL"],
+          ["bus_guard:FT_SCL", "fixture:P0.11_D7"],
+          ["dut:GPIO10_CS", "bus_guard:DUT_CS"],
+          ["bus_guard:FT_CS", "fixture:P1.04_D8"],
+          ["dut:GPIO11_MOSI", "bus_guard:DUT_MOSI"],
+          ["bus_guard:FT_MISO", "fixture:P1.06_D9"],
+          ["dut:GPIO12_SCK", "bus_guard:DUT_SCK"],
+          ["bus_guard:FT_SCK", "fixture:P1.11_D14"],
+          ["dut:GPIO13_MISO", "bus_guard:DUT_MISO"],
+          ["bus_guard:FT_MOSI", "fixture:P1.13_D15"],
+          ["fixture:P1.00_D6", "i2c_pullups:SDA"],
+          ["fixture:P0.11_D7", "i2c_pullups:SCL"],
+          ["fixture:3V3", "i2c_pullups:3V3"],
+          ["dut:GND", "fixture:GND"]
+        ]
+      }
+    }
+  },
+  "diagram": {
+    "version": 1,
+    "author": "Sindri Electronics Planning",
+    "editor": "sindri-viewer",
+    "parts": [
+      {"type": "board-frame-dut", "id": "dut", "top": -310, "left": -620, "attrs": {"status": "CANDIDATE_UNVERIFIED"}},
+      {"type": "hil-gpio-guard", "id": "gpio_guard", "top": -285, "left": -205, "attrs": {"value": "1k x3"}},
+      {"type": "hil-adc-rc", "id": "adc_rc", "top": -95, "left": -205, "attrs": {"value": "10k + 1uF"}},
+      {"type": "hil-bus-guard", "id": "bus_guard", "top": 55, "left": -205, "attrs": {"value": "330R x6"}},
+      {"type": "hil-i2c-pullups", "id": "i2c_pullups", "top": 385, "left": -205, "attrs": {"value": "4.7k x2"}},
+      {"type": "board-frame-fixture", "id": "fixture", "top": -310, "left": 260, "attrs": {"status": "CANDIDATE_UNVERIFIED"}}
+    ],
+    "connections": [
+      ["dut:GPIO4_OUT", "gpio_guard:DUT_GPIO4", "green", []],
+      ["gpio_guard:FT_DIN0", "fixture:P0.17_D2", "green", []],
+      ["dut:GPIO5_IN", "gpio_guard:DUT_GPIO5", "lime", []],
+      ["gpio_guard:FT_DOUT0", "fixture:P0.20_D3", "lime", []],
+      ["dut:GPIO6_PWM", "gpio_guard:DUT_GPIO6", "orange", []],
+      ["gpio_guard:FT_PWM_IN", "fixture:P0.22_D4", "orange", []],
+      ["dut:GPIO7_ADC", "adc_rc:DUT_ADC", "yellow", []],
+      ["adc_rc:FT_PWM_DAC", "fixture:P1.15_D18", "yellow", []],
+      ["adc_rc:GND", "fixture:GND", "black", []],
+      ["dut:GPIO8_SDA", "bus_guard:DUT_SDA", "blue", []],
+      ["bus_guard:FT_SDA", "fixture:P1.00_D6", "blue", []],
+      ["dut:GPIO9_SCL", "bus_guard:DUT_SCL", "cyan", []],
+      ["bus_guard:FT_SCL", "fixture:P0.11_D7", "cyan", []],
+      ["dut:GPIO10_CS", "bus_guard:DUT_CS", "purple", []],
+      ["bus_guard:FT_CS", "fixture:P1.04_D8", "purple", []],
+      ["dut:GPIO11_MOSI", "bus_guard:DUT_MOSI", "magenta", []],
+      ["bus_guard:FT_MISO", "fixture:P1.06_D9", "magenta", []],
+      ["dut:GPIO12_SCK", "bus_guard:DUT_SCK", "orange", []],
+      ["bus_guard:FT_SCK", "fixture:P1.11_D14", "orange", []],
+      ["dut:GPIO13_MISO", "bus_guard:DUT_MISO", "pink", []],
+      ["bus_guard:FT_MOSI", "fixture:P1.13_D15", "pink", []],
+      ["fixture:P1.00_D6", "i2c_pullups:SDA", "blue", []],
+      ["fixture:P0.11_D7", "i2c_pullups:SCL", "cyan", []],
+      ["fixture:3V3", "i2c_pullups:3V3", "red", []],
+      ["dut:GND", "fixture:GND", "black", []]
+    ]
+  },
+  "bom": {
+    "categories": [
+      {"id": "boards", "description": "DUT and fixture controller boards", "quantity": 2, "rating": "3.3 V logic; independent USB power", "status": "SPECIFICATION_ONLY"},
+      {"id": "protection", "description": "Series current-limiting resistors", "quantity": 9, "rating": "3 x 1 kOhm, 6 x 330 Ohm", "status": "SPECIFICATION_ONLY"},
+      {"id": "analog", "description": "PWM-to-ADC functional RC filter", "quantity": 1, "rating": "10 kOhm plus 1 uF", "status": "SPECIFICATION_ONLY"},
+      {"id": "i2c", "description": "I2C pull-up network", "quantity": 2, "rating": "4.7 kOhm to fixture 3.3 V", "status": "SPECIFICATION_ONLY"},
+      {"id": "wiring", "description": "Breadboard jumpers and two data-capable USB cables", "quantity": 1, "rating": "3.3 V logic", "status": "SPECIFICATION_ONLY"}
+    ],
+    "components": [
+      {"id": "DUT1", "category": "boards", "description": "ESP32-S3 development board, exact model pending", "quantity": 1, "rating": "3.3 V GPIO; native USB", "status": "SPECIFICATION_ONLY"},
+      {"id": "FIX1", "category": "boards", "description": "ProMicro nRF52840 SuperMini, exact clone revision pending", "quantity": 1, "rating": "3.3 V GPIO; USB UF2", "status": "SPECIFICATION_ONLY"},
+      {"id": "R_GPIO", "category": "protection", "description": "GPIO/PWM series resistors", "quantity": 3, "rating": "1 kOhm", "status": "SPECIFICATION_ONLY"},
+      {"id": "R_BUS", "category": "protection", "description": "I2C/SPI series resistors", "quantity": 6, "rating": "330 Ohm", "status": "SPECIFICATION_ONLY"},
+      {"id": "R_ADC", "category": "analog", "description": "PWM DAC series resistor", "quantity": 1, "rating": "10 kOhm", "status": "SPECIFICATION_ONLY"},
+      {"id": "C_ADC", "category": "analog", "description": "ADC functional-test filter capacitor", "quantity": 1, "rating": "1 uF", "status": "SPECIFICATION_ONLY"},
+      {"id": "R_I2C", "category": "i2c", "description": "SDA/SCL pull-up resistors", "quantity": 2, "rating": "4.7 kOhm", "status": "SPECIFICATION_ONLY"},
+      {"id": "WIRE1", "category": "wiring", "description": "breadboard and jumper-wire set", "quantity": 1, "rating": "signal wiring only", "status": "SPECIFICATION_ONLY"},
+      {"id": "USB1", "category": "wiring", "description": "data-capable USB cables", "quantity": 2, "rating": "each board powered independently", "status": "SPECIFICATION_ONLY"}
+    ],
+    "category_parts": {
+      "boards": ["dut", "fixture"],
+      "protection": ["gpio_guard", "bus_guard"],
+      "analog": ["adc_rc"],
+      "i2c": ["i2c_pullups"],
+      "wiring": ["dut", "fixture"]
+    }
+  },
+  "plan": {
+    "architecture": {
+      "dut": "ESP32-S3 is the device under test and remains on native USB/JTAG for flash and reset.",
+      "fixture": "ProMicro nRF52840 SuperMini provides 3.3 V digital stimulus and measurement through sindri-fixture/1 firmware.",
+      "power": "Each board is USB-powered independently. Only GND is shared; 5V, RAW, VCC and battery pins are forbidden between boards.",
+      "safety": "Every signal path has the planned series protection. EN and BOOT remain disconnected in the first revision."
+    },
+    "signal_contract": [
+      {"test": "GPIO output", "dut": "GPIO4 ->", "fixture": "FT_DIN0 / D2 / P0.17", "protection": "1 kOhm series"},
+      {"test": "GPIO input", "dut": "GPIO5 <-", "fixture": "FT_DOUT0 / D3 / P0.20", "protection": "1 kOhm series"},
+      {"test": "PWM measurement", "dut": "GPIO6 ->", "fixture": "FT_PWM_IN / D4 / P0.22", "protection": "1 kOhm series"},
+      {"test": "ADC stimulus", "dut": "GPIO7 <-", "fixture": "FT_PWM_DAC / D18 / P1.15", "protection": "10 kOhm plus 1 uF to GND at DUT"},
+      {"test": "I2C SDA", "dut": "GPIO8 <->", "fixture": "FT_I2C_SDA / D6 / P1.00", "protection": "330 Ohm; 4.7 kOhm to fixture 3.3 V"},
+      {"test": "I2C SCL", "dut": "GPIO9 <->", "fixture": "FT_I2C_SCL / D7 / P0.11", "protection": "330 Ohm; 4.7 kOhm to fixture 3.3 V"},
+      {"test": "SPI CS", "dut": "GPIO10 ->", "fixture": "FT_SPI_CS / D8 / P1.04", "protection": "330 Ohm series"},
+      {"test": "SPI DUT MOSI", "dut": "GPIO11 ->", "fixture": "FT_SPI_MISO / D9 / P1.06", "protection": "330 Ohm series"},
+      {"test": "SPI SCK", "dut": "GPIO12 ->", "fixture": "FT_SPI_SCK / D14 / P1.11", "protection": "330 Ohm series"},
+      {"test": "SPI DUT MISO", "dut": "GPIO13 <-", "fixture": "FT_SPI_MOSI / D15 / P1.13", "protection": "330 Ohm series"}
+    ],
+    "engineering_notes": [
+      "This is a logical HIL interconnect, not a production schematic or permission to energize hardware.",
+      "The ProMicro mapping is online-derived and remains CANDIDATE_UNVERIFIED until the user's board is identified and continuity-tested.",
+      "P0.24, P0.13 and P0.15 are intentionally excluded because clone notes identify battery-divider, VCC-control or onboard-LED conflicts.",
+      "The selected SPI pins require an explicit Zephyr devicetree overlay; they are not the board target's default SPI2 pinctrl group."
+    ]
+  },
+  "validation": {
+    "required_part_ids": ["dut", "fixture", "gpio_guard", "adc_rc", "bus_guard", "i2c_pullups"],
+    "required_pin_refs": ["dut:GPIO4_OUT", "dut:GPIO13_MISO", "fixture:P0.17_D2", "fixture:P1.13_D15", "dut:GND", "fixture:GND"],
+    "unverified_checks": ["exact_dut_asset_confirmed", "exact_fixture_asset_confirmed", "uf2_board_id_confirmed", "pin_continuity_verified", "physical_wiring_reviewed"]
+  }
+}

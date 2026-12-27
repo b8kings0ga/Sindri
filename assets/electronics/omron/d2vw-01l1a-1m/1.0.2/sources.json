@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "eba1f560240b5f375132e4f2058a7f1e22a53b3fd872d1ac4e5b59bcf1bdbf64",
+    "height": 182,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 298
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "cb4acdeb98d2efe9cf89d6181a63be14be5491235df47bbacd841b6e93717102",
+      "page_url": "https://components.omron.com/sg-en/products/switches/D2VW",
+      "redistribution": "local-only",
+      "resource_url": "https://components.omron.com/sites/default/files/omron_migrate_csv/products/img/D2VW.png",
+      "retrieved_at": "2026-07-18T13:42:48.667952+00:00",
+      "type": "manufacturer-family-image"
+    }
+  ]
+}

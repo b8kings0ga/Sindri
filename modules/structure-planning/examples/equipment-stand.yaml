@@ -1,0 +1,37 @@
+schema_version: "1.0"
+metadata:
+  name: Compact equipment stand demo
+  intended_use: Stationary indoor equipment stand for a 60 kg machine; no sitting, standing, climbing or lifting.
+  human_support: false
+
+envelope: {width_mm: 900, depth_mm: 500, height_mm: 700}
+
+supports:
+  - {id: support-fl, x_mm: 0, y_mm: 0, z_mm: 0}
+  - {id: support-fr, x_mm: 900, y_mm: 0, z_mm: 0}
+  - {id: support-bl, x_mm: 0, y_mm: 0, z_mm: 500}
+  - {id: support-br, x_mm: 900, y_mm: 0, z_mm: 500}
+
+load_cases:
+  - id: equipment
+    description: 60 kg equipment centered on the top frame
+    point_loads:
+      - {id: machine-center, x_mm: 450, y_mm: 700, z_mm: 250, fy_n: -588.6}
+  - id: handling-x
+    description: Lateral handling load
+    point_loads:
+      - {id: lateral-top, x_mm: 0, y_mm: 700, z_mm: 0, fx_n: 180}
+
+mounting_points:
+  - {id: machine-mount, x_mm: 450, y_mm: 700, z_mm: 250}
+
+keepout_zones:
+  - {id: service-bay, min_x_mm: 330, max_x_mm: 570, min_y_mm: 0, max_y_mm: 500, min_z_mm: 100, max_z_mm: 400}
+
+access_requirements:
+  - Front service bay must remain accessible below the top frame.
+
+allowed_profile_series: ["2020", "2040", "3030", "4040"]
+budget: {max_cost_cny: 1000, max_mass_kg: 22}
+limits: {safety_factor: 3, max_deflection_mm: 2.5, max_member_utilization: 1.0, max_connection_utilization: 1.0}
+optimization: {max_candidates: 5000, top_k: 3, allow_diagonal_braces: true, allow_printed_connector_requirements: true}

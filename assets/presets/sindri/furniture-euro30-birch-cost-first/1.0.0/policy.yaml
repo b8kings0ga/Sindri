@@ -1,0 +1,47 @@
+schema_version: "1.0"
+kind: constrained-product-preset
+scope:
+  product_families: [furniture, cabinet, workbench, equipment-rack, enclosure]
+  human_support: false
+selection_policy:
+  objective_order: [estimated_cost_cny, part_count, estimated_mass_kg]
+  reuse_order: [project-locked, local-source-verified, local-generated-unverified, acquisition-required]
+  require_exact_revisions: true
+  allow_network_during_generation: false
+structure:
+  frame_system_asset: sindri-reference.euro30-frame-system@1.1.0
+  panel_asset: sindri-reference.birch-marine-plywood-18@1.0.0
+  defaults:
+    extrusion_stock_length_mm: 6000
+    saw_kerf_mm: 3
+    end_trim_mm: 1
+    max_transport_length_mm: 2400
+    sheet_width_mm: 1220
+    sheet_length_mm: 2440
+  hard_constraints:
+    rectilinear_members_only: true
+    rectangular_panels_only: true
+    structural_printed_connectors: false
+    require_explicit_members: true
+    require_explicit_panels: true
+    require_explicit_joints: true
+    require_finished_envelope_check: true
+    require_primary_solid_overlap_check: true
+electronics:
+  controller_preference:
+    architecture: ESP32
+    local_asset_query:
+      category: microcontroller-board
+      keywords: [ESP32]
+    missing_asset_policy: acquisition-required
+  reuse_order: [project-locked, local-source-verified, local-generated-unverified, acquisition-required]
+research:
+  local_first: true
+  preferred_sources: [manufacturer-product-page, manufacturer-datasheet, manufacturer-cad, authorized-distributor]
+  require_source_provenance: true
+  require_asset_coverage_before_build: true
+safety:
+  tall_structure_height_mm: 1800
+  require_anti_tip_above_height: true
+  ceiling_compression_allowed_types: [concrete-slab]
+  physical_actions: forbidden

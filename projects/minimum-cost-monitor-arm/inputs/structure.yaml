@@ -1,0 +1,89 @@
+schema_version: "1.0"
+metadata:
+  name: Minimum-cost full-motion monitor arm
+  intended_use: Indoor desk-mounted VESA monitor positioning arm; not for human support.
+  human_support: false
+verified: false
+fem_input: fem.yaml
+variables_file: interfaces.json
+constraints:
+  max_cost_cny: 180
+  max_mass_kg: 3.2
+  max_part_count: 42
+objective_order: [estimated_cost_cny, part_count, estimated_mass_kg]
+candidates:
+  - key: twin-extension-spring
+    profile_id: formed-steel-twin-extension-spring
+    profile_series: Stamped steel parallelogram with two guarded extension springs
+    estimated_cost_cny: 79
+    estimated_mass_kg: 2.35
+    part_count: 34
+    variables: {counterbalance_profile: adjustable-twin-extension-spring, counterbalance_color: drive}
+    screening:
+      estimated_deflection_mm: 1.8
+      connection_utilization: 0.72
+      failures: []
+  - key: commodity-gas-strut
+    profile_id: formed-steel-gas-strut
+    profile_series: Stamped steel parallelogram with adjustable gas strut
+    estimated_cost_cny: 96
+    estimated_mass_kg: 2.45
+    part_count: 31
+    variables: {counterbalance_profile: adjustable-gas-strut, counterbalance_color: drive}
+    screening:
+      estimated_deflection_mm: 1.8
+      connection_utilization: 0.72
+      failures: []
+  - key: constant-force-spring
+    profile_id: cast-aluminum-constant-force
+    profile_series: Aluminum arm with constant-force spring cartridge
+    estimated_cost_cny: 168
+    estimated_mass_kg: 2.65
+    part_count: 38
+    variables: {counterbalance_profile: constant-force-spring-cartridge, counterbalance_color: drive}
+    screening:
+      estimated_deflection_mm: 1.2
+      connection_utilization: 0.61
+      failures: []
+components:
+  - {id: desk-reference, role: interface-reference, profile_id: existing-desktop-not-in-bom, primitive: box, extents: [180, 25, 240], center: [0, -12.5, 0], length: 240, color: surface}
+  - {id: clamp-upper, role: clamp, profile_id: bent-steel-clamp-plate, primitive: box, extents: [85, 6, 75], center: [0, 3, 0], length: 85, color: primary}
+  - {id: clamp-back, role: clamp, profile_id: bent-steel-clamp-spine, primitive: box, extents: [8, 85, 75], center: [-38, -39, 0], length: 85, color: primary}
+  - {id: clamp-screw, role: clamp, profile_id: m10-clamp-screw-with-swivel-pad, primitive: cylinder, radius: 5, height: 70, axis: y, center: [0, -55, 0], length: 70, color: drive}
+  - {id: base-post, role: base-post, profile_id: steel-tube-35x35x2, primitive: box, extents: [35, post_height_mm, 35], center: [0, "post_height_mm / 2", 0], length: post_height_mm, color: primary}
+  - {id: base-pivot, role: pivot, profile_id: m8-shoulder-bolt-acetal-washer-stack, primitive: cylinder, radius: "pivot_diameter_mm / 2", height: pivot_stack_mm, axis: z, center: [0, post_height_mm, 0], length: pivot_stack_mm, color: drive}
+  - {id: lower-swing-arm, role: arm-link, profile_id: spot-welded-steel-box-link-42x16x1p5, primitive: box, extents: [lower_arm_length_mm, link_depth_mm, link_width_mm], center: ["lower_arm_length_mm / 2", post_height_mm, 0], length: lower_arm_length_mm, color: primary}
+  - {id: elbow-pivot, role: pivot, profile_id: m8-shoulder-bolt-acetal-washer-stack, primitive: cylinder, radius: "pivot_diameter_mm / 2", height: pivot_stack_mm, axis: z, center: [lower_arm_length_mm, post_height_mm, 0], length: pivot_stack_mm, color: drive}
+  - {id: lift-link-upper, role: parallelogram-link, profile_id: spot-welded-steel-box-link-42x16x1p5, primitive: box, extents: [lift_arm_length_mm, link_depth_mm, 18], center: ["lower_arm_length_mm + lift_arm_length_mm / 2", "work_height_mm + 18", -16], length: lift_arm_length_mm, color: primary}
+  - {id: lift-link-lower, role: parallelogram-link, profile_id: spot-welded-steel-box-link-42x16x1p5, primitive: box, extents: [lift_arm_length_mm, link_depth_mm, 18], center: ["lower_arm_length_mm + lift_arm_length_mm / 2", "work_height_mm - 18", 16], length: lift_arm_length_mm, color: primary}
+  - {id: counterbalance-left, role: counterbalance, profile_id: "{counterbalance_profile}", primitive: cylinder, radius: 8, height: 220, axis: x, center: ["lower_arm_length_mm + 120", work_height_mm, -13], length: 220, color: "{counterbalance_color}"}
+  - {id: counterbalance-right, role: counterbalance, profile_id: "{counterbalance_profile}", primitive: cylinder, radius: 8, height: 220, axis: x, center: ["lower_arm_length_mm + 120", work_height_mm, 13], length: 220, color: "{counterbalance_color}"}
+  - {id: head-pivot, role: pivot, profile_id: m8-shoulder-bolt-acetal-washer-stack, primitive: cylinder, radius: "pivot_diameter_mm / 2", height: pivot_stack_mm, axis: z, center: [maximum_reach_mm, work_height_mm, 0], length: pivot_stack_mm, color: drive}
+  - {id: vesa-plate, role: monitor-interface, profile_id: stamped-steel-vesa-75-100, primitive: box, extents: [4, vesa_plate_height_mm, vesa_plate_width_mm], center: ["maximum_reach_mm + 8", work_height_mm, 0], length: vesa_plate_width_mm, color: secondary}
+  - {id: monitor-envelope, role: payload-reference, profile_id: monitor-envelope-not-in-bom, primitive: box, extents: [monitor_depth_mm, monitor_height_mm, monitor_width_mm], center: ["maximum_reach_mm + monitor_depth_mm / 2 + 10", work_height_mm, 0], length: monitor_width_mm, color: surface}
+  - {id: cable-clip-pair, role: printed-part, profile_id: fdm-non-structural-cable-clip, primitive: box, extents: [48, cable_clip_height_mm, cable_clip_width_mm], center: [330, "work_height_mm + 31", 0], length: 48, color: printed}
+markers:
+  - {kind: support, id: desk-clamp-interface, center: [0, 0, 0], radius: 22, height: 8}
+  - {kind: load, id: rated-monitor-load, center: [maximum_reach_mm, "work_height_mm + 80", 0], radius: 9, height: 160}
+  - {kind: keepout, id: arm-motion-envelope, center: [250, "work_height_mm", 0], extents: [500, vertical_travel_mm, 150]}
+electronics_requirements: []
+printed_requirements:
+  - {id: cable-clip, quantity: 2, function: cable routing only, load_class: non-structural, status: GENERATED_UNVERIFIED, needs: [cable diameter check, flex-cycle check]}
+assembly_steps:
+  - {id: form-metal-links, title: 冲压折弯钢制夹具、摆臂、平行四边形连杆与 VESA 板，去毛刺并检查孔距, depends_on: [], member_ids: [clamp-upper, clamp-back, base-post, lower-swing-arm, lift-link-upper, lift-link-lower, vesa-plate]}
+  - {id: assemble-clamp, title: 安装 M10 桌夹丝杆、万向压脚与防滑垫，按桌板厚度预调, depends_on: [form-metal-links], member_ids: [clamp-upper, clamp-back, clamp-screw, base-post]}
+  - {id: assemble-pivots, title: 用 M8 肩轴、金属止推垫与 POM 摩擦垫组装底座、肘部和头部关节, depends_on: [assemble-clamp], member_ids: [base-pivot, elbow-pivot, head-pivot, lower-swing-arm, lift-link-upper, lift-link-lower]}
+  - {id: install-counterbalance, title: 安装双拉簧、独立防脱钢索和调力螺杆；保持空载并使用护目装备, depends_on: [assemble-pivots], member_ids: [counterbalance-left, counterbalance-right]}
+  - {id: install-monitor, title: 用四颗匹配长度的 VESA 螺钉安装显示器，确认螺钉不顶穿后壳, depends_on: [install-counterbalance], member_ids: [vesa-plate, monitor-envelope]}
+  - {id: tune-balance, title: 从最低弹力开始调节，覆盖高低与全伸位置；松手漂移不得超过 10 mm/10 s, depends_on: [install-monitor], member_ids: []}
+  - {id: proof-and-cycle, title: 完成 1.5 倍静载、夹具滑移、弹簧防脱和 1000 次定位循环原型验证, depends_on: [tune-balance], member_ids: []}
+engineering_notes:
+  - The selected architecture minimizes manufacturing cost, not one-off DIY cost; buying a mature commodity arm is usually cheaper than fabricating one.
+  - Two adjustable extension springs counterbalance vertical motion; yaw and monitor tilt use adjustable dry friction. This is the minimum-cost credible route to hand-positioned hold across the workspace.
+  - Spring rate, free length, hook fatigue strength, pivot shoulder geometry, clamp proof strength and desk edge capacity remain MISSING_ASSET supplier inputs.
+  - All primary load paths are formed steel. The long links use two spot-welded stamped shells to close the section against lateral twist; printed clips carry cables only and are optional in production.
+  - The preview is one representative full-reach pose. It does not simulate kinematics or prove collision clearance through the complete motion envelope.
+  - FEM screens formed-steel members in a locked worst-case pose only; it does not validate balance torque, pivot wear, spring fatigue, desk strength or stability under impact.
+reference_sources:
+  - {title: North Bayou F80 reference envelope, url: "https://www.northbayou.co.za/product/f80-gas-strut-desktop-mount/", note: "2-9 kg and VESA 75/100 commercial benchmark; not a copied internal design."}
+  - {title: Ergotron Constant Force reference, url: "https://www.ergotron.com/en-us/company/cf-technology", note: "Premium motion benchmark used to distinguish performance from the minimum-cost spring architecture."}

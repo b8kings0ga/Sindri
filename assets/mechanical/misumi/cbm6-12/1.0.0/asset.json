@@ -1,0 +1,59 @@
+{
+  "asset_id": "misumi.cbm6-12",
+  "category": "bolt",
+  "compatibility": "compatibility.yaml",
+  "description": "MISUMI CBM6-12 M6 x 12 hexagon socket head cap screw specified for HBLFSN6.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 46,
+      "path": "compatibility.yaml",
+      "sha256": "299ef20b173a95b651858101a80741be7906929e10355abe82a81169986fe831"
+    },
+    {
+      "bytes": 216,
+      "path": "engineering.yaml",
+      "sha256": "b973249ba0b6df66d01ec03f87d75f48ac9d2d62298f671aca77d5eeb1519f97"
+    },
+    {
+      "bytes": 244,
+      "path": "geometry.yaml",
+      "sha256": "04f7f79889ed1d1b03c5a40be2f8a6137305854d8b6a9386c8806f57cb5efc95"
+    },
+    {
+      "bytes": 39002,
+      "path": "model.step",
+      "sha256": "99aae40d63a48edd76e5b836ff69f23db745b81018f3fc8809af7a59e20c2653"
+    },
+    {
+      "bytes": 303828,
+      "path": "preview.glb",
+      "sha256": "6a9f2458a41a7795beb7592e26cff9b7f66a95b30736634fc55fbf54f3b0ce5c"
+    },
+    {
+      "bytes": 477,
+      "path": "sources.yaml",
+      "sha256": "fd8af54e3563b6bba842a62947cc90e4f2d9850249afae6ac638d73677cb164f"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "MISUMI",
+  "manufacturer_slug": "misumi",
+  "model": "CBM6-12",
+  "model_file": "model.step",
+  "model_slug": "cbm6-12",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      10,
+      10,
+      18
+    ],
+    "thread": "M6"
+  },
+  "sources": "sources.yaml",
+  "status": "SOURCE_VERIFIED"
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "catalog": "assets/electronics/catalog.json",
+  "instances": {
+    "U1": "diodes.ap2112k-3.3trg1@1.0.0",
+    "U2": "espressif.esp32-wroom-32d@1.0.0"
+  },
+  "bom": {
+    "U1": "diodes.ap2112k-3.3trg1@1.0.0",
+    "U2": "espressif.esp32-wroom-32d@1.0.0"
+  },
+  "part_types": {}
+}

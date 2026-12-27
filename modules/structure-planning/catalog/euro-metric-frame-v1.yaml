@@ -1,0 +1,58 @@
+schema_version: "1.0"
+metadata:
+  name: Euro metric extrusion and birch panel baseline
+  source: Supplier-neutral dimensional baseline; replace or map with purchased supplier evidence.
+  verified: false
+  currency: CNY
+
+materials:
+  - id: aluminum-6063-t5-baseline
+    elastic_modulus_mpa: 69000
+    shear_modulus_mpa: 25800
+    poisson_ratio: 0.33
+    unit_weight_n_per_mm3: 0.0000265
+    yield_strength_mpa: 110
+    source: Generic 6063-T5 engineering baseline; not a material certificate.
+    verified: false
+
+profiles:
+  - id: euro-3030-slot8
+    standard_family: metric-tslot-euro
+    series: "3030"
+    slot_width_mm: 8
+    width_mm: 30
+    depth_mm: 30
+    area_mm2: 224
+    iy_mm4: 29472
+    iz_mm4: 29472
+    torsion_j_mm4: 58944
+    mass_kg_per_m: 0.605
+    cost_cny_per_m: 48
+    stock_lengths_mm: [6000]
+    material_id: aluminum-6063-t5-baseline
+    source: Supplier-neutral 30 x 30 slot-8 envelope; replace section properties with a supplier drawing.
+    verified: false
+
+panels:
+  - id: birch-marine-plywood-18
+    description: 18 mm birch marine plywood, 1220 x 2440 mm
+    thickness_mm: 18
+    density_kg_per_m3: 700
+    elastic_modulus_mpa: 8000
+    shear_modulus_mpa: 700
+    poisson_ratio: 0.30
+    allowable_strength_mpa: 20
+    cost_cny_per_sheet: 520
+    sheet_sizes_mm: [[1220, 2440]]
+    structural_shear: true
+    source: Supplier-neutral birch marine plywood baseline; verify grade, bond class and actual thickness.
+    verified: false
+
+hardware:
+  - {id: euro30-corner-bracket, kind: corner-bracket, description: Euro 30-series slot-8 external corner bracket, compatible_profile_ids: [euro-3030-slot8], compatible_slot_width_mm: 8, unit_cost_cny: 8, unit_mass_kg: 0.065, source: Supplier-neutral specification, verified: false}
+  - {id: euro30-m8-tnut-bolt, kind: t-nut-bolt, description: M8 slot-8 T-nut and bolt set, compatible_profile_ids: [euro-3030-slot8], compatible_slot_width_mm: 8, unit_cost_cny: 1.5, unit_mass_kg: 0.02, source: Supplier-neutral specification, verified: false}
+  - {id: euro30-panel-fastener, kind: panel-fastener, description: Slot-8 panel bracket and threaded insert set, compatible_profile_ids: [euro-3030-slot8], compatible_slot_width_mm: 8, unit_cost_cny: 4, unit_mass_kg: 0.035, source: Supplier-neutral specification, verified: false}
+  - {id: euro30-leveling-foot, kind: leveling-foot, description: M8 adjustable leveling foot with load spreader, compatible_profile_ids: [euro-3030-slot8], compatible_slot_width_mm: 8, unit_cost_cny: 12, unit_mass_kg: 0.08, source: Supplier-neutral specification, verified: false}
+  - {id: euro30-compression-jack, kind: compression-jack, description: M12 ceiling compression jack with 100 mm spreader pad, compatible_profile_ids: [euro-3030-slot8], compatible_slot_width_mm: 8, unit_cost_cny: 35, unit_mass_kg: 0.22, source: Supplier-neutral specification, verified: false}
+  - {id: euro30-wall-anchor, kind: wall-anchor, description: Metal anti-tip bracket and substrate-specific wall anchor, compatible_profile_ids: [euro-3030-slot8], compatible_slot_width_mm: 8, unit_cost_cny: 18, unit_mass_kg: 0.12, source: Anchor must be selected for the verified wall substrate, verified: false}
+  - {id: euro30-splice-plate, kind: splice-plate, description: Dual-face metal splice plate for 30-series extrusion, compatible_profile_ids: [euro-3030-slot8], compatible_slot_width_mm: 8, unit_cost_cny: 15, unit_mass_kg: 0.1, source: Supplier-neutral specification, verified: false}

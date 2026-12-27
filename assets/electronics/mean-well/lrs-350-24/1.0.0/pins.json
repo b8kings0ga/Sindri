@@ -1,0 +1,32 @@
+{
+  "coordinate_status": "SOURCE_EXTRACTED",
+  "electrical_status": "UNVERIFIED",
+  "pins": [
+    {
+      "name": "L",
+      "x": 0.03333333,
+      "y": 0.3
+    },
+    {
+      "name": "N",
+      "x": 0.03333333,
+      "y": 0.5
+    },
+    {
+      "name": "PE",
+      "x": 0.03333333,
+      "y": 0.7
+    },
+    {
+      "name": "24V",
+      "x": 0.96666667,
+      "y": 0.39285714
+    },
+    {
+      "name": "GND",
+      "x": 0.96666667,
+      "y": 0.62857143
+    }
+  ],
+  "schema_version": "1.0"
+}

@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "f121641ab38ce39df757d320a8a6ba02c463c4f89ed94cd7cf1e2d3450e4c804",
+    "height": 899,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 1236
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "5e3145aa3f467f4ef08d039b4f2b66edbad831a2554bf909123575d664b34251",
+      "page_url": "https://www.sandisk.com/en-ie/products/memory-cards/microsd-cards/sandisk-high-endurance-uhs-i-microsd?sku=SDSQQNR-032G-GN6IA",
+      "redistribution": "local-only",
+      "resource_url": "https://www.sandisk.com/content/dam/store/en-us/assets/products/memory-cards/high-endurance-uhs-i-microsd/gallery/high-endurance-uhs-i-microsd-32gb-front.png",
+      "retrieved_at": "2026-07-22T04:01:50.948907+00:00",
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

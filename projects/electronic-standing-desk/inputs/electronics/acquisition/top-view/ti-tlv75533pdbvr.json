@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.1",
+  "source": {"page_url": "https://www.ti.com/product/TLV755P/part-details/TLV75533PDBVR", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [3.05, 1.75], "pin_count": 5, "side_pin_counts": [3, 2], "package_family": "SOT-23"}
+}

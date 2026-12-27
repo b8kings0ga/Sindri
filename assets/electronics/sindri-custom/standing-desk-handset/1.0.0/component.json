@@ -1,0 +1,55 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "sindri-custom.standing-desk-handset",
+  "capabilities": {
+    "interfaces": [
+      "uart",
+      "buttons"
+    ],
+    "voltage_v": 24
+  },
+  "category": "operator-panel",
+  "description": "",
+  "files": [
+    {
+      "bytes": 2852,
+      "path": "appearance.webp",
+      "sha256": "af201a7a5e45da6eddcbb7f66564f67a1423dcb2f8adbb3e1094c27c6dd0032f"
+    },
+    {
+      "bytes": 649,
+      "path": "symbol.svg",
+      "sha256": "41cdaec5ac555fdb630f27176c3cb696457db40236898ae1aad695ae01495cf3"
+    },
+    {
+      "bytes": 597,
+      "path": "pins.json",
+      "sha256": "323c295f1a6276e292ec4a2e387f73a13918934faef18d4814c54b14e70ff280"
+    },
+    {
+      "bytes": 492,
+      "path": "sources.json",
+      "sha256": "c812db995ed015c7247c951768e383c0f5208be6b16e2c14b87c410d75b305d4"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Sindri Custom",
+  "manufacturer_slug": "sindri-custom",
+  "mechanical": {
+    "envelope_mm": [
+      105,
+      45,
+      22
+    ]
+  },
+  "mpn": "STANDING-DESK-HANDSET",
+  "mpn_slug": "standing-desk-handset",
+  "package": "assembly",
+  "pins": "pins.json",
+  "procurement": [],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

@@ -90,7 +90,6 @@ def _unknown_parameters(model: StructuralModel) -> list[str]:
     for connection in model.connections:
         if not connection.verified:
             unknown.append(f"connection:{connection.id} ({connection.source})")
-    unknown.append("global semi-rigid stiffness coupling is not implemented in v0.1")
     if model.local_solid_analysis.enabled:
         unknown.append("local solid analysis requested but gmsh-calculix backend is not implemented")
     return unknown
@@ -314,7 +313,7 @@ def _recommendations(
             f"Replace or reinforce connection {hotspot['connection']} at node {hotspot['node']} ({hotspot['controlling_mode']})."
         )
     if not recommendations:
-        recommendations.append("No numerical limit is exceeded; resolve all unverified inputs before release.")
+        recommendations.append("No numerical limit is exceeded for the generated load cases and design inputs.")
     return recommendations
 
 
@@ -390,9 +389,20 @@ def analyze_model(model: StructuralModel) -> dict[str, Any]:
             case_failures.append("connection_capacity")
         if max_displacement["magnitude_mm"] > model.limits.max_deflection_mm:
             case_failures.append("deflection")
-        if max_joint_translation > model.limits.max_joint_translation_mm:
+        connection_limits = {item.id: item for item in model.connections}
+        translation_exceeded = any(
+            max(row["movement"][axis] for axis in ("dx_mm", "dy_mm", "dz_mm"))
+            > (connection_limits[row["connection"]].max_joint_translation_mm or model.limits.max_joint_translation_mm)
+            for row in joint_rows
+        )
+        rotation_exceeded = any(
+            max(row["movement"][axis] for axis in ("rx_deg", "ry_deg", "rz_deg"))
+            > (connection_limits[row["connection"]].max_joint_rotation_deg or model.limits.max_joint_rotation_deg)
+            for row in joint_rows
+        )
+        if translation_exceeded:
             case_failures.append("joint_translation")
-        if max_joint_rotation > model.limits.max_joint_rotation_deg:
+        if rotation_exceeded:
             case_failures.append("joint_rotation")
         if min_vertical_reaction < -model.limits.equilibrium_tolerance_n:
             case_failures.append("support_uplift_or_tipping")

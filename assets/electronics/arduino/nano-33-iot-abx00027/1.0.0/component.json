@@ -1,0 +1,66 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "asset_id": "arduino.nano-33-iot-abx00027",
+  "capabilities": {
+    "interfaces": [
+      "wifi",
+      "bluetooth-le",
+      "gpio",
+      "spi",
+      "i2c",
+      "uart",
+      "usb"
+    ],
+    "onboard_sensors": [
+      "imu"
+    ],
+    "subject_level": "development-board"
+  },
+  "category": "development-board",
+  "description": "Arduino Nano 33 IoT board with Wi-Fi, Bluetooth LE and IMU",
+  "files": [
+    {
+      "bytes": 437550,
+      "path": "appearance.webp",
+      "sha256": "7a7223eb8e226057aac3c926e031fb1e8524268975fcd673456cdff4b4d197d7"
+    },
+    {
+      "bytes": 307,
+      "path": "symbol.svg",
+      "sha256": "b556db14a61ec443311f3bcfe5b61858208d8fdafc562ea36355d34210c7f4ff"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 929,
+      "path": "sources.json",
+      "sha256": "044166e3594c7e0b815e50a62cbd3f985626e615caaed28df0636d4e70268322"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Arduino",
+  "manufacturer_slug": "arduino",
+  "mechanical": {
+    "form_factor": "arduino-nano",
+    "header_rows": 2
+  },
+  "mpn": "ABX00027",
+  "mpn_slug": "nano-33-iot-abx00027",
+  "package": "arduino-nano",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Arduino",
+      "url": "https://store.arduino.cc/products/arduino-nano-33-iot"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

@@ -1,0 +1,68 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "unspecified",
+  "asset_id": "raspberry-pi.zero-2-wh",
+  "capabilities": {
+    "cpu_cores": 4,
+    "interfaces": [
+      "wifi",
+      "bluetooth",
+      "mini-hdmi",
+      "microsd",
+      "gpio",
+      "micro-usb-power"
+    ],
+    "ram_mb": 512,
+    "recommended_supply_current_a": 2.5,
+    "supply_voltage_v": 5
+  },
+  "category": "linux-single-board-computer",
+  "description": "Quad-core Linux single-board computer with factory-fitted GPIO header",
+  "files": [
+    {
+      "bytes": 4172,
+      "path": "appearance.webp",
+      "sha256": "ef8381a84d20032b42b4a9947ecf6b0a1de1630103554baf10f01f22cac9e4df"
+    },
+    {
+      "bytes": 333,
+      "path": "symbol.svg",
+      "sha256": "4854ca3938de71033f60926693a883186fd9e42d4f66aba673ca06558ffb6366"
+    },
+    {
+      "bytes": 130,
+      "path": "pins.json",
+      "sha256": "138124be80f063120840ccffe539e5212c77234bb4673d993c75271238ed610c"
+    },
+    {
+      "bytes": 564,
+      "path": "sources.json",
+      "sha256": "5541afbaabb799c55ca79373e980150a18da9d43f3da91e99e3fec715e6762c7"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Raspberry Pi Ltd",
+  "manufacturer_slug": "raspberry-pi",
+  "mechanical": {
+    "envelope_mm": [
+      65,
+      30,
+      13
+    ]
+  },
+  "mpn": "Raspberry Pi Zero 2 W with headers",
+  "mpn_slug": "zero-2-wh",
+  "package": "65x30mm-board-with-40-pin-header",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Raspberry Pi Approved Reseller",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-zero-2-w/"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

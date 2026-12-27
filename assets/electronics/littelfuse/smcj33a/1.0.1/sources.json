@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "8fb2004dfc13f36f8f7a164e7436d7d83e87b5990f220f4c207602990369e77e",
+    "height": 700,
+    "processing": "manufacturer-package-data,orthographic-top-render",
+    "width": 900
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smcj/smcj33a",
+      "redistribution": "local-only",
+      "resource_url": null,
+      "retrieved_at": "2026-07-18T15:51:33.146276+00:00",
+      "type": "manufacturer-package-data-derived"
+    }
+  ]
+}

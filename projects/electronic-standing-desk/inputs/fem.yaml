@@ -1,0 +1,101 @@
+schema_version: "1.0"
+metadata:
+  name: Electronic standing desk R2 reinforced maximum-height screening
+  description: ${width_mm} x ${depth_mm} mm desktop, ${column_spacing_mm} mm column spacing, ${frame_height_mm} mm fabricated frame height
+  units: mm-N-MPa
+  intended_use: Non-human-support indoor standing desk; maximum-height concept screening only.
+  human_support: false
+
+materials:
+  - id: steel-concept
+    elastic_modulus_mpa: 200000
+    shear_modulus_mpa: 76900
+    poisson_ratio: 0.30
+    unit_weight_n_per_mm3: 0.000077
+    yield_strength_mpa: 235
+    source: Generic mild-steel concept values; replace with purchased tube certificates.
+    verified: false
+
+sections:
+  - id: column-90x60x2p5-concept
+    area_mm2: 725
+    iy_mm4: 442000
+    iz_mm4: 830000
+    torsion_j_mm4: 1272000
+    extreme_y_mm: 30
+    extreme_z_mm: 45
+    source: Idealized 90 x 60 x 2.5 mm rectangular hollow section; telescoping overlap and guide compliance excluded.
+    verified: false
+  - id: rail-60x40x3-concept
+    area_mm2: 564
+    iy_mm4: 143132
+    iz_mm4: 273852
+    torsion_j_mm4: 416984
+    extreme_y_mm: 20
+    extreme_z_mm: 30
+    source: Idealized 60 x 40 x 3 mm rectangular hollow rail; verify actual section, welds and holes.
+    verified: false
+
+connections:
+  - id: welded-bolted-interface-concept
+    capacities: {fx_n: 8000, fy_n: 8000, fz_n: 8000, mx_nmm: 600000, my_nmm: 600000, mz_nmm: 600000}
+    stiffness: {kx_n_per_mm: 50000, ky_n_per_mm: 50000, kz_n_per_mm: 50000, krx_nmm_per_rad: 12000000, kry_nmm_per_rad: 12000000, krz_nmm_per_rad: 12000000}
+    source: R2 concept envelope for a gusseted 6 mm column-top plate with reinforced welded/bolted rail interface; requires detailed joint calculation and test.
+    verified: false
+
+nodes:
+  - {id: BASE_L, x_mm: "=-column_spacing_mm / 2", y_mm: 0, z_mm: 0, support: {dx: true, dy: true, dz: true, rx: true, ry: true, rz: true}}
+  - {id: BASE_R, x_mm: "=column_spacing_mm / 2", y_mm: 0, z_mm: 0, support: {dx: true, dy: true, dz: true, rx: true, ry: true, rz: true}}
+  - {id: TOP_LC, x_mm: "=-column_spacing_mm / 2", y_mm: "=frame_height_mm", z_mm: 0}
+  - {id: TOP_RC, x_mm: "=column_spacing_mm / 2", y_mm: "=frame_height_mm", z_mm: 0}
+  - {id: TOP_LF, x_mm: "=-column_spacing_mm / 2", y_mm: "=frame_height_mm", z_mm: "=top_support_length_mm / 2"}
+  - {id: TOP_LB, x_mm: "=-column_spacing_mm / 2", y_mm: "=frame_height_mm", z_mm: "=-top_support_length_mm / 2"}
+  - {id: TOP_RF, x_mm: "=column_spacing_mm / 2", y_mm: "=frame_height_mm", z_mm: "=top_support_length_mm / 2"}
+  - {id: TOP_RB, x_mm: "=column_spacing_mm / 2", y_mm: "=frame_height_mm", z_mm: "=-top_support_length_mm / 2"}
+  - {id: TOP_MF, x_mm: 0, y_mm: "=frame_height_mm", z_mm: "=top_support_length_mm / 2"}
+  - {id: TOP_MB, x_mm: 0, y_mm: "=frame_height_mm", z_mm: "=-top_support_length_mm / 2"}
+
+members:
+  - {id: COLUMN_L, node_i: BASE_L, node_j: TOP_LC, material: steel-concept, section: column-90x60x2p5-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: COLUMN_R, node_i: BASE_R, node_j: TOP_RC, material: steel-concept, section: column-90x60x2p5-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: SUPPORT_LF, node_i: TOP_LC, node_j: TOP_LF, material: steel-concept, section: rail-60x40x3-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: SUPPORT_LB, node_i: TOP_LC, node_j: TOP_LB, material: steel-concept, section: rail-60x40x3-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: SUPPORT_RF, node_i: TOP_RC, node_j: TOP_RF, material: steel-concept, section: rail-60x40x3-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: SUPPORT_RB, node_i: TOP_RC, node_j: TOP_RB, material: steel-concept, section: rail-60x40x3-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: FRONT_L, node_i: TOP_LF, node_j: TOP_MF, material: steel-concept, section: rail-60x40x3-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: FRONT_R, node_i: TOP_MF, node_j: TOP_RF, material: steel-concept, section: rail-60x40x3-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: BACK_L, node_i: TOP_LB, node_j: TOP_MB, material: steel-concept, section: rail-60x40x3-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+  - {id: BACK_R, node_i: TOP_MB, node_j: TOP_RB, material: steel-concept, section: rail-60x40x3-concept, connection_i: welded-bolted-interface-concept, connection_j: welded-bolted-interface-concept}
+
+load_cases:
+  - id: distributed_service_80kg
+    description: 784.8 N evenly distributed over front and rear rails at maximum height
+    include_self_weight: true
+    member_distributed_loads:
+      - {member: FRONT_L, direction: FY, start_n_per_mm: "=-load_kg * 9.81 / (4 * column_spacing_mm)", end_n_per_mm: "=-load_kg * 9.81 / (4 * column_spacing_mm)"}
+      - {member: FRONT_R, direction: FY, start_n_per_mm: "=-load_kg * 9.81 / (4 * column_spacing_mm)", end_n_per_mm: "=-load_kg * 9.81 / (4 * column_spacing_mm)"}
+      - {member: BACK_L, direction: FY, start_n_per_mm: "=-load_kg * 9.81 / (4 * column_spacing_mm)", end_n_per_mm: "=-load_kg * 9.81 / (4 * column_spacing_mm)"}
+      - {member: BACK_R, direction: FY, start_n_per_mm: "=-load_kg * 9.81 / (4 * column_spacing_mm)", end_n_per_mm: "=-load_kg * 9.81 / (4 * column_spacing_mm)"}
+  - id: front_corner_40kg
+    description: 392.4 N at front-left corner plus self weight
+    include_self_weight: true
+    nodal_loads:
+      - {node: TOP_LF, fy_n: "=-load_kg * 9.81 / 2", source_system: desktop-load-envelope}
+  - id: lateral_push_150n
+    description: 150 N lateral push at maximum desk height
+    include_self_weight: true
+    nodal_loads:
+      - {node: TOP_LF, fx_n: 75, source_system: handling}
+      - {node: TOP_LB, fx_n: 75, source_system: handling}
+
+limits:
+  safety_factor: 3
+  max_deflection_mm: 5
+  max_joint_translation_mm: 0.5
+  max_joint_rotation_deg: 1.0
+  proof_load_factor: 1.5
+  equilibrium_tolerance_n: 0.1
+
+local_solid_analysis:
+  enabled: false
+  backend: gmsh-calculix

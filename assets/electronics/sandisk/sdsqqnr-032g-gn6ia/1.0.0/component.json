@@ -1,0 +1,63 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "unspecified",
+  "asset_id": "sandisk.sdsqqnr-032g-gn6ia",
+  "capabilities": {
+    "capacity_gb": 32,
+    "interfaces": [
+      "microsd",
+      "uhs-i"
+    ],
+    "sequential_read_mb_s": 100,
+    "sequential_write_mb_s": 40
+  },
+  "category": "microsd-card",
+  "description": "32GB High Endurance UHS-I microSDHC card",
+  "files": [
+    {
+      "bytes": 610880,
+      "path": "appearance.webp",
+      "sha256": "f121641ab38ce39df757d320a8a6ba02c463c4f89ed94cd7cf1e2d3450e4c804"
+    },
+    {
+      "bytes": 317,
+      "path": "symbol.svg",
+      "sha256": "f4b7c793f091203739561a9f1f5e85eebd2c30caad89ea637d3f91e9d4bce932"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 860,
+      "path": "sources.json",
+      "sha256": "a8b48388540b08f7fcd160e1b3fcc32b32f2f13f2f4e7b4124e24bd1a5650cb3"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "SanDisk",
+  "manufacturer_slug": "sandisk",
+  "mechanical": {
+    "envelope_mm": [
+      10.92,
+      14.99,
+      1.02
+    ]
+  },
+  "mpn": "SDSQQNR-032G-GN6IA",
+  "mpn_slug": "sdsqqnr-032g-gn6ia",
+  "package": "microSDHC",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "SanDisk",
+      "url": "https://www.sandisk.com/en-ie/products/memory-cards/microsd-cards/sandisk-high-endurance-uhs-i-microsd?sku=SDSQQNR-032G-GN6IA"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

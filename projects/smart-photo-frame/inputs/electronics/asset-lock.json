@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "catalog": "assets/electronics/catalog.json",
+  "part_types": {
+    "board-frame-psu": "mean-well.gst25a05-p1j@1.0.0",
+    "board-frame-display": "waveshare.10.1inch-hdmi-lcd-b-with-case@1.0.0",
+    "board-frame-controller": "raspberry-pi.zero-2-wh@1.0.2",
+    "board-frame-storage": "sandisk.sdsqqnr-032g-gn6ia@1.0.0"
+  },
+  "instances": {
+    "control_button": "sindri-reference.panel-pushbutton@1.0.0"
+  },
+  "bom": {
+    "PS1": "mean-well.gst25a05-p1j@1.0.0",
+    "DISP1": "waveshare.10.1inch-hdmi-lcd-b-with-case@1.0.0",
+    "SBC1": "raspberry-pi.zero-2-wh@1.0.2",
+    "SD1": "sandisk.sdsqqnr-032g-gn6ia@1.0.0",
+    "SW1": "sindri-reference.panel-pushbutton@1.0.0"
+  }
+}

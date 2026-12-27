@@ -1,0 +1,61 @@
+{
+  "asset_id": "misumi.hblfsn6",
+  "category": "corner-bracket",
+  "compatibility": "compatibility.yaml",
+  "description": "MISUMI HBLFSN6 reversing tabbed right-angle bracket for HFS6 30-series 8 mm slots.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 160,
+      "path": "compatibility.yaml",
+      "sha256": "91deb7d102350d9a9c4348e71e6787f9cc5b0bc87521091164e4db6bb8c426b2"
+    },
+    {
+      "bytes": 222,
+      "path": "engineering.yaml",
+      "sha256": "6818d26de83c6ee8d36507eac7d83c6fb4730847bb96c6b6d61fb394325666b8"
+    },
+    {
+      "bytes": 253,
+      "path": "geometry.yaml",
+      "sha256": "6b699a219384a4bab62bbfb6d1f39bad1cc1d5908ae7a961aed992cfee9fea07"
+    },
+    {
+      "bytes": 70398,
+      "path": "model.step",
+      "sha256": "227745614f9031635dca9fcda430071316a76a6a74e797d8430a4af346c2e8a4"
+    },
+    {
+      "bytes": 298920,
+      "path": "preview.glb",
+      "sha256": "9ddd58a8107e7a155e1b9b34eaf12dad9399c18aa50ac8fefdc1bcb3c9031b96"
+    },
+    {
+      "bytes": 479,
+      "path": "sources.yaml",
+      "sha256": "5987980e665de5738115e928c196eb4a2f2f9f66864bc5ffbb54d47b88d3c678"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "MISUMI",
+  "manufacturer_slug": "misumi",
+  "model": "HBLFSN6",
+  "model_file": "model.step",
+  "model_slug": "hblfsn6",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      28,
+      20,
+      28
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M6"
+  },
+  "sources": "sources.yaml",
+  "status": "SOURCE_VERIFIED"
+}

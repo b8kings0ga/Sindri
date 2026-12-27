@@ -1,0 +1,31 @@
+{
+  "schema_version": "2.0",
+  "design_id": "smart-photo-frame-print-kit",
+  "title": "Smart photo frame controller pod and orientation stands",
+  "revision": 1,
+  "package": "print-kit.3mf",
+  "printer_envelope_mm": [170, 170, 170],
+  "engineering_notes": [
+    "All parts are non-structural indoor prototype parts.",
+    "Display mount slots and cable access require first-article measurement against the exact locked display revision.",
+    "Use the landscape or portrait stand, never both simultaneously.",
+    "No generated artifact authorizes or starts a physical print."
+  ],
+  "parts": [
+    {
+      "id": "controller-pod",
+      "quantity": 1,
+      "interface": "65 x 30 x 13 mm Raspberry Pi Zero 2 WH with service access"
+    },
+    {
+      "id": "landscape-stand",
+      "quantity": 1,
+      "interface": "274.118 x 187 x 19.6 mm display case in landscape orientation"
+    },
+    {
+      "id": "portrait-stand",
+      "quantity": 1,
+      "interface": "187 x 274.118 x 19.6 mm display case in portrait orientation"
+    }
+  ]
+}

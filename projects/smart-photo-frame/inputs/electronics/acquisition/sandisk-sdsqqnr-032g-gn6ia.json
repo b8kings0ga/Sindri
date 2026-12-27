@@ -1,0 +1,39 @@
+{
+  "asset_id": "sandisk.sdsqqnr-032g-gn6ia",
+  "revision": "1.0.0",
+  "manufacturer": "SanDisk",
+  "manufacturer_slug": "sandisk",
+  "mpn": "SDSQQNR-032G-GN6IA",
+  "mpn_slug": "sdsqqnr-032g-gn6ia",
+  "category": "microsd-card",
+  "package": "microSDHC",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "32GB High Endurance UHS-I microSDHC card",
+  "capabilities": {
+    "interfaces": ["microsd", "uhs-i"],
+    "capacity_gb": 32,
+    "sequential_read_mb_s": 100,
+    "sequential_write_mb_s": 40
+  },
+  "mechanical": {
+    "envelope_mm": [10.92, 14.99, 1.02]
+  },
+  "source": {
+    "page_url": "https://www.sandisk.com/en-ie/products/memory-cards/microsd-cards/sandisk-high-endurance-uhs-i-microsd?sku=SDSQQNR-032G-GN6IA",
+    "acquire_image_from_page": true,
+    "type": "manufacturer-product-image",
+    "redistribution": "local-only"
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "SanDisk",
+      "url": "https://www.sandisk.com/en-ie/products/memory-cards/microsd-cards/sandisk-high-endurance-uhs-i-microsd?sku=SDSQQNR-032G-GN6IA"
+    }
+  ]
+}

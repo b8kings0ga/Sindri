@@ -1,0 +1,60 @@
+{
+  "asset_id": "sindri-reference.euro30-dual-splice-plate",
+  "category": "splice-plate",
+  "compatibility": "compatibility.yaml",
+  "description": "Representative metal splice plate for transported 30-series extrusion segments.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 153,
+      "path": "geometry.yaml",
+      "sha256": "cb70e8bfed6050b74df145ef50c02fb5f5b0546aa1bce6bc446359b445ab150c"
+    },
+    {
+      "bytes": 174,
+      "path": "engineering.yaml",
+      "sha256": "846843e96615d5b1a788713acf235eddac4204e03fdc4bf60fd536429b928538"
+    },
+    {
+      "bytes": 75,
+      "path": "compatibility.yaml",
+      "sha256": "72781b407eee90b36d061b6e249f68cccb2edd27341be30d8a65203bbcca3284"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 1492,
+      "path": "preview.glb",
+      "sha256": "35b43b6652c05dd8d831d356cb44c09f5ecbf791c3eb4035624732f96668caae"
+    },
+    {
+      "bytes": 18448,
+      "path": "model.step",
+      "sha256": "369547e9336ea3afa2242e3de3eb216be786cd530138de6720dab1ca85f476ec"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Dual Splice Plate",
+  "model_file": "model.step",
+  "model_slug": "euro30-dual-splice-plate",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      120,
+      28,
+      4
+    ],
+    "series": "3030",
+    "slot_width_mm": 8
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

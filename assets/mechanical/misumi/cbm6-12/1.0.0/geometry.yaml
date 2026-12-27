@@ -1,0 +1,13 @@
+schema_version: '1.0'
+kind: bolt
+units: mm
+visual_fidelity: official-drawing-derived
+parameters:
+  diameter_mm: 6
+  pitch_mm: 1
+  length_mm: 12
+  head_diameter_mm: 10
+  head_height_mm: 6
+  socket_width_mm: 5
+  socket_depth_mm: 3
+  thread: M6x1

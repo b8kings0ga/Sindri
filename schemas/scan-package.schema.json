@@ -1,0 +1,90 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sindri.local/schemas/scan-package.schema.json",
+  "title": "Sindri immutable spatial capture package",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "captureId", "createdAt", "device", "coordinateSystem", "streams", "mesh", "files"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "captureId": { "type": "string", "pattern": "^[0-9a-fA-F-]{36}$" },
+    "createdAt": { "type": "string", "format": "date-time" },
+    "device": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["model", "systemName", "systemVersion", "lidar", "sceneDepth", "meshWithClassification"],
+      "properties": {
+        "model": { "type": "string", "minLength": 1 },
+        "systemName": { "type": "string", "minLength": 1 },
+        "systemVersion": { "type": "string", "minLength": 1 },
+        "lidar": { "type": "boolean" },
+        "sceneDepth": { "type": "boolean" },
+        "meshWithClassification": { "type": "boolean" }
+      }
+    },
+    "coordinateSystem": { "const": "arkit-right-handed-y-up-meters" },
+    "streams": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["video", "frames"],
+      "properties": {
+        "video": { "$ref": "#/definitions/path" },
+        "frames": { "$ref": "#/definitions/path" }
+      }
+    },
+    "mesh": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["anchors", "planes"],
+      "properties": {
+        "anchors": { "$ref": "#/definitions/path" },
+        "planes": { "$ref": "#/definitions/path" }
+      }
+    },
+    "referenceMeasurements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "startM", "endM", "measuredMm"],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "startM": { "$ref": "#/definitions/vector3" },
+          "endM": { "$ref": "#/definitions/vector3" },
+          "measuredMm": { "type": "number", "exclusiveMinimum": 0 }
+        }
+      }
+    },
+    "automaticDimensions": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["lengthMm", "widthMm", "heightMm", "confidence", "source"],
+      "properties": {
+        "lengthMm": { "type": "integer", "minimum": 0 },
+        "widthMm": { "type": "integer", "minimum": 0 },
+        "heightMm": { "type": "integer", "minimum": 0 },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "source": { "const": "coarse-live-mesh-bounds" }
+      }
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "bytes", "sha256", "mediaType"],
+        "properties": {
+          "path": { "$ref": "#/definitions/path" },
+          "bytes": { "type": "integer", "minimum": 0 },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "mediaType": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "path": { "type": "string", "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$" },
+    "vector3": { "type": "array", "items": { "type": "number" }, "minItems": 3, "maxItems": 3 }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "waveshare.0.96inch-oled-b",
+  "capabilities": {
+    "interfaces": [
+      "i2c",
+      "spi"
+    ],
+    "resolution_x": 128,
+    "resolution_y": 64,
+    "supply_voltage_max_v": 5,
+    "supply_voltage_min_v": 3.3
+  },
+  "category": "oled-display-module",
+  "description": "0.96 inch 128 x 64 OLED module with SSD1306 controller",
+  "files": [
+    {
+      "bytes": 254478,
+      "path": "appearance.webp",
+      "sha256": "4177b964c71c6e884ad4fe8e236f86de27ad0ed546eb20b598e34d90d5c79ed4"
+    },
+    {
+      "bytes": 316,
+      "path": "symbol.svg",
+      "sha256": "15b3d97da9fbf60fa080158b28fdddab20b7a5df861da55726156f18d9bb7218"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 687,
+      "path": "sources.json",
+      "sha256": "b1e277ffec335501c19aed116cf5ad99e959852335a104b48d952cadb0c23fc4"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Waveshare",
+  "manufacturer_slug": "waveshare",
+  "mechanical": {
+    "envelope_mm": [
+      27,
+      27,
+      4
+    ]
+  },
+  "mpn": "0.96inch OLED (B)",
+  "mpn_slug": "0.96inch-oled-b",
+  "package": "module",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Waveshare",
+      "url": "https://www.waveshare.com/wiki/0.96inch_OLED_(B)"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

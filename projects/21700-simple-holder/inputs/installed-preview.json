@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "source": "../installed-preview.py",
+  "sourceSha256": "4754b223b6034ba632cd3888ce91b5bf6c580ef82b27556ded14f3364f4c385d",
+  "parametersFile": "parameters.json",
+  "parts": [
+    {
+      "id": "cradle",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "link-front",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "link-rear",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "cradle-neighbour",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-cell",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-positive-pad",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-fixed-contact",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-moving-contact",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-contact-locknut",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-spring-symbol",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-positive-screw",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-negative-screw",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-positive-terminal",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-negative-terminal",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-positive-wire-symbol",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-1-negative-wire-symbol",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-cell",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-positive-pad",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-fixed-contact",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-moving-contact",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-contact-locknut",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-spring-symbol",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-positive-screw",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-negative-screw",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-positive-terminal",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-negative-terminal",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-positive-wire-symbol",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "slot-2-negative-wire-symbol",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "join-screw-24-325",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "join-nut-24-325",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "join-screw-24-405",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "join-nut-24-405",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "join-screw-72-325",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "join-nut-72-325",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "join-screw-72-405",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    },
+    {
+      "id": "join-nut-72-405",
+      "quantity": 1,
+      "interface": "VISUAL_REFERENCE_ONLY; NOT A PRINTABLE BOM ITEM"
+    }
+  ],
+  "lockedAssets": [],
+  "mesh": {
+    "linearDeflection": 0.02,
+    "angularDeflection": 0.05
+  }
+}

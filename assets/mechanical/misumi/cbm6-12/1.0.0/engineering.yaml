@@ -1,0 +1,7 @@
+schema_version: '1.0'
+material: 4137 alloy steel
+surface_treatment: bright chromate
+unit_mass_kg: 0.009
+unit_cost_cny: 1.2
+verified: true
+source: https://uk.misumi-ec.com/vona2/detail/110302261370/?HissuCode=CBM6-12

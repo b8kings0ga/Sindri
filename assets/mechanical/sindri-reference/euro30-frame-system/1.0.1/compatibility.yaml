@@ -1,0 +1,23 @@
+schema_version: '1.0'
+profile_series: '3030'
+slot_width_mm: 8
+members:
+  profile: sindri-reference.euro-3030-slot8@1.0.1
+  corner_bracket: sindri-reference.euro30-corner-bracket@1.0.0
+  t_nut: sindri-reference.slot8-m8-tnut@1.0.0
+  bolt: sindri-reference.m8x16-bracket-bolt@1.0.0
+  panel_fastener: sindri-reference.euro30-panel-bracket@1.0.0
+  leveling_foot: sindri-reference.euro30-m8-leveling-foot@1.0.0
+  compression_jack: sindri-reference.m12-compression-jack@1.0.0
+  wall_anchor: sindri-reference.euro30-wall-anchor-plate@1.0.0
+  splice_plate: sindri-reference.euro30-dual-splice-plate@1.0.0
+requires:
+- sindri-reference.euro-3030-slot8@1.0.1
+- sindri-reference.euro30-corner-bracket@1.0.0
+- sindri-reference.slot8-m8-tnut@1.0.0
+- sindri-reference.m8x16-bracket-bolt@1.0.0
+- sindri-reference.euro30-panel-bracket@1.0.0
+- sindri-reference.euro30-m8-leveling-foot@1.0.0
+- sindri-reference.m12-compression-jack@1.0.0
+- sindri-reference.euro30-wall-anchor-plate@1.0.0
+- sindri-reference.euro30-dual-splice-plate@1.0.0

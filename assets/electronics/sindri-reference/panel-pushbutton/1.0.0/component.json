@@ -1,0 +1,53 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "sindri-reference.panel-pushbutton",
+  "capabilities": {
+    "interfaces": [
+      "dry-contact"
+    ]
+  },
+  "category": "pushbutton",
+  "description": "",
+  "files": [
+    {
+      "bytes": 2650,
+      "path": "appearance.webp",
+      "sha256": "dca12b3445394e14d8b4f9129cc1c58c7caeee171c2a962ffa25bb2beff0790e"
+    },
+    {
+      "bytes": 315,
+      "path": "symbol.svg",
+      "sha256": "1f60c3068b5554fd1e06397dfc8a7ad47414b15e98ae3da9631531fbd05fe829"
+    },
+    {
+      "bytes": 251,
+      "path": "pins.json",
+      "sha256": "ff6263443437c63ca35fb2cc518fe182bf682764dbf66fe75ecf4b150b9e9331"
+    },
+    {
+      "bytes": 490,
+      "path": "sources.json",
+      "sha256": "7a43d7a2025fec7eaa609f8b277bb993068fa329adc17ad27b4961b23cfd48a8"
+    }
+  ],
+  "lifecycle": "unknown",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "mechanical": {
+    "envelope_mm": [
+      22,
+      22,
+      35
+    ]
+  },
+  "mpn": "PANEL-PUSHBUTTON",
+  "mpn_slug": "panel-pushbutton",
+  "package": "panel-mount",
+  "pins": "pins.json",
+  "procurement": [],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

@@ -1,0 +1,11 @@
+{
+  "source": {
+    "type": "manufacturer-mechanical-drawing-derived",
+    "page_url": "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf",
+    "local_file": "projects/smart-photo-frame/inputs/electronics/evidence/raspberry-pi-zero-2-w-official-top-view.png",
+    "redistribution": "local-only"
+  },
+  "render": {
+    "view": "orthographic-top"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "status": "SOURCE_DERIVED_UNVERIFIED",
+  "source": {
+    "manufacturer": "Raspberry Pi Ltd",
+    "document": "Raspberry Pi Zero 2 W mechanical drawing",
+    "url": "https://pip-assets.raspberrypi.com/categories/584-raspberry-pi-zero-2-w/documents/RP-008358-DS-1-raspberry-pi-zero-2-w-mechanical-drawing.pdf",
+    "sha256": "58a9cb559ec2747af2581b0e0a95890fabc3d2c627c8192b7b485f612345692d"
+  },
+  "derivation": {
+    "description": "First PDF page rasterized at 600 DPI, cropped to the orthographic board region, and red dimension construction lines keyed to white. Black manufacturer component outlines are retained.",
+    "crop_pixels_at_600_dpi": {
+      "x": 490,
+      "y": 680,
+      "width": 1540,
+      "height": 730
+    },
+    "output": "projects/smart-photo-frame/inputs/electronics/evidence/raspberry-pi-zero-2-w-official-top-view.png",
+    "output_sha256": "0cd7bce9a056cab17e36f33b980513e87f8892690711bafeb7b8417e1a017200",
+    "view": "orthographic-top"
+  },
+  "limitations": [
+    "This is a manufacturer mechanical drawing derivative, not a product photograph.",
+    "Component outlines identify physical placement but do not verify electrical pin identity.",
+    "The WH header has the same top-view footprint as the documented 40-pin header field; header height remains governed by the project envelope."
+  ]
+}

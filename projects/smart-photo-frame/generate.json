@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "revision": 1,
+  "commands": [
+    {
+      "id": "electronics",
+      "module": "engineering.electronics-planning",
+      "command": "generate",
+      "dependsOn": [],
+      "args": [
+        "../../projects/smart-photo-frame/.sindri/inputs/electronics.json",
+        "--out",
+        "artifacts/smart-photo-frame/linked-v1"
+      ]
+    },
+    {
+      "id": "printing-cad",
+      "module": "engineering.cad",
+      "command": "generate",
+      "dependsOn": [
+        "electronics"
+      ],
+      "args": [
+        "../../projects/smart-photo-frame/.sindri/inputs/cad.json",
+        "--out",
+        "artifacts/smart-photo-frame/linked-v1"
+      ]
+    },
+    {
+      "id": "printing",
+      "module": "manufacturing.3d-printing",
+      "command": "package",
+      "dependsOn": [
+        "printing-cad"
+      ],
+      "args": [
+        "../../projects/smart-photo-frame/.sindri/inputs/printing.json",
+        "--cad-manifest",
+        "../cad/artifacts/smart-photo-frame/linked-v1/cad-manifest.json",
+        "--out",
+        "artifacts/smart-photo-frame/linked-v1"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "plan.electronics_json",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/plan.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "bom.electronics_json",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/bom.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "viewer.electronics_json",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/electronics-viewer.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "diagram.electronics_json",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/diagram.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "catalog.electronics_components",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/component-catalog.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "procurement.electronics_json",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/procurement.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "lock.electronics_assets",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/asset-lock.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "bundle.electronics",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/electronics-kit.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "validation.electronics",
+      "path": "modules/electronics-planning/artifacts/smart-photo-frame/linked-v1/validation.json"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "cad.step",
+      "path": "modules/cad/artifacts/smart-photo-frame/linked-v1/model.step"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "mesh.stl",
+      "path": "modules/cad/artifacts/smart-photo-frame/linked-v1/model.stl"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "mesh.3mf",
+      "path": "modules/cad/artifacts/smart-photo-frame/linked-v1/model.3mf"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "preview.glb",
+      "path": "modules/cad/artifacts/smart-photo-frame/linked-v1/model.glb"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "topology.cad_glb",
+      "path": "modules/cad/artifacts/smart-photo-frame/linked-v1/.model.step.glb"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "manifest.cad",
+      "path": "modules/cad/artifacts/smart-photo-frame/linked-v1/cad-manifest.json"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "inspection.cad",
+      "path": "modules/cad/artifacts/smart-photo-frame/linked-v1/inspection.json"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "snapshot.cad_png",
+      "path": "modules/cad/artifacts/smart-photo-frame/linked-v1/snapshot.png"
+    },
+    {
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "manifest.printed_kit",
+      "path": "modules/3d-printing/artifacts/smart-photo-frame/linked-v1/kit.json"
+    },
+    {
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "preview.glb",
+      "path": "modules/3d-printing/artifacts/smart-photo-frame/linked-v1/preview.glb"
+    },
+    {
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "print.3mf",
+      "path": "modules/3d-printing/artifacts/smart-photo-frame/linked-v1/print-kit.3mf"
+    },
+    {
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "validation.geometry",
+      "path": "modules/3d-printing/artifacts/smart-photo-frame/linked-v1/validation.json"
+    }
+  ]
+}

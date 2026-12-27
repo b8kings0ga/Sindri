@@ -1,0 +1,59 @@
+{
+  "asset_id": "sindri-reference.m8x16-bracket-bolt",
+  "category": "bolt",
+  "compatibility": "compatibility.yaml",
+  "description": "Representative M8 x 16 socket-head bolt for external profile brackets.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 176,
+      "path": "geometry.yaml",
+      "sha256": "669fdc376ea44d2e19e1d37421036dc0cc71a58dd69689558fe56b106aeddcf2"
+    },
+    {
+      "bytes": 177,
+      "path": "engineering.yaml",
+      "sha256": "b9cd33b8db10410f207efbfcbd9ea7e0b330bb7843c29806fa2552b3e3330e80"
+    },
+    {
+      "bytes": 46,
+      "path": "compatibility.yaml",
+      "sha256": "4adfcfc33ecf593ef22c13babdb797d8ed89fdcee78d54a41742d31de823080e"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 323508,
+      "path": "preview.glb",
+      "sha256": "03b00b8acd1c1e9a95e31faa6eb4c685d3e8999ef148921eaf0af50a50bfc83e"
+    },
+    {
+      "bytes": 17529,
+      "path": "model.step",
+      "sha256": "e851a0a6e36d86086526e5b1076d64a6c599e3fd76d4b311999321c7c2b0eaa0"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "M8 x 16 Bracket Bolt",
+  "model_file": "model.step",
+  "model_slug": "m8x16-bracket-bolt",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      13,
+      13,
+      24
+    ],
+    "thread": "M8"
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

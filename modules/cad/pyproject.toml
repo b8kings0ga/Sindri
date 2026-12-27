@@ -1,0 +1,18 @@
+[project]
+name = "sindri-cad"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+  "build123d==0.10.0",
+  "cadquery-ocp==7.8.1.1.post1",
+  "cadpy",
+  "networkx>=3.4,<4",
+  "playwright>=1.52,<2",
+  "pytest>=8.4,<9",
+]
+
+[tool.uv.sources]
+cadpy = { path = "../../packages/cadpy", editable = true }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

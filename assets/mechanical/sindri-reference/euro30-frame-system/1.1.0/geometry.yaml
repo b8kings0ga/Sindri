@@ -1,0 +1,23 @@
+schema_version: '1.0'
+kind: frame-system
+units: mm
+visual_fidelity: mixed-source-reference
+parameters:
+  profile_preview:
+    width_mm: 30
+    depth_mm: 30
+    slot_opening_mm: 8
+    slot_depth_mm: 6
+    center_bore_diameter_mm: 6.8
+    center_hub_diameter_mm: 10
+    wall_thickness_mm: 1.5
+    web_thickness_mm: 1
+    corner_radius_mm: 1.5
+  bracket_preview:
+    leg_length_mm: 28
+    width_mm: 20
+    thickness_mm: 4.5
+    hole_diameter_mm: 6.3
+    hole_center_offset_mm: 12
+    tab_height_mm: 0.7
+    tab_width_mm: 8

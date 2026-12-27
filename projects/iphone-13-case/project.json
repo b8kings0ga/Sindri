@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "iphone-13-case",
+  "prompt": "花个手机壳 苹果 13",
+  "title": "iPhone 13 可打印手机壳",
+  "objective": "生成一件可在 Bambu Lab A1 mini 上平放打印、可在 STEP 中继续修改的标准版 iPhone 13 保护壳原型。",
+  "status": "active",
+  "successCriteria": [
+    "壳体以标准版 iPhone 13 的 146.7 × 71.5 × 7.65 mm 官方机身尺寸为基准",
+    "生成有效封闭实体，并输出 STEP、STL、GLB 与 A1 mini 3MF",
+    "模型在 170 × 170 mm 安全区内接触 Z=0，几何与切片验证通过",
+    "摄像头、Lightning、扬声器和侧键具有可人工调整的避让参数"
+  ],
+  "constraints": {
+    "phone_model": "Apple iPhone 13 standard",
+    "phone_dimensions_mm": "146.7 × 71.5 × 7.65",
+    "printer": "Bambu Lab A1 mini",
+    "print_envelope_mm": "170 × 170",
+    "source_of_truth": "modules/3d-printing/cad/model.py",
+    "physical_print": "not authorized"
+  },
+  "assumptions": [
+    "首版按刚性 PLA/PETG 试装壳设计，使用开放式边缘与装配间隙降低卡死风险",
+    "摄像头岛和按键位置采用保守近似值，最终量产前需用实机或可靠工程图校正",
+    "手机不带贴膜以外的额外包覆层"
+  ],
+  "openQuestions": [
+    "最终使用 PLA、PETG 还是 TPU？",
+    "实机摄像头岛、按键和接口位置是否需要卡尺复测？"
+  ],
+  "decisions": [
+    {
+      "id": "decision-0001",
+      "question": "当前请求中的苹果 13 指哪个机型？",
+      "decision": "标准版 iPhone 13",
+      "rationale": "用户未注明 mini、Pro 或 Pro Max，默认采用标准版。",
+      "decidedAt": "2026-07-17T03:59:44.623Z"
+    },
+    {
+      "id": "decision-0002",
+      "question": "首版采用什么打印朝向？",
+      "decision": "背板外表面朝下、整件平放",
+      "rationale": "在 A1 mini 上接触面积最大、支撑最少且模型尺寸可完整放入安全区。",
+      "decidedAt": "2026-07-17T03:59:44.624Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "publish-case-v1",
+      "title": "建立并发布 iPhone 13 手机壳首版",
+      "status": "completed",
+      "owner": "agent",
+      "capability": "parameterized-cad-and-slice-validation",
+      "dependsOn": [],
+      "tool": {
+        "module": "manufacturing.3d-printing",
+        "command": "publish"
+      },
+      "inputs": [
+        "Apple 官方机身尺寸",
+        "A1 mini 打印规则",
+        "首版间隙与开孔假设"
+      ],
+      "outputs": [
+        "cad.step",
+        "mesh.stl",
+        "preview.glb",
+        "print.3mf",
+        "validation.geometry",
+        "validation.slice"
+      ],
+      "acceptanceCriteria": [
+        "AgentCAD 发布成功且 is_valid=true",
+        "STEP、STL、GLB 和 3MF 均存在",
+        "板面布局在 170 × 170 mm 内并接触 Z=0"
+      ],
+      "blockers": [],
+      "executions": [
+        {
+          "id": "execution-0001",
+          "module": "manufacturing.3d-printing",
+          "command": "publish",
+          "argv": [
+            "npm",
+            "run",
+            "cad:publish",
+            "--",
+            "iphone-13-case-v1"
+          ],
+          "effect": "artifacts",
+          "status": "succeeded",
+          "startedAt": "2026-07-17T04:01:09.687Z",
+          "finishedAt": "2026-07-17T04:01:28.242Z",
+          "exitCode": 0
+        }
+      ],
+      "notes": [
+        {
+          "at": "2026-07-17T04:02:09.283Z",
+          "text": "v1 发布成功：is_valid=true；76.4 × 151.6 × 10.35 mm；A1 mini 安全区内；Z=0；无需支撑；Bambu Studio 2.7.1.62 切片有效；STEP/STL/GLB/3MF 与两份验证工件均已登记。"
+        }
+      ]
+    },
+    {
+      "id": "physical-fit-check",
+      "title": "实机试装并校正孔位",
+      "status": "blocked",
+      "owner": "human",
+      "capability": "physical-fit-validation",
+      "dependsOn": [
+        "publish-case-v1"
+      ],
+      "tool": null,
+      "inputs": [
+        "已发布模型",
+        "iPhone 13 实机或可靠工程测量"
+      ],
+      "outputs": [
+        "试装结果与尺寸修正值"
+      ],
+      "acceptanceCriteria": [
+        "装配松紧、摄像头、按键和接口均经过实机确认"
+      ],
+      "blockers": [
+        "等待首版模型和实机试装"
+      ],
+      "executions": [],
+      "notes": []
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "artifact-0001",
+      "task": "publish-case-v1",
+      "module": "manufacturing.3d-printing",
+      "type": "cad.step",
+      "path": "modules/3d-printing/cad/v1_iphone-13-case-v1/output.step",
+      "bytes": 160980,
+      "sha256": "32f505cd83682717bfdd6e36093a0dcc983c2b2f6bdd93313bfdf022c4aa2948",
+      "recordedAt": "2026-07-17T04:01:55.448Z"
+    },
+    {
+      "id": "artifact-0002",
+      "task": "publish-case-v1",
+      "module": "manufacturing.3d-printing",
+      "type": "mesh.stl",
+      "path": "modules/3d-printing/cad/v1_iphone-13-case-v1/output.stl",
+      "bytes": 82884,
+      "sha256": "966f2a3f2ebea558991dc70575ebb3694da31eeac1134c786a34f5d5ffa81825",
+      "recordedAt": "2026-07-17T04:01:55.660Z"
+    },
+    {
+      "id": "artifact-0003",
+      "task": "publish-case-v1",
+      "module": "manufacturing.3d-printing",
+      "type": "preview.glb",
+      "path": "modules/3d-printing/cad/v1_iphone-13-case-v1/output.glb",
+      "bytes": 36760,
+      "sha256": "5a00812d96ca56aac9a603ab74fedef06845915099084d6497aa4f922b97872d",
+      "recordedAt": "2026-07-17T04:01:55.863Z"
+    },
+    {
+      "id": "artifact-0004",
+      "task": "publish-case-v1",
+      "module": "manufacturing.3d-printing",
+      "type": "print.3mf",
+      "path": "modules/3d-printing/cad/v1_iphone-13-case-v1/output.3mf",
+      "bytes": 47783,
+      "sha256": "1ba671bcce0d30852c130a7335bc7e5b4abe9e874f2bfc215a1e4378b467d4c8",
+      "recordedAt": "2026-07-17T04:01:56.078Z"
+    },
+    {
+      "id": "artifact-0005",
+      "task": "publish-case-v1",
+      "module": "manufacturing.3d-printing",
+      "type": "validation.geometry",
+      "path": "modules/3d-printing/cad/v1_iphone-13-case-v1/meta.json",
+      "bytes": 2308,
+      "sha256": "bcbc99a8c2d278373984d31b734f201f9dfbd67aa13060480521990b40565a60",
+      "recordedAt": "2026-07-17T04:01:56.281Z"
+    },
+    {
+      "id": "artifact-0006",
+      "task": "publish-case-v1",
+      "module": "manufacturing.3d-printing",
+      "type": "validation.slice",
+      "path": "modules/3d-printing/cad/v1_iphone-13-case-v1/print-validation.json",
+      "bytes": 1160,
+      "sha256": "1f8a18416ea53d1187d641aa8f576141f17c0c0dff64b8195eefa869ddc8e10c",
+      "recordedAt": "2026-07-17T04:01:56.473Z"
+    }
+  ],
+  "createdAt": "2026-07-17T03:59:44.359Z",
+  "updatedAt": "2026-07-17T04:02:09.284Z"
+}

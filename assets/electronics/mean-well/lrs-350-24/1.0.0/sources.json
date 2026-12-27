@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "b1b9de80659327ab845d71ebeea4d18deb6dcf204ac3ab2bc403bf7b65902b0b",
+    "height": 420,
+    "processing": "local-neutral-render",
+    "width": 640
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": "https://www.meanwell.com/Upload/PDF/LRS-350/LRS-350-SPEC.PDF",
+      "redistribution": "local-only",
+      "resource_url": null,
+      "retrieved_at": "2026-07-18T00:00:00+08:00",
+      "type": "manufacturer-page"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "asset_id": "raspberry-pi.pico-w-sc0918",
+  "revision": "1.0.0",
+  "manufacturer": "Raspberry Pi Ltd",
+  "manufacturer_slug": "raspberry-pi",
+  "mpn": "SC0918",
+  "mpn_slug": "pico-w-sc0918",
+  "category": "development-board",
+  "package": "raspberry-pi-pico",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "Raspberry Pi Pico W RP2040 wireless microcontroller board without headers",
+  "capabilities": {
+    "interfaces": ["wifi-4", "bluetooth-5.2", "gpio", "spi", "i2c", "uart", "usb", "pio"],
+    "buttons": ["bootsel"],
+    "subject_level": "development-board",
+    "onboard_flash_mb": 2
+  },
+  "mechanical": {
+    "envelope_mm": [51, 21, 3.9],
+    "form_factor": "raspberry-pi-pico",
+    "header_rows": 2
+  },
+  "source": {
+    "page_url": "https://argon40.com/en-ca/products/copy-of-raspberry-pi-pico-w-board",
+    "url": "https://argon40.com/cdn/shop/products/PICO_W_01.jpg?v=1655899038&width=1920",
+    "type": "specialist-reseller-product-image",
+    "redistribution": "local-only",
+    "selection": {
+      "subject_match": "exact",
+      "subject_level": "development-board",
+      "image_role": "product",
+      "view": "orthographic-top",
+      "review": "pixel-inspected",
+      "revision_evidence": "Pico W 2022 top silkscreen and wireless shield"
+    },
+    "additional_views": [
+      {
+        "name": "isometric",
+        "page_url": "https://www.raspberrystore.nl/PrestaShop/nl/raspberry-pi-pico/439-raspberry-pi-pico-w-met-wifi-zonder-headers-5056561803173.html",
+        "url": "https://www.raspberrystore.nl/PrestaShop/1402-large_default/raspberry-pi-pico-w-met-wifi-zonder-headers.jpg",
+        "type": "specialist-reseller-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "isometric-front",
+          "review": "pixel-inspected"
+        }
+      }
+    ]
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Raspberry Pi",
+      "url": "https://www.raspberrypi.com/products/raspberry-pi-pico/"
+    }
+  ]
+}

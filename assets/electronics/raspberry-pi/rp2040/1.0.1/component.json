@@ -1,0 +1,64 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "asset_id": "raspberry-pi.rp2040",
+  "capabilities": {
+    "cpu": "dual-core-arm-cortex-m0-plus",
+    "interfaces": [
+      "spi",
+      "i2c",
+      "uart",
+      "usb",
+      "pio"
+    ]
+  },
+  "category": "microcontroller",
+  "description": "Dual-core Arm Cortex-M0+ microcontroller with programmable I/O",
+  "files": [
+    {
+      "bytes": 3226,
+      "path": "appearance.webp",
+      "sha256": "28b8a133ab6c9d66ea4c22c1cfc589446481f130f0d516244c7ad8335452cd31"
+    },
+    {
+      "bytes": 305,
+      "path": "symbol.svg",
+      "sha256": "6d1d9fcb4be83f6c360e01f5e1499f634b88d51074aa27f6a71f95c42d5905c1"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 788,
+      "path": "sources.json",
+      "sha256": "60cd6a3bfb6ab65569ecd3f9c55fc7d26a9ef8a71fd14e828c79e4a61481d6db"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Raspberry Pi Ltd",
+  "manufacturer_slug": "raspberry-pi",
+  "mechanical": {
+    "body_mm": [
+      7,
+      7
+    ],
+    "pin_count": 56
+  },
+  "mpn": "RP2040",
+  "mpn_slug": "rp2040",
+  "package": "QFN56-7x7",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Raspberry Pi Ltd",
+      "url": "https://www.raspberrypi.com/products/rp2040/"
+    }
+  ],
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

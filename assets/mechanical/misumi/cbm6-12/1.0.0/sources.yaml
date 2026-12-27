@@ -1,0 +1,12 @@
+schema_version: '1.0'
+sources:
+- type: manufacturer-product-page
+  url: https://uk.misumi-ec.com/vona2/detail/110302261370/?HissuCode=CBM6-12
+  verified: true
+- type: manufacturer-application-table
+  url: https://us.misumi-ec.com/pdf/fa/2019/2019_US_2734.pdf
+  verified: true
+limitations:
+- Geometry is reconstructed from the official dimensional drawing; casting fillets
+  and screw threads are simplified.
+- This package is not a redistributed MISUMI manufacturing CAD file.

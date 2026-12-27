@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sindri"
+  short_description: "Open Sindri viewers and operate safe engineering tools"
+  default_prompt: "Use $sindri to open my product Viewer and operate the available engineering tools safely."

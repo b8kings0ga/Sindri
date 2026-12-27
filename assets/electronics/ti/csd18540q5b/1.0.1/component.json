@@ -1,0 +1,61 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "asset_id": "ti.csd18540q5b",
+  "capabilities": {
+    "current_a": 100,
+    "interfaces": [
+      "power-switch"
+    ],
+    "voltage_v": 60
+  },
+  "category": "n-channel-power-mosfet",
+  "description": "60 V N-channel NexFET power MOSFET",
+  "files": [
+    {
+      "bytes": 4444,
+      "path": "appearance.webp",
+      "sha256": "d0dd39a1ea1c0b82700db168f4ba8a2b498e5cb5ceab5acad3ed05be4ee1a456"
+    },
+    {
+      "bytes": 310,
+      "path": "symbol.svg",
+      "sha256": "ec148d2b011b10753a71986f483bc19e710aa0511ccaced567c4d1835316b3cc"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 580,
+      "path": "sources.json",
+      "sha256": "44a74c6156ef6c7c18d3e49de110bc3dd713d608c3a18d3ff21883bb9a558277"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Texas Instruments",
+  "manufacturer_slug": "ti",
+  "mechanical": {
+    "envelope_mm": [
+      6,
+      5,
+      1
+    ]
+  },
+  "mpn": "CSD18540Q5B",
+  "mpn_slug": "csd18540q5b",
+  "package": "SON-8-5x6",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Texas Instruments",
+      "url": "https://www.ti.com/product/CSD18540Q5B"
+    }
+  ],
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

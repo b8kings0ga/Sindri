@@ -1,0 +1,27 @@
+{
+  "derived": {
+    "appearance_sha256": "2699b743325ce0cf4c5827d582c93c3cdfbaa3e40047542fba103f9132aa1a1d",
+    "height": 563,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 662
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "0fc0c2a32ea79b02cb3ea5552e677386b97385d84473f3da379a877b602e1d04",
+      "page_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/esp32-s3-devkitc-1/user_guide_v1.1.html",
+      "redistribution": "local-only",
+      "resource_url": "https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32s3/_images/esp32-s3-devkitc-1-v1.1-isometric.png",
+      "retrieved_at": "2026-07-22T08:14:13.806323+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "isometric-front"
+      },
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

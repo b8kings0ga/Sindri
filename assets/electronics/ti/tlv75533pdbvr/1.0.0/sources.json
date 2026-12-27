@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "5b8b1d2d8a5f12a6ca88deb1ccb3dcc9ded490be717e48389b4ad09aa910c32c",
+    "height": 333,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 549
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "fe3139f842065f7e0a6ba06bb4d86177b9b973db70d0a1a3ff2921a4cf23e8f7",
+      "page_url": "https://www.ti.com/product/TLV755P/part-details/TLV75533PDBVR",
+      "redistribution": "local-only",
+      "resource_url": "https://www.ti.com/content/dam/ticom/images/products/package/d/dbv0005a.png",
+      "retrieved_at": "2026-07-18T15:15:14.037748+00:00",
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

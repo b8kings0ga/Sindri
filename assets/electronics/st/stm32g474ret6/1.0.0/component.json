@@ -1,0 +1,66 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "st.stm32g474ret6",
+  "capabilities": {
+    "interfaces": [
+      "gpio",
+      "adc",
+      "i2c",
+      "spi",
+      "uart",
+      "can-fd"
+    ],
+    "temperature_max_c": 85,
+    "temperature_min_c": -40,
+    "voltage_v": 3.6
+  },
+  "category": "microcontroller",
+  "description": "",
+  "files": [
+    {
+      "bytes": 3230,
+      "path": "appearance.webp",
+      "sha256": "5449d72d89bf60c97e4b31efe2a5d7926fd264901c4411222e69c6426a3b6d93"
+    },
+    {
+      "bytes": 312,
+      "path": "symbol.svg",
+      "sha256": "b1b7deb1b025c3a21cd74e7d6838c4ddadf4492667350de29aece5fb8add9b29"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 561,
+      "path": "sources.json",
+      "sha256": "cc8b80eab380fe7b9dc316a4481cf307103ca7e9dd49fabed644a5431e561b8d"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "STMicroelectronics",
+  "manufacturer_slug": "st",
+  "mechanical": {
+    "envelope_mm": [
+      12,
+      12,
+      1.6
+    ]
+  },
+  "mpn": "STM32G474RET6",
+  "mpn_slug": "stm32g474ret6",
+  "package": "LQFP-64",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "STMicroelectronics",
+      "url": "https://estore.st.com/en/stm32g474ret6-cpn.html"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

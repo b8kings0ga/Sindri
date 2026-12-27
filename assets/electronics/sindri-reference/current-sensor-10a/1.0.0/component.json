@@ -1,0 +1,55 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "sindri-reference.current-sensor-10a",
+  "capabilities": {
+    "current_a": 10,
+    "interfaces": [
+      "analog-output"
+    ],
+    "voltage_v": 24
+  },
+  "category": "current-sensor",
+  "description": "",
+  "files": [
+    {
+      "bytes": 2994,
+      "path": "appearance.webp",
+      "sha256": "abb0c7eae87cafcc533c6a1bca843e3412c28e525d58aeb319601490f272c782"
+    },
+    {
+      "bytes": 419,
+      "path": "symbol.svg",
+      "sha256": "4ab1bc39d956117908d224c84b97de0a0e03198f1a7b7cffb24e17d9b282aa86"
+    },
+    {
+      "bytes": 444,
+      "path": "pins.json",
+      "sha256": "3121ed12a78a41bfd1a1e752558e43537e5e51e22f4cd166027b0fd41a3f7f92"
+    },
+    {
+      "bytes": 492,
+      "path": "sources.json",
+      "sha256": "df10c7c10352ba193d49fc0aa2301399b0654063078c539ab0f40bad1a165a1c"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "mechanical": {
+    "envelope_mm": [
+      35,
+      25,
+      15
+    ]
+  },
+  "mpn": "CURRENT-SENSOR-10A",
+  "mpn_slug": "current-sensor-10a",
+  "package": "assembly",
+  "pins": "pins.json",
+  "procurement": [],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

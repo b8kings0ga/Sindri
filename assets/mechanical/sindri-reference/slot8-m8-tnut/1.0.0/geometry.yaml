@@ -1,0 +1,10 @@
+schema_version: '1.0'
+kind: t-nut
+units: mm
+visual_fidelity: representative
+parameters:
+  envelope_mm:
+  - 16
+  - 8
+  - 5
+  thread: M8

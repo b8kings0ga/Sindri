@@ -1,0 +1,9 @@
+schema_version: '1.0'
+kind: leveling-foot
+units: mm
+visual_fidelity: representative
+parameters:
+  stem_diameter_mm: 8
+  adjustment_length_mm: 45
+  pad_diameter_mm: 38
+  pad_thickness_mm: 6

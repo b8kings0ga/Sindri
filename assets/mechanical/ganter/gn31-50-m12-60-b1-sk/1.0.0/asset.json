@@ -1,0 +1,61 @@
+{
+  "asset_id": "ganter.gn31-50-m12-60-b1-sk",
+  "category": "compression-jack",
+  "compatibility": "compatibility.yaml",
+  "description": "Ganter GN 31 stainless leveling foot, 50 mm black rubber base, M12 x 60 stem and lock nut; used inverted as the project ceiling compression foot.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 164,
+      "path": "compatibility.yaml",
+      "sha256": "5af92a1a64dc5dbd305bff2b5cdee665c82b3b5805c2bc58c4ccd186ff5fb2c6"
+    },
+    {
+      "bytes": 446,
+      "path": "engineering.yaml",
+      "sha256": "2691c868fef3f6196d109da0d467f1aa5d3f15bde1726bb2efaac2500b5fa8e3"
+    },
+    {
+      "bytes": 326,
+      "path": "geometry.yaml",
+      "sha256": "49ea8cbeb79838ca1dcec6b666f3979dc00c09482e5f5dcf0b68a11dd5ff6194"
+    },
+    {
+      "bytes": 53885,
+      "path": "model.step",
+      "sha256": "7368e99975c560687fe89c9abd7d26f03c20aeea25507413a972c5a4c69a3be8"
+    },
+    {
+      "bytes": 109296,
+      "path": "preview.glb",
+      "sha256": "55d308d87ab637d13ff1e6670fce4ff183b0588ac4c29b5f7b61f65f68a983ab"
+    },
+    {
+      "bytes": 784,
+      "path": "sources.yaml",
+      "sha256": "499e81cd7f7a2f812488e9430606409588d25ffd79db3797ba5436f86ebd8ae4"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Otto Ganter GmbH & Co. KG",
+  "manufacturer_slug": "ganter",
+  "model": "GN 31-50-M12-60-B1-SK",
+  "model_file": "model.step",
+  "model_slug": "gn31-50-m12-60-b1-sk",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      50,
+      50,
+      74.5
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M12"
+  },
+  "sources": "sources.yaml",
+  "status": "SOURCE_VERIFIED"
+}

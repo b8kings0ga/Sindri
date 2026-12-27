@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "fa1423a5cc88b13b5b6c62a5e29d32988d922dc665d4b03205753987d1107585",
+    "height": 420,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 560
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "a3647ff38545bd77dedd994c53120e82011ee146cc40c26ae826f2f20da00980",
+      "page_url": "https://www.waveshare.com/10.1inch-HDMI-LCD-B-with-case.htm",
+      "redistribution": "local-only",
+      "resource_url": "https://www.waveshare.com/media/catalog/product/cache/1/image/560x560/9df78eab33525d08d6e5fb8d27136e95/1/0/10.1bk-m_3.jpg",
+      "retrieved_at": "2026-07-22T04:01:36.585695+00:00",
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

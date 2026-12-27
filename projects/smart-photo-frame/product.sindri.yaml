@@ -1,0 +1,80 @@
+schemaVersion: 2
+$schema: ../../schemas/product.schema.json
+revision: 1
+product:
+  id: smart-photo-frame
+  title: 联网智能相框
+  prompt: 我需要做一个智能相框，可以智能展示照片并且联网更新。
+  objective: 交付一台可由手机在家庭局域网上传照片、断网继续轮播、支持桌面横竖摆放的 10.1 寸智能相框原型及完整可审计工程包。
+  successCriteria:
+    - 设备上电后自动进入 1280 x 800 照片轮播，保持图片宽高比并正确处理 EXIF 方向。
+    - 配对后的手机可在局域网上传和删除 JPEG、PNG 与 WebP 照片，无需重新刷写设备。
+    - 网络中断时继续播放本地照片；网络恢复后管理页面自动重新可用。
+    - 形成无关键 MISSING_ASSET 的电子 BOM，并保留所有锁定 Asset 来源与哈希。
+    - 后舱与横竖支架均输出 STEP、STL、GLB 和 3MF，且单件适配 A1 mini 安全包络。
+  constraints:
+    usage: indoor-desktop-prototype
+    bom_target_cny: 1500
+    physical_print: not-authorized
+    mains_inside_frame: prohibited
+    touch_input: disabled
+    public_network_access: prohibited
+  assumptions:
+    - 设备使用 Raspberry Pi Imager 在部署时注入 Wi-Fi 与主机名，仓库不保存网络凭据。
+    - 木质观感通过原显示器面框上的可替换自粘木皮实现，不把木皮视为承力件。
+    - 横竖屏通过更换支架方向和软件旋转完成，不使用姿态传感器。
+    - 所有打印件在完成首件装配与热测试前均为 GENERATED_UNVERIFIED。
+
+systems:
+  electronics:
+    source: inputs/electronics/design.json
+  printing:
+    source: inputs/printing.json
+    cadSource: model.py
+
+interfaces:
+  display-envelope:
+    kind: display-mechanical-print
+    systems: [electronics, printing]
+    values:
+      display_width_mm: 274.118
+      display_height_mm: 187
+      display_depth_mm: 19.6
+      display_active_width_mm: 217.96
+      display_active_height_mm: 136.6
+    notes:
+      - Values come from the Waveshare manufacturer drawing dated 2026-01-16 and require first-article confirmation.
+  controller-pod:
+    kind: electronic-mechanical-print
+    systems: [electronics, printing]
+    values:
+      controller_width_mm: 65
+      controller_depth_mm: 30
+      controller_height_mm: 13
+      controller_shell_height_mm: 24
+    notes:
+      - The pod preserves access to microSD, mini-HDMI and micro-USB power.
+  power-routing:
+    kind: wiring-mechanical-print
+    systems: [electronics, printing]
+    values:
+      supply_voltage_v: 5
+      supply_current_a: 4
+      display_branch_fuse_a: 1
+      controller_branch_fuse_a: 2.5
+      cable_bundle_diameter_mm: 8
+    notes:
+      - Only SELV 5 V wiring enters the frame; the AC adapter remains external.
+  orientation-stand:
+    kind: support-mechanical-print
+    systems: [electronics, printing]
+    values:
+      landscape_stand_width_mm: 140
+      landscape_stand_depth_mm: 70
+      landscape_stand_height_mm: 105
+      portrait_stand_width_mm: 110
+      portrait_stand_depth_mm: 75
+      portrait_stand_height_mm: 135
+      stand_thickness_mm: 4
+    notes:
+      - Landscape and portrait are separate support-free parts; neither is a wall mount.

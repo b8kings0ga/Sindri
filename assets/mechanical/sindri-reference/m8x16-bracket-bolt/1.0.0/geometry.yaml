@@ -1,0 +1,10 @@
+schema_version: '1.0'
+kind: bolt
+units: mm
+visual_fidelity: representative
+parameters:
+  diameter_mm: 8
+  length_mm: 16
+  head_diameter_mm: 13
+  head_height_mm: 8
+  thread: M8

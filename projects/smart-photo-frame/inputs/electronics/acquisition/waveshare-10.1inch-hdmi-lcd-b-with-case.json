@@ -1,0 +1,42 @@
+{
+  "asset_id": "waveshare.10.1inch-hdmi-lcd-b-with-case",
+  "revision": "1.0.0",
+  "manufacturer": "Waveshare",
+  "manufacturer_slug": "waveshare",
+  "mpn": "10.1inch HDMI LCD (B) (with case)",
+  "mpn_slug": "10.1inch-hdmi-lcd-b-with-case",
+  "category": "hdmi-display-module",
+  "package": "cased-display-assembly",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "10.1 inch 1280 x 800 IPS HDMI display in the manufacturer acrylic case",
+  "capabilities": {
+    "interfaces": ["hdmi", "usb-touch", "5v-dc"],
+    "voltage_v": 5,
+    "current_a": 0.75,
+    "resolution_x": 1280,
+    "resolution_y": 800,
+    "display_width_mm": 216.96,
+    "display_height_mm": 135.6
+  },
+  "mechanical": {
+    "envelope_mm": [271.2, 187, 19.6]
+  },
+  "source": {
+    "page_url": "https://www.waveshare.com/10.1inch-HDMI-LCD-B-with-case.htm",
+    "acquire_image_from_page": true,
+    "type": "manufacturer-product-image",
+    "redistribution": "local-only"
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "SOURCE_VERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Waveshare",
+      "url": "https://www.waveshare.com/10.1inch-HDMI-LCD-B-with-case.htm"
+    }
+  ]
+}

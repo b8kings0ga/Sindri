@@ -1,0 +1,87 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "appearances": [
+    {
+      "image_role": "product",
+      "name": "primary",
+      "path": "appearance.webp",
+      "view": "orthographic-top"
+    },
+    {
+      "image_role": "product",
+      "name": "isometric",
+      "path": "appearance-isometric.webp",
+      "view": "isometric-front"
+    }
+  ],
+  "asset_id": "espressif.esp32-s3-devkitc-1-v1.1",
+  "capabilities": {
+    "buttons": [
+      "reset",
+      "boot"
+    ],
+    "interfaces": [
+      "wifi-4",
+      "bluetooth-le",
+      "gpio",
+      "spi",
+      "i2c",
+      "uart",
+      "usb",
+      "usb-to-uart"
+    ],
+    "subject_level": "development-board"
+  },
+  "category": "development-board",
+  "description": "Official ESP32-S3 development board with ESP32-S3-WROOM module and dual USB ports",
+  "files": [
+    {
+      "bytes": 204378,
+      "path": "appearance.webp",
+      "sha256": "69c5018fa9057b59fe2aeba48084607b1c687693178815c81ea56d9b24736f60"
+    },
+    {
+      "bytes": 286432,
+      "path": "appearance-isometric.webp",
+      "sha256": "2699b743325ce0cf4c5827d582c93c3cdfbaa3e40047542fba103f9132aa1a1d"
+    },
+    {
+      "bytes": 322,
+      "path": "symbol.svg",
+      "sha256": "16bdf4b915fec8e0a833f6e611d1f2bfc98654041db8b91374c5658dc86bc2d1"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 2343,
+      "path": "sources.json",
+      "sha256": "41efee0a7cdac7ec7f4305db4827d9c9f1c4268557dcb7de3b892d6e83c59c15"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Espressif Systems",
+  "manufacturer_slug": "espressif",
+  "mechanical": {
+    "form_factor": "breadboard-development-board",
+    "header_rows": 2
+  },
+  "mpn": "ESP32-S3-DevKitC-1 v1.1",
+  "mpn_slug": "esp32-s3-devkitc-1-v1.1",
+  "package": "dual-row-dev-board",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Espressif Systems",
+      "url": "https://www.espressif.com/en/products/devkits/esp32-s3-devkitc-1/overview"
+    }
+  ],
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

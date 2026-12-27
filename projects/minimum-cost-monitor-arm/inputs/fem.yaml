@@ -1,0 +1,71 @@
+schema_version: "1.0"
+metadata:
+  name: Minimum-cost monitor arm locked full-reach screening
+  description: ${maximum_reach_mm} mm full-reach pose with ${monitor_mass_kg} kg payload
+  units: mm-N-MPa
+  intended_use: Member and fixed-interface concept screening only; counterbalance and moving pivots require separate validation.
+  human_support: false
+materials:
+  - id: mild-steel-concept
+    elastic_modulus_mpa: 200000
+    shear_modulus_mpa: 76900
+    poisson_ratio: 0.30
+    unit_weight_n_per_mm3: 0.000077
+    yield_strength_mpa: 235
+    source: Generic mild steel concept values; replace with coil and forming certificate.
+    verified: false
+sections:
+  - id: base-tube-35x35x2-concept
+    area_mm2: 264
+    iy_mm4: 48268
+    iz_mm4: 48268
+    torsion_j_mm4: 77229
+    extreme_y_mm: 17.5
+    extreme_z_mm: 17.5
+    source: Idealized 35 x 35 x 2 mm square tube without holes.
+    verified: false
+  - id: formed-box-link-concept
+    area_mm2: 168
+    iy_mm4: 48944
+    iz_mm4: 134064
+    torsion_j_mm4: 105000
+    extreme_y_mm: 21
+    extreme_z_mm: 8
+    source: Idealized 42 x 16 x 1.5 mm closed link made from two spot-welded stamped shells; holes, spot-weld pitch and local buckling excluded.
+    verified: false
+connections:
+  - id: locked-pivot-envelope
+    capacities: {fx_n: 2500, fy_n: 2500, fz_n: 1800, mx_nmm: 150000, my_nmm: 150000, mz_nmm: 150000}
+    stiffness: {kx_n_per_mm: 30000, ky_n_per_mm: 30000, kz_n_per_mm: 20000, krx_nmm_per_rad: 9000000, kry_nmm_per_rad: 9000000, krz_nmm_per_rad: 9000000}
+    source: Locked-pose proof envelope for the clamp and paired M8 shoulder pivots with counterbalance omitted; requires detail calculation and physical proof test.
+    verified: false
+nodes:
+  - {id: DESK, x_mm: 0, y_mm: 0, z_mm: 0, support: {dx: true, dy: true, dz: true, rx: true, ry: true, rz: true}}
+  - {id: SHOULDER, x_mm: 0, y_mm: "=post_height_mm", z_mm: 0}
+  - {id: ELBOW, x_mm: "=lower_arm_length_mm", y_mm: "=post_height_mm", z_mm: 0}
+  - {id: HEAD, x_mm: "=maximum_reach_mm", y_mm: "=work_height_mm", z_mm: 0}
+members:
+  - {id: POST, node_i: DESK, node_j: SHOULDER, material: mild-steel-concept, section: base-tube-35x35x2-concept, connection_i: locked-pivot-envelope, connection_j: locked-pivot-envelope}
+  - {id: LOWER_ARM, node_i: SHOULDER, node_j: ELBOW, material: mild-steel-concept, section: formed-box-link-concept, connection_i: locked-pivot-envelope, connection_j: locked-pivot-envelope}
+  - {id: LIFT_ARM, node_i: ELBOW, node_j: HEAD, material: mild-steel-concept, section: formed-box-link-concept, connection_i: locked-pivot-envelope, connection_j: locked-pivot-envelope}
+load_cases:
+  - id: rated-monitor-full-reach
+    description: Rated monitor mass at full reach plus member self weight; counterbalance intentionally omitted for conservative link screening.
+    include_self_weight: true
+    nodal_loads:
+      - {node: HEAD, fy_n: "=-monitor_mass_kg * 9.81", source_system: vesa-monitor-payload}
+  - id: positioning-side-load
+    description: 50 N accidental lateral positioning force at the monitor center.
+    include_self_weight: true
+    nodal_loads:
+      - {node: HEAD, fz_n: 50, source_system: user-positioning-envelope}
+limits:
+  safety_factor: 2.5
+  max_deflection_mm: 5
+  max_joint_translation_mm: 0.8
+  max_joint_rotation_deg: 1.5
+  proof_load_factor: 1.5
+  equilibrium_tolerance_n: 0.1
+local_solid_analysis:
+  enabled: false
+  backend: gmsh-calculix

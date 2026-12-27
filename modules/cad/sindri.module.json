@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schemas/module.schema.json",
+  "id": "engineering.cad",
+  "name": "CAD Engineering",
+  "version": "0.1.0",
+  "description": "Generate, inspect, snapshot and immutably publish STEP-first parametric CAD artifacts.",
+  "inputs": [
+    "cad.source",
+    "cad.parameters",
+    "cad.locked_assets",
+    "cad.part_manifest",
+    "cad.mesh_settings"
+  ],
+  "artifacts": [
+    "cad.step",
+    "mesh.stl",
+    "mesh.3mf",
+    "preview.glb",
+    "topology.cad_glb",
+    "manifest.cad",
+    "inspection.cad",
+    "snapshot.cad_png"
+  ],
+  "commands": {
+    "generate": {
+      "argv": ["uv", "run", "python", "cad_tool.py", "generate"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "inspect": {
+      "argv": ["uv", "run", "python", "cad_tool.py", "inspect"],
+      "cwd": ".",
+      "effect": "read"
+    },
+    "snapshot": {
+      "argv": ["uv", "run", "python", "cad_tool.py", "snapshot"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "publish": {
+      "argv": ["uv", "run", "python", "cad_tool.py", "publish"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "test": {
+      "argv": ["uv", "run", "pytest"],
+      "cwd": ".",
+      "effect": "artifacts"
+    }
+  },
+  "safety": {
+    "physicalSideEffect": false,
+    "humanApprovalRequired": false,
+    "approvalBinding": []
+  }
+}

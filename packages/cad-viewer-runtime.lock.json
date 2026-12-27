@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "component": "text-to-cad Viewer",
+  "version": "0.3.11",
+  "upstreamRepository": "https://github.com/b8kings0ga/text-to-cad",
+  "upstreamCommit": "c7f194c22f78bb52db80fe99ce580319db4a62f8",
+  "license": "MIT",
+  "runtimeDirectory": "runtime/cad-viewer-0.3.11",
+  "installation": "npm run sindri -- doctor cad-viewer --install"
+}

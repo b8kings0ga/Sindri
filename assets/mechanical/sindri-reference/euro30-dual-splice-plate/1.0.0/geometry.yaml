@@ -1,0 +1,10 @@
+schema_version: '1.0'
+kind: splice-plate
+units: mm
+visual_fidelity: representative
+parameters:
+  envelope_mm:
+  - 120
+  - 28
+  - 4
+  hole_diameter_mm: 8

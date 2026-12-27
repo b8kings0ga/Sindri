@@ -1,0 +1,121 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "appearances": [
+    {
+      "image_role": "product",
+      "name": "primary",
+      "path": "appearance.webp",
+      "view": "orthographic-top"
+    },
+    {
+      "image_role": "product",
+      "name": "isometric",
+      "path": "appearance-isometric.webp",
+      "view": "isometric-front"
+    },
+    {
+      "image_role": "product",
+      "name": "connector-front",
+      "path": "appearance-connector-front.webp",
+      "view": "connector-front"
+    },
+    {
+      "image_role": "product",
+      "name": "connector-side",
+      "path": "appearance-connector-side.webp",
+      "view": "connector-side"
+    },
+    {
+      "image_role": "product",
+      "name": "bottom",
+      "path": "appearance-bottom.webp",
+      "view": "orthographic-bottom"
+    }
+  ],
+  "asset_id": "adafruit.feather-nrf52840-express-4062",
+  "capabilities": {
+    "battery_charging": true,
+    "interfaces": [
+      "bluetooth-le",
+      "gpio",
+      "spi",
+      "i2c",
+      "uart",
+      "usb",
+      "swd"
+    ],
+    "subject_level": "development-board"
+  },
+  "category": "development-board",
+  "description": "Adafruit Feather nRF52840 Express Bluetooth LE development board",
+  "files": [
+    {
+      "bytes": 675222,
+      "path": "appearance.webp",
+      "sha256": "4d3d254d46366317592950b631975c06031d59450f442dd80b5e4abb850982b6"
+    },
+    {
+      "bytes": 514880,
+      "path": "appearance-isometric.webp",
+      "sha256": "8bee5317340d0542bd002bdf61b85a6712aecadb424775b01802a7a4ba61a799"
+    },
+    {
+      "bytes": 249334,
+      "path": "appearance-connector-front.webp",
+      "sha256": "9b437510a001d7e61be417c6ce294a62b5e055e9a8be88033af5af89f0d6a685"
+    },
+    {
+      "bytes": 286920,
+      "path": "appearance-connector-side.webp",
+      "sha256": "bf1d7992dd696cae44475898261776ebceefca81540267e2f9e81bee7d29e942"
+    },
+    {
+      "bytes": 649808,
+      "path": "appearance-bottom.webp",
+      "sha256": "72c3fe9f73aa65c6aebee33eca16631d0eb8dc50404a047f5ae6bb263c452e9a"
+    },
+    {
+      "bytes": 303,
+      "path": "symbol.svg",
+      "sha256": "361cc7cc9806518e2198e7ad7d245b01e0eb04e7c30cd160548c8cb7b4cd2041"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 4780,
+      "path": "sources.json",
+      "sha256": "c3c219cea1ef75ef8ac8575f12c752704b3cc83ca01e6e36d07e78bf0cd0ee82"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Adafruit Industries",
+  "manufacturer_slug": "adafruit",
+  "mechanical": {
+    "envelope_mm": [
+      51,
+      23,
+      7.2
+    ],
+    "form_factor": "adafruit-feather",
+    "header_rows": 2
+  },
+  "mpn": "4062",
+  "mpn_slug": "feather-nrf52840-express-4062",
+  "package": "adafruit-feather",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Adafruit Industries",
+      "url": "https://www.adafruit.com/product/4062"
+    }
+  ],
+  "revision": "1.0.2",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

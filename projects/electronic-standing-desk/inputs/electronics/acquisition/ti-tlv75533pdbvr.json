@@ -1,0 +1,12 @@
+{
+  "asset_id": "ti.tlv75533pdbvr", "revision": "1.0.0",
+  "manufacturer": "Texas Instruments", "manufacturer_slug": "ti",
+  "mpn": "TLV75533PDBVR", "mpn_slug": "tlv75533pdbvr",
+  "category": "ldo-regulator", "package": "SOT-23-5", "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED", "description": "3.3 V, 500 mA low-dropout regulator",
+  "capabilities": {"interfaces": ["power"], "input_voltage_max_v": 5.5, "output_current_a": 0.5, "output_voltage_v": 3.3},
+  "mechanical": {"envelope_mm": [3.05, 1.75, 1.45]},
+  "source": {"page_url": "https://www.ti.com/product/TLV755P/part-details/TLV75533PDBVR", "acquire_image_from_page": true, "type": "manufacturer-product-image", "redistribution": "local-only"},
+  "pin_map": {"coordinate_status": "VISUAL_SUGGESTION", "electrical_status": "UNVERIFIED", "pins": []},
+  "procurement": [{"supplier": "Texas Instruments", "url": "https://www.ti.com/product/TLV755P/part-details/TLV75533PDBVR"}]
+}

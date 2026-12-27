@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "1e73cd3e4498852edc2ec468f376f75639aae73682527da3423a1f6271de0836",
+    "height": 302,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 625
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "a89bf8ba017f367df3e16820c3a3ec1fb0139f019dff2c896a15656c471c4e5f",
+      "page_url": "https://www.ti.com/product/CSD18540Q5B",
+      "redistribution": "local-only",
+      "resource_url": "https://www.ti.com/content/dam/ticom/images/products/package/d/dnk0008a.png",
+      "retrieved_at": "2026-07-18T15:19:17.490083+00:00",
+      "type": "manufacturer-package-image"
+    }
+  ]
+}

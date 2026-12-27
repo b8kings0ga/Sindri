@@ -1,0 +1,61 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "ti.sn74hcs74dr",
+  "capabilities": {
+    "channels": 2,
+    "interfaces": [
+      "logic"
+    ],
+    "supply_voltage_max_v": 6,
+    "supply_voltage_min_v": 2
+  },
+  "category": "safety-latch-logic",
+  "description": "Dual Schmitt-trigger D-type flip-flop with asynchronous clear and preset",
+  "files": [
+    {
+      "bytes": 32682,
+      "path": "appearance.webp",
+      "sha256": "fd8907ea21dd7d85daa3963509aba42b32d3cc7e5733a408045bdbc44723ae6b"
+    },
+    {
+      "bytes": 310,
+      "path": "symbol.svg",
+      "sha256": "fe79d3ddf17b54d38d8f7403675972b5732086fe98d032b2149afd91a4b41c1e"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 711,
+      "path": "sources.json",
+      "sha256": "5567b364a52b19ce703229a495dd9513ce792057efda2fa6af3e0fb172f710b5"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Texas Instruments",
+  "manufacturer_slug": "ti",
+  "mechanical": {
+    "envelope_mm": [
+      8.65,
+      6,
+      1.75
+    ]
+  },
+  "mpn": "SN74HCS74DR",
+  "mpn_slug": "sn74hcs74dr",
+  "package": "SOIC-14",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Texas Instruments",
+      "url": "https://www.ti.com/product/SN74HCS74/part-details/SN74HCS74DR"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

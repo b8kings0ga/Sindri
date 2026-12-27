@@ -1,0 +1,15 @@
+schema_version: '1.0'
+kind: extrusion-profile
+units: mm
+visual_fidelity: representative
+parameters:
+  width_mm: 30
+  depth_mm: 30
+  slot_opening_mm: 8
+  slot_depth_mm: 6
+  center_bore_diameter_mm: 6.8
+  center_hub_diameter_mm: 10
+  wall_thickness_mm: 1.5
+  web_thickness_mm: 1
+  corner_radius_mm: 1.5
+  preview_length_mm: 300

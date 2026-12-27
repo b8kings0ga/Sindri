@@ -1,0 +1,5 @@
+polkit.addRule(function(action, subject) {
+    if (action.id == "org.freedesktop.login1.power-off" && subject.user == "sindri-frame") {
+        return polkit.Result.YES;
+    }
+});

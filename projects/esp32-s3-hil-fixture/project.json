@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "esp32-s3-hil-fixture",
+  "title": "ESP32-S3 / ProMicro nRF52840 HIL 接线逻辑",
+  "prompt": "使用 Sindri 绘制 ESP32-S3 DUT 与 ProMicro nRF52840 SuperMini 测试控制器之间的 HIL 接线逻辑，并把网上检索的候选引脚映射保存在本地。",
+  "objective": "形成一份可审计的数字 HIL 逻辑接线包，覆盖 GPIO、PWM、ADC 粗测、I2C、SPI 和公共地，同时禁止两块板之间互供电。",
+  "status": "GENERATED_UNVERIFIED",
+  "successCriteria": [
+    "Sindri 电子模块能够生成并校验接线图、BOM、Asset 锁和 Viewer 工件",
+    "本地保存 ProMicro nRF52840 候选引脚映射及来源链接",
+    "接线图明确标出串联保护、ADC RC、I2C 上拉和仅连接公共 GND",
+    "未确认实物板卡前不把候选映射标为 VERIFIED"
+  ],
+  "constraints": {
+    "physicalAction": "NOT_AUTHORIZED",
+    "interBoardPower": "FORBIDDEN",
+    "logicVoltage": "3.3V",
+    "boardAssetStatus": "MISSING_ASSET"
+  },
+  "assumptions": [
+    "ESP32-S3 的 GPIO4 至 GPIO13 均可在用户的具体开发板上安全引出；接线前仍需核对板卡丝印。",
+    "ProMicro nRF52840 SuperMini 的外排针候选映射与所引用的社区 Arduino variant 一致。",
+    "两块板均由各自 USB 数据线供电，只共享 GND。"
+  ],
+  "openQuestions": [
+    "用户手上 SuperMini 的正反面照片、丝印版本和 UF2 INFO_UF2.TXT Board-ID 是什么？",
+    "用户手上 ESP32-S3 的精确开发板型号、Flash/PSRAM 配置和 GPIO 丝印映射是什么？",
+    "实物通断测试是否确认候选 D0-D21 与 nRF P0/P1 端口映射？"
+  ],
+  "decisions": [
+    {
+      "id": "decision-0001",
+      "question": "没有精确 SuperMini Asset 时是否使用相似板卡替代？",
+      "decision": "不替代；使用 CANDIDATE_UNVERIFIED 逻辑板框并保留 MISSING_ASSET。",
+      "rationale": "SuperMini 克隆存在批次和电源控制差异，相似板卡不能证明实物引脚。",
+      "decidedAt": "2026-09-02T00:00:00.000Z"
+    },
+    {
+      "id": "decision-0002",
+      "question": "第一版是否连接 EN、BOOT 或板间电源？",
+      "decision": "不连接 EN/BOOT、5V、RAW、VCC 或电池脚；仅连接测试信号和公共 GND。",
+      "rationale": "避免未上电板卡反向灌电，并保持首次 HIL 接线可人工检查。",
+      "decidedAt": "2026-09-02T00:00:00.000Z"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "artifact-0001",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "plan.electronics_json",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/plan.json",
+      "bytes": 2685,
+      "sha256": "0d001dd469622004bc171c5a52f07983dd1232e94c4a2815b8f49f277f20e55d",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    },
+    {
+      "id": "artifact-0002",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "bom.electronics_json",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/bom.json",
+      "bytes": 4246,
+      "sha256": "aae2851dfd486fd6f77bc1adbd385d72a00fe02d92d2368e2870b41fd0e6dc38",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    },
+    {
+      "id": "artifact-0003",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "viewer.electronics_json",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/electronics-viewer.json",
+      "bytes": 3495,
+      "sha256": "f75c7bc2e58dfb5f250d733cb82917dedfba367a916f21a5e54013f7e46c73a0",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    },
+    {
+      "id": "artifact-0004",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "diagram.electronics_json",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/diagram.json",
+      "bytes": 3311,
+      "sha256": "c2486e53e9abd6c8f25a538b0ad54ff594fc5b85ffecef620dc695a39b41e296",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    },
+    {
+      "id": "artifact-0005",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "catalog.electronics_components",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/component-catalog.json",
+      "bytes": 89,
+      "sha256": "83b18733478bed0e62fb442dae14001b5cb02b3c3f24f7038869da711c1f0147",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    },
+    {
+      "id": "artifact-0006",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "procurement.electronics_json",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/procurement.json",
+      "bytes": 86,
+      "sha256": "115e1cf0dca856ce9caaf7339d02a3e9517bfa9c30735896c98e930d3afb03eb",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    },
+    {
+      "id": "artifact-0007",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "lock.electronics_assets",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/asset-lock.json",
+      "bytes": 137,
+      "sha256": "f6a2d35e5e7636d0b14de4dcedfa24552430d4fde8bc923c6fdd83ec23b55691",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    },
+    {
+      "id": "artifact-0008",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "bundle.electronics",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/electronics-kit.json",
+      "bytes": 1315,
+      "sha256": "6fee28fe384217f305d56ee5494e11d3de80973234d1c6fe7f00763f7bd023cc",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    },
+    {
+      "id": "artifact-0009",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "validation.electronics",
+      "path": "modules/electronics-planning/artifacts/esp32-s3-hil-fixture/linked-v1/validation.json",
+      "bytes": 637,
+      "sha256": "8bff267b51355b483ffaa5a9fd5c58c8ec105d51ac16079f04d95d41fa55cba6",
+      "recordedAt": "2026-09-02T10:02:53.120Z"
+    }
+  ],
+  "createdAt": "2026-09-02T00:00:00.000Z",
+  "updatedAt": "2026-09-02T10:02:53.120Z",
+  "generation": {
+    "status": "generated",
+    "revision": 1,
+    "plannedAt": "2026-09-02T10:02:53.120Z",
+    "generatedAt": "2026-09-02T10:02:53.120Z",
+    "recipe": "projects/esp32-s3-hil-fixture/generate.json",
+    "steps": [
+      {
+        "id": "electronics",
+        "module": "engineering.electronics-planning",
+        "command": "generate",
+        "dependsOn": []
+      }
+    ],
+    "outputs": 9
+  }
+}

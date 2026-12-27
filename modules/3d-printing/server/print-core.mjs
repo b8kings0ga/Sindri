@@ -4,8 +4,8 @@ import path from "node:path";
 import JSZip from "jszip";
 import {
   bambuFilamentProfile, bambuMachineProfile, bambuProcessProfile, bambuStudioBin,
-  cadDir, rootDir, runProcess,
-} from "./cad-core.mjs";
+  rootDir, runProcess,
+} from "./runtime.mjs";
 import { bambuAdapter, BAMBU_MCP_PIN } from "./bambu-mcp-client.mjs";
 
 export const PRINT_STATES = [
@@ -107,7 +107,11 @@ export function assertTransition(from, to) {
 }
 
 async function ensureSlicedArtifact(version, jobDir, onLine, options = {}) {
-  const source = path.join(cadDir, version.id, "output.3mf");
+  const source = version.artifacts?.threeMf?.path || version.artifact3mf;
+  if (!source || !path.isAbsolute(source)) throw new Error("打印准备要求已解析并校验的绝对 3MF 工件路径");
+  const sourceBytes = await fs.readFile(source);
+  const expectedSourceHash = version.artifacts?.threeMf?.sha256;
+  if (expectedSourceHash && sha256(sourceBytes) !== expectedSourceHash) throw new Error("打印包 3MF 哈希已改变");
   const artifact = path.join(jobDir, "plate.gcode.3mf");
   const candidatesRoot = path.join(jobDir, "candidates");
   await fs.mkdir(candidatesRoot, { recursive: true });
@@ -313,7 +317,9 @@ export class PrintPipeline {
 
   async prepare(version, onLine = () => {}) {
     if (this.busy) throw new Error("已有打印准备任务正在运行");
-    if (!version?.printValidation?.valid || !version.printValidation?.slice_validation?.valid) throw new Error("当前 CAD 版本未通过 A1 mini 几何与真实切片验证");
+    if (!version?.printValidation?.valid || version.printValidation?.artifactIntegrity !== true || version.printValidation?.partLabelGate !== true) {
+      throw new Error("当前打印包未通过几何、标签与工件完整性验证");
+    }
     if (this.current && !["completed", "failed", "cancelled"].includes(this.current.state)) throw new Error(`已有未结束打印任务 ${this.current.id}`);
     const material = version.printValidation.slice_validation.material || "Generic PLA";
     const policy = materialAllowed(material);

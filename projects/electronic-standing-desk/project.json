@@ -1,0 +1,2048 @@
+{
+  "schemaVersion": 1,
+  "id": "electronic-standing-desk",
+  "prompt": "设计一套由大型框架、电子控制和非承载打印件组成的电子升降工作台。",
+  "title": "电子升降工作台",
+  "objective": "用一个共享接口图同步生成结构、接线与 BOM、外壳和线缆管理打印件。",
+  "status": "completed",
+  "successCriteria": [
+    "梁与板材系统输出整体 3D、供应商 STEP、型材下料和板材排版。",
+    "电子系统输出逐引脚接线方案与可追溯 BOM。",
+    "打印系统输出外壳、支架和线缆管理零件的 STEP、STL、GLB 与 3MF。"
+  ],
+  "constraints": {
+    "physical_print": "not-authorized",
+    "printed_parts": "non-structural-only"
+  },
+  "assumptions": [
+    "默认采用双电机双升降柱架构，而不是单柱或四柱系统，最终选择待需求和供应商数据确认",
+    "默认使用外接交流电源配低压控制系统，不使用电池供电",
+    "默认桌面为矩形室内桌面，结构规划模块只负责升降柱上方的固定横梁/桌面支撑子框架",
+    "默认需要上下限位、过流或反向防夹、软启动/停止、线缆应力释放和故障后安全停止",
+    "默认所有强度与稳定性结论必须覆盖工作台最高位置，因为该状态通常具有更不利的侧向刚度和倾覆裕度",
+    "在尺寸、载荷、升降柱接口和桌面材料冻结前，不生成结构请求、CAD 或采购清单"
+  ],
+  "openQuestions": [],
+  "decisions": [
+    {
+      "id": "decision-0001",
+      "question": "在关键尺寸、载荷和升降机构接口未知时是否直接生成结构或 CAD？",
+      "decision": "先冻结系统需求并选定有验证数据的升降机构，再规划固定结构子框架。",
+      "rationale": "升降柱间距、安装孔、推力、行程、同步误差和最高位侧向刚度会直接决定横梁、脚架、控制和验证方案。",
+      "decidedAt": "2026-07-17T12:06:12.606Z"
+    },
+    {
+      "id": "decision-0002",
+      "question": "现有结构规划器是否可以代表完整升降工作台？",
+      "decision": "只用它优化升降柱上方的正交铝型材桌面支撑子框架，不用它证明伸缩柱或动态升降安全。",
+      "rationale": "现有模块覆盖固定 T-slot 框架筛查，不覆盖丝杆、导向间隙、同步控制、动态载荷和夹伤风险。",
+      "decidedAt": "2026-07-17T12:06:12.607Z"
+    },
+    {
+      "id": "decision-0003",
+      "question": "升降驱动采用成熟套件还是自行设计电机、丝杆和同步控制？",
+      "decision": "首版采购成熟双电机升降柱套件，并把升降柱、控制盒、手控器、电源和线束作为一个经过供应商匹配的系统采购。",
+      "rationale": "成熟套件可把电机匹配、双柱同步、基本限位和控制器兼容性收敛到供应商系统边界，降低首版机电风险；Sindri 仍独立验证接口、结构、安全行为和供应商声明。",
+      "decidedAt": "2026-07-17T14:43:42.424Z"
+    },
+    {
+      "id": "decision-0004",
+      "question": "在尺寸和载荷冻结前，如何筛选成熟双电机升降柱套件？",
+      "decision": "先采用文件化采购准入门槛，不锁定 SKU：必须整套提供双升降柱、匹配控制盒、手控器、电源与线束；明确动态升降载荷、静态承载、三段/两段柱、净高度范围、速度、噪声、占空比、同步误差、抗碰撞/限位行为、输入电压、安装孔图、允许桌板范围、认证、质保和备件。缺少关键图纸或把静态载荷冒充动态升降能力的候选直接淘汰。",
+      "rationale": "官方产品资料显示成熟方案差异明显：Loctek ET268 标称双电机、100 kg、32 mm/s、低于 50 dB、100-240 V；Progressive Solo Ryzer 标称三段柱、270 lb、1.57 in/s、低于 45 dB但输入 120 VAC；FlexiSpot E7 Pro 标称双电机、25.0-50.6 in、440 lb最大静载。由此推断供应商宣传数字不可直接互换，必须以本项目电源地区、动态载荷和接口文件逐项核验。来源：https://loctekmotion.com/Desk-Frames/Dual-Motors/ET268 ; https://www.progressivedesk.com/products/solo-ryzer-frame ; https://www.flexispot.com/flexispot-best-standing-desk-e7pro",
+      "decidedAt": "2026-07-17T14:46:42.927Z"
+    },
+    {
+      "id": "decision-0005",
+      "question": "首版电子升降工作台采用什么冻结基线？",
+      "decision": "采用 1400×700×25 mm 桌面、650–1250 mm 桌面高度、80 kg 使用载荷、双腿 T 型三段柱、套件动态额定能力至少 120 kg、中国大陆 220 V、四档记忆、防碰撞、儿童锁、软启停，升降套件预算不含桌板且不超过人民币 2500 元。",
+      "rationale": "用户明确回复“按推荐”，批准了上一轮列出的整组基线参数。后续结构、采购和验收均以该基线为输入；供应商声明仍需文件和实测验证。",
+      "decidedAt": "2026-07-17T14:49:29.582Z"
+    },
+    {
+      "id": "decision-0006",
+      "question": "现有官方资料中的成熟套件是否已有满足冻结基线的可采购型号？",
+      "decision": "暂不锁定 SKU。淘汰 Loctek ET268：两段柱、710–1200 mm、100 kg，不满足三段柱、650–1250 mm和至少120 kg动态能力；淘汰 Progressive Solo Ryzer 的当前北美版本：虽为三段双电机且270 lb，但仅120 VAC。FlexiSpot E7 Pro 仅列出440 lb最大静载，且当前资料不足以确认中国220 V版本的动态升降额定、T型架、安装孔图和人民币2500元预算，因此只保留为待文件核验候选。",
+      "rationale": "选型严格使用已冻结硬约束，静态载荷不等同于动态升降能力。来源：https://loctekmotion.com/Desk-Frames/Dual-Motors/ET268 ; https://www.progressivedesk.com/products/solo-ryzer-frame ; https://www.flexispot.com/flexispot-best-standing-desk-e7pro",
+      "decidedAt": "2026-07-17T14:52:09.354Z"
+    },
+    {
+      "id": "decision-0007",
+      "question": "哪一个成熟双电机套件进入首选供应商核验？",
+      "decision": "Loctek ET223IB 进入首选核验，ET227 和 ET228IB 作为同能力等级备选；这不是采购批准。ET223IB 公开参数覆盖三段双电机、125 kg、38 mm/s、100–240 V、低于50 dB、580–1230 mm、1200–2000×600–800 mm桌面和抗碰撞。装上25 mm桌板后的理论范围为605–1255 mm，可通过行程设置覆盖650–1250 mm目标。",
+      "rationale": "ET223IB 是当前官方资料中最接近冻结基线的方柱候选，且1400×700桌面位于声明范围内。仍必须获取样品报价、确认125 kg是否为连续动态升降额定、T型脚架与顶部安装图、控制器/手控器选项、同步误差、占空比、软启停和认证文件。来源：https://loctekmotion.com/Desk-Frames/Dual-Motors/ET223IB",
+      "decidedAt": "2026-07-17T15:06:36.686Z"
+    },
+    {
+      "id": "decision-0008",
+      "question": "整机设计图与外购升降套件接口如何划分？",
+      "decision": "Sindri 负责完整工作台总装、结构布置和接口设计；采用 TiMOTION TEK22 官方数据表作为参考配置，公共尺寸直接建模，最终订购型号未公开的孔位与扭矩通过样件实测回填，不再阻塞概念设计。",
+      "rationale": "用户要求 Sindri 承担设计责任；成熟套件降低首版机电风险，官方公开数据足够完成系统布局，但采购件内部设计和最终订单全部孔位并非 Sindri 可凭空声明。",
+      "decidedAt": "2026-07-17T16:16:16.693Z"
+    },
+    {
+      "id": "decision-0009",
+      "question": "升降驱动继续采购成熟套件还是完全自制？",
+      "decision": "完全自制双柱双丝杆升降套件；此前关于采购Loctek或TiMOTION整套升降架的决策被本决策取代，仅保留公开资料作为性能与尺寸基准。",
+      "rationale": "用户明确改变方向，希望项目真实产生机械传动、电子元器件和3D打印件需求；自制架构能覆盖这些能力，同时主承载与防坠部件坚持使用金属。",
+      "decidedAt": "2026-07-17T16:43:17.529Z"
+    }
+  ],
+  "viewer": {
+    "designHighlights": [
+      "双电机、双丝杆、双编码器闭环同步，任一轴异常立即受控停止",
+      "主承载与防坠路径全部使用金属件，打印件只承担外壳、护罩、限位与线缆管理",
+      "1400 × 700 mm 桌面，650–1250 mm 目标高度，按 80 kg 使用载荷设计",
+      "常闭上下限位、硬件急停使能链、过流与 IMU 碰撞检测形成独立安全层",
+      "结构、电子、打印和 FEM 工件均按字节数与 SHA-256 登记后才进入 Viewer"
+    ],
+    "referenceImages": [
+      {
+        "id": "timotion-tek22",
+        "title": "TiMOTION TEK22 双电机桌架",
+        "caption": "参考三段柱、横梁、脚架与双电机系统的总体比例；Sindri 方案不复制其内部结构。",
+        "sourceName": "TiMOTION 官方产品页",
+        "sourceUrl": "https://www.timotion.com/en/products/height-adjustable-desk-kits/tek22-series",
+        "imageUrl": "https://www.timotion.com/_upload/images/pr_tek22-height-adjustable-desk_b2.jpg"
+      },
+      {
+        "id": "loctek-et268",
+        "title": "Loctek ET268 双电机桌架",
+        "caption": "参考 T 型脚架、中央横梁与控制盒布置；产品参数仅作尺度基准。",
+        "sourceName": "Loctek Motion 官方产品页",
+        "sourceUrl": "https://loctekmotion.com/Desk-Frames/Dual-Motors/ET268",
+        "imageUrl": null
+      },
+      {
+        "id": "flexispot-e7-pro",
+        "title": "FlexiSpot E7 Pro",
+        "caption": "参考后置 C 型腿、桌下空间与线缆管理；本项目仍为完全自制双丝杆方案。",
+        "sourceName": "FlexiSpot 官方产品页",
+        "sourceUrl": "https://www.flexispot.com/flexispot-best-standing-desk-e7pro",
+        "imageUrl": null
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "id": "freeze-product-requirements",
+      "title": "冻结工作台尺寸、载荷、行程与体验要求",
+      "status": "completed",
+      "owner": "human",
+      "capability": "product-requirements",
+      "dependsOn": [],
+      "tool": null,
+      "inputs": [
+        "用户原始点子",
+        "项目开放问题",
+        "保守安全假设"
+      ],
+      "outputs": [
+        "尺寸与高度范围",
+        "载荷与偏载工况",
+        "速度噪声和功能需求",
+        "预算、外观和使用环境"
+      ],
+      "acceptanceCriteria": [
+        "桌面尺寸、最低/最高高度、载荷、偏载和底座占地均量化",
+        "速度、噪声、电源、控制功能、预算和目标使用环境有明确结论",
+        "夹点、儿童接触、联网和人工倚靠等预期使用/误用边界明确"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-17T14:43:42.534Z",
+          "text": "用户已确认采购成熟双电机升降柱套件；仍需冻结桌面尺寸、高度范围、载荷、底座形态、电源地区、功能和预算。"
+        },
+        {
+          "at": "2026-07-17T14:49:29.940Z",
+          "text": "用户确认推荐基线；尺寸、高度、载荷、底座、电源、功能和套件预算已冻结。桌板具体材料与套件安装孔位在供应商选型时作为接口数据补齐。"
+        }
+      ]
+    },
+    {
+      "id": "engineer-lift-and-safety-architecture",
+      "title": "设计升降机构与机械安全架构",
+      "status": "blocked",
+      "owner": "agent",
+      "capability": "mechatronics-and-machine-safety",
+      "dependsOn": [
+        "freeze-product-requirements"
+      ],
+      "tool": null,
+      "inputs": [
+        "冻结需求",
+        "升降柱/电机/丝杆候选数据",
+        "最高位稳定性与夹点边界"
+      ],
+      "outputs": [
+        "机构架构",
+        "接口控制文件",
+        "危险分析",
+        "验证矩阵"
+      ],
+      "acceptanceCriteria": [
+        "推力、速度、行程、占空比、同步误差、保持能力和寿命指标明确",
+        "所有夹点、剪切点、倾覆和失控下降风险都有设计控制及测试方法",
+        "升降柱安装孔、允许力矩、侧向刚度和底座接口可传递给结构任务"
+      ],
+      "blockers": [
+        "需完成80 kg服务载荷与偏载下的丝杆扭矩、转速、屈曲、轴承寿命、导向摩擦和电机热裕量计算",
+        "需冻结外柱/内柱截面、导向滑块、工作螺母与独立安全螺母、轴承座、联轴器和防转结构的材料与公差",
+        "需设计机械防坠、上下硬限位、双轴失同步检测、夹点防护和失电安全状态并完成FMEA",
+        "仓库未声明机电一体化或机械安全工程模块，release前需要独立工程审查和原型试验"
+      ],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-17T14:52:09.552Z",
+          "text": "产品基线已冻结；当前 blocker 已从需求缺失更新为供应商接口证据和能力缺口。"
+        },
+        {
+          "at": "2026-07-17T15:06:36.792Z",
+          "text": "ET223IB 成为首选核验候选；ET227/ET228IB 仅作备选，不构成采购批准。"
+        },
+        {
+          "at": "2026-07-17T16:19:53.767Z",
+          "text": "Sindri 已完成基于官方公开包络的完整概念和装配设计；剩余项已局部化为采购配置接口与安全验证，不再以缺少供应商整机设计为由阻塞概念工作。"
+        },
+        {
+          "at": "2026-07-17T16:47:45.048Z",
+          "text": "成熟套件路线已被用户撤销；任务改为自制两节柱、双TR12×4丝杆与金属安全螺母架构的工程验证。"
+        }
+      ]
+    },
+    {
+      "id": "design-electronics-and-control",
+      "title": "设计电源、驱动、同步与防夹控制",
+      "status": "cancelled",
+      "owner": "agent",
+      "capability": "electronics-firmware-and-controls",
+      "dependsOn": [
+        "freeze-product-requirements",
+        "engineer-lift-and-safety-architecture"
+      ],
+      "tool": null,
+      "inputs": [
+        "电机和传感器参数",
+        "电源地区",
+        "限位、防夹和用户控制要求"
+      ],
+      "outputs": [
+        "电源预算",
+        "原理与线束接口",
+        "控制状态机",
+        "故障处理和测试规格"
+      ],
+      "acceptanceCriteria": [
+        "电源、驱动器、保护器件、限位和人机界面额定值可追溯",
+        "双柱同步、过流、防夹、软启停、断电和故障恢复行为可测试",
+        "线束行程、弯曲半径、应力释放、接地和绝缘边界明确"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-17T16:47:44.853Z",
+          "text": "该成熟套件电控任务已被design-self-built-motion-electronics取代，避免并存两套冲突路线。"
+        }
+      ]
+    },
+    {
+      "id": "build-traceable-bom",
+      "title": "建立供应商可追溯 BOM",
+      "status": "cancelled",
+      "owner": "agent",
+      "capability": "bom-and-sourcing",
+      "dependsOn": [
+        "engineer-lift-and-safety-architecture",
+        "design-electronics-and-control"
+      ],
+      "tool": null,
+      "inputs": [
+        "冻结接口",
+        "验证过的供应商数据",
+        "预算"
+      ],
+      "outputs": [
+        "机械、电气和紧固件 BOM",
+        "替代料规则",
+        "成本与交期风险"
+      ],
+      "acceptanceCriteria": [
+        "每个关键件有准确型号、数量、额定值、来源和验证状态",
+        "升降柱、控制盒、电源和桌板的接口彼此兼容",
+        "成本满足预算且关键长交期或单一来源风险已记录"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-17T16:47:45.247Z",
+          "text": "BOM范围已从成熟套件更新为自制传动、电子、金属加工件、紧固件和非承载打印件。"
+        },
+        {
+          "at": "2026-07-17T16:48:44.428Z",
+          "text": "成熟套件BOM路径已被自制系统BOM取代。"
+        }
+      ]
+    },
+    {
+      "id": "freeze-structural-inputs",
+      "title": "冻结桌面支撑子框架结构输入",
+      "status": "blocked",
+      "owner": "human",
+      "capability": "structural-input-freeze",
+      "dependsOn": [
+        "freeze-product-requirements",
+        "engineer-lift-and-safety-architecture"
+      ],
+      "tool": null,
+      "inputs": [
+        "桌面包络",
+        "升降柱安装与支撑点",
+        "静态及偏载工况",
+        "线缆和机构禁入区"
+      ],
+      "outputs": [
+        "结构规划 request YAML",
+        "供应商目录替换计划"
+      ],
+      "acceptanceCriteria": [
+        "包络、四个等效支撑点、载荷、安装点、禁入区、维护净空、预算和型材系列均量化",
+        "所有工况明确为非人体承载，并覆盖最高位的保守静态等效载荷",
+        "明确通用目录只用于筛查，release 前必须替换供应商截面和连接数据"
+      ],
+      "blockers": [
+        "制造/FEM放行仍需柱截面与壁厚、材料、导向接触、丝杆支承边界、螺母/轴承座连接刚度及最不利偏载和最高位侧向工况"
+      ],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-17T14:52:09.740Z",
+          "text": "结构规划不会用通用支撑点猜测升降柱接口。"
+        },
+        {
+          "at": "2026-07-17T16:19:54.041Z",
+          "text": "公开资料已足够冻结概念包络、柱距、脚架、顶托和横梁布局；制造与FEM输入仍需选定订购代码后的接口实测和连接性能数据。"
+        },
+        {
+          "at": "2026-07-17T16:47:45.434Z",
+          "text": "自制两节柱与双丝杆概念包络已冻结；FEM输入等待截面、材料、导向和连接刚度。"
+        }
+      ]
+    },
+    {
+      "id": "validate-structural-request",
+      "title": "校验结构规划输入",
+      "status": "blocked",
+      "owner": "agent",
+      "capability": "structure-planning",
+      "dependsOn": [
+        "freeze-structural-inputs"
+      ],
+      "tool": {
+        "module": "engineering.structure-planning",
+        "command": "validate"
+      },
+      "inputs": [
+        "冻结的结构 request YAML",
+        "型材与连接目录"
+      ],
+      "outputs": [
+        "输入校验记录"
+      ],
+      "acceptanceCriteria": [
+        "请求通过 schema、人体承载、方向、支撑、载荷、路径和目录一致性校验"
+      ],
+      "blockers": [
+        "R2 数值筛查无超限项，但材料、60×40×3 管材、6 mm 加强顶板及焊接/螺栓连接参数均为未验证概念数据",
+        "release 前仍需导向接触、丝杆支承、局部连接和最高位动态/偏载的实物数据与独立验证"
+      ],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-18T03:41:03.741Z",
+          "text": "R2 将顶部横梁升级为60×40×3钢管并采用6 mm加强柱顶接口概念；FEM最大位移0.629 mm、最低安全系数6.172、最不利连接利用率0.486，数值门限无失败项，证据状态仍为UNVERIFIED。"
+        }
+      ]
+    },
+    {
+      "id": "optimize-desk-subframe",
+      "title": "自动优化铝型材桌面支撑子框架",
+      "status": "proposed",
+      "owner": "agent",
+      "capability": "structure-planning",
+      "dependsOn": [
+        "validate-structural-request"
+      ],
+      "tool": {
+        "module": "engineering.structure-planning",
+        "command": "optimize"
+      },
+      "inputs": [
+        "已校验结构请求",
+        "已声明来源和 verified 状态的目录"
+      ],
+      "outputs": [
+        "optimization.structure_json",
+        "三个候选 preview.structure_glb"
+      ],
+      "acceptanceCriteria": [
+        "所有候选满足规划器硬约束并按成本、零件数和重量排序",
+        "三个候选 GLB 均分别登记并可在结构 Viewer 切换",
+        "未验证目录和打印连接件需求保持明确 blocker"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": []
+    },
+    {
+      "id": "select-structural-candidate",
+      "title": "人工确认结构候选",
+      "status": "proposed",
+      "owner": "human",
+      "capability": "engineering-decision",
+      "dependsOn": [
+        "optimize-desk-subframe"
+      ],
+      "tool": null,
+      "inputs": [
+        "三个候选",
+        "成本、重量、零件数、筛查和 blocker"
+      ],
+      "outputs": [
+        "带理由的候选决策"
+      ],
+      "acceptanceCriteria": [
+        "候选 ID、取舍理由和仍需验证的风险记录在项目决策中"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": []
+    },
+    {
+      "id": "export-selected-structure",
+      "title": "导出选定结构规范工件",
+      "status": "proposed",
+      "owner": "agent",
+      "capability": "structure-planning",
+      "dependsOn": [
+        "select-structural-candidate"
+      ],
+      "tool": {
+        "module": "engineering.structure-planning",
+        "command": "select"
+      },
+      "inputs": [
+        "已登记优化结果",
+        "人工确认候选 ID"
+      ],
+      "outputs": [
+        "plan.structure_json",
+        "bom.structure_json",
+        "cut_list.structure_csv",
+        "assembly.structure_json",
+        "preview.structure_glb",
+        "model.fem_input",
+        "validation.structure_screening",
+        "requirements.printed_connectors"
+      ],
+      "acceptanceCriteria": [
+        "所有导出文件分别登记并通过路径、大小和 SHA-256 校验"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": []
+    },
+    {
+      "id": "analyze-selected-structure",
+      "title": "执行独立结构 FEM",
+      "status": "proposed",
+      "owner": "agent",
+      "capability": "structural-fem",
+      "dependsOn": [
+        "export-selected-structure"
+      ],
+      "tool": {
+        "module": "engineering.fem",
+        "command": "analyze"
+      },
+      "inputs": [
+        "选定方案 model.fem_input",
+        "供应商验证材料、截面和连接数据"
+      ],
+      "outputs": [
+        "validation.structural",
+        "report.fem_json",
+        "report.fem_html",
+        "validation.proof_load_plan"
+      ],
+      "acceptanceCriteria": [
+        "最低、最高及最不利高度的等效工况均有可审查结果",
+        "强度、挠度、连接、平衡和稳定性通过冻结限值",
+        "HTML 报告登记后可在工作台显示且哈希匹配"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": []
+    },
+    {
+      "id": "resolve-printed-connectors",
+      "title": "解析必要的打印连接件需求",
+      "status": "cancelled",
+      "owner": "human",
+      "capability": "printed-connector-gate",
+      "dependsOn": [
+        "export-selected-structure"
+      ],
+      "tool": null,
+      "inputs": [
+        "requirements.printed_connectors"
+      ],
+      "outputs": [
+        "无需打印连接件的证据，或独立 CAD/局部验证/证明载荷任务"
+      ],
+      "acceptanceCriteria": [
+        "若需求为空，记录无需 3D 连接件",
+        "若需求非空，先建立独立 3D 任务并完成几何、局部验证和证明载荷证据；通用工作流不批准打印"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-17T16:48:44.656Z",
+          "text": "通用结构连接件路径已被自制升降系统专用打印件任务取代。"
+        }
+      ]
+    },
+    {
+      "id": "integrate-and-prove-prototype",
+      "title": "完成系统集成与首件证明",
+      "status": "cancelled",
+      "owner": "human",
+      "capability": "physical-integration-and-test",
+      "dependsOn": [
+        "build-traceable-bom",
+        "analyze-selected-structure",
+        "resolve-printed-connectors"
+      ],
+      "tool": null,
+      "inputs": [
+        "合格结构与电控工件",
+        "装配步骤",
+        "证明载荷与运动测试计划"
+      ],
+      "outputs": [
+        "首件装配记录",
+        "空载和额定载荷循环数据",
+        "偏载稳定性证据",
+        "异常与防夹测试证据"
+      ],
+      "acceptanceCriteria": [
+        "完成规定循环次数且无不可接受的同步、温升、噪声或松动",
+        "限位、防夹、过流、断电恢复和意外启动防护逐项通过",
+        "证明载荷后结构、连接、桌板和升降机构无永久损伤"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-17T16:48:44.854Z",
+          "text": "旧集成任务依赖成熟套件BOM，已由自制系统集成任务取代。"
+        }
+      ]
+    },
+    {
+      "id": "release-review",
+      "title": "执行 release 审查",
+      "status": "cancelled",
+      "owner": "human",
+      "capability": "release-review",
+      "dependsOn": [
+        "integrate-and-prove-prototype"
+      ],
+      "tool": null,
+      "inputs": [
+        "全部登记工件",
+        "决策、风险、测试和 blocker 状态"
+      ],
+      "outputs": [
+        "release 或继续 blocked 的正式结论"
+      ],
+      "acceptanceCriteria": [
+        "供应商数据、结构 FEM、连接证据、机电安全和首件证明均为当前证据",
+        "没有未关闭的安全、供应、接口或验收 blocker",
+        "明确产品适用范围、禁用方式和剩余风险"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-17T16:48:45.053Z",
+          "text": "旧release路径已由自制升降工作台release任务取代。"
+        }
+      ]
+    },
+    {
+      "id": "visualize-concept-assembly",
+      "title": "生成可审查的概念 3D 与装配顺序",
+      "status": "completed",
+      "owner": "agent",
+      "capability": "structure-concept-visualization",
+      "dependsOn": [
+        "freeze-product-requirements"
+      ],
+      "tool": {
+        "module": "engineering.structure-planning",
+        "command": "concept-standing-desk"
+      },
+      "inputs": [
+        "已确认 1400×700×25 mm 桌板",
+        "已确认 650–1250 mm 高度范围与 80 kg 使用载荷",
+        "成熟三节双电机 T 型升降柱套件方向",
+        "ET223IB 公开包络作为非制造参考"
+      ],
+      "outputs": [
+        "optimization.structure_json",
+        "plan.structure_json",
+        "assembly.structure_json",
+        "preview.structure_glb"
+      ],
+      "acceptanceCriteria": [
+        "GLB 和 JSON 均按大小及 SHA-256 登记到项目",
+        "Viewer 可点选主要构件并显示升降范围、载荷和支撑",
+        "设计明确标记 CONCEPT_UNVERIFIED 且列出供应商图纸与验证缺口",
+        "装配顺序覆盖机架、桌板、控制器、走线、冷态检查和调试",
+        "不生成制造 CAD、FEM 结果或启动任何实体操作"
+      ],
+      "blockers": [],
+      "executions": [
+        {
+          "id": "execution-0001",
+          "module": "engineering.structure-planning",
+          "command": "concept-standing-desk",
+          "argv": [
+            "uv",
+            "run",
+            "sindri-structure",
+            "concept-standing-desk",
+            "--width-mm",
+            "1400",
+            "--depth-mm",
+            "700",
+            "--top-thickness-mm",
+            "25",
+            "--desktop-height-mm",
+            "950",
+            "--min-height-mm",
+            "650",
+            "--max-height-mm",
+            "1250",
+            "--load-kg",
+            "80",
+            "--column-spacing-mm",
+            "900",
+            "--reference-model",
+            "ET223IB-public-envelope",
+            "--out",
+            "artifacts/electronic-standing-desk/concept-v1"
+          ],
+          "effect": "artifacts",
+          "status": "succeeded",
+          "startedAt": "2026-07-17T15:15:45.452Z",
+          "finishedAt": "2026-07-17T15:15:45.981Z",
+          "exitCode": 0
+        }
+      ],
+      "notes": [
+        {
+          "at": "2026-07-17T15:16:03.183Z",
+          "text": "概念 GLB、结构计划和七步装配顺序已登记；状态 CONCEPT_UNVERIFIED，未生成制造 CAD、FEM 或实体操作。"
+        }
+      ]
+    },
+    {
+      "id": "correct-concept-viewer-orientation",
+      "title": "修正概念 3D 的 Viewer 坐标方向",
+      "status": "completed",
+      "owner": "agent",
+      "capability": "structure-concept-visualization",
+      "dependsOn": [
+        "visualize-concept-assembly"
+      ],
+      "tool": {
+        "module": "engineering.structure-planning",
+        "command": "concept-standing-desk"
+      },
+      "inputs": [
+        "v1 GLB 浏览器截图显示桌板高度与深度轴互换",
+        "已确认的升降桌概念参数保持不变"
+      ],
+      "outputs": [
+        "optimization.structure_json",
+        "plan.structure_json",
+        "assembly.structure_json",
+        "preview.structure_glb"
+      ],
+      "acceptanceCriteria": [
+        "桌板 GLB 包络为 1400×700×25 mm",
+        "统一 Viewer 中桌板水平且升降柱竖直",
+        "v2 工件独立登记且不覆盖 v1 审计记录"
+      ],
+      "blockers": [],
+      "executions": [
+        {
+          "id": "execution-0001",
+          "module": "engineering.structure-planning",
+          "command": "concept-standing-desk",
+          "argv": [
+            "uv",
+            "run",
+            "sindri-structure",
+            "concept-standing-desk",
+            "--width-mm",
+            "1400",
+            "--depth-mm",
+            "700",
+            "--top-thickness-mm",
+            "25",
+            "--desktop-height-mm",
+            "950",
+            "--min-height-mm",
+            "650",
+            "--max-height-mm",
+            "1250",
+            "--load-kg",
+            "80",
+            "--column-spacing-mm",
+            "900",
+            "--reference-model",
+            "ET223IB-public-envelope",
+            "--out",
+            "artifacts/electronic-standing-desk/concept-v2"
+          ],
+          "effect": "artifacts",
+          "status": "succeeded",
+          "startedAt": "2026-07-17T15:23:52.688Z",
+          "finishedAt": "2026-07-17T15:23:53.194Z",
+          "exitCode": 0
+        }
+      ],
+      "notes": [
+        {
+          "at": "2026-07-17T15:24:14.021Z",
+          "text": "浏览器实测发现并修正 Y-up 到 GLB Z-up 坐标转换；v2 桌板包络 1400×700×25 mm，工件独立登记。"
+        }
+      ]
+    },
+    {
+      "id": "repair-concept-geometry-and-camera",
+      "title": "修正升降桌概念几何与 Viewer 相机复位",
+      "status": "completed",
+      "owner": "agent",
+      "capability": "structure-concept-visualization",
+      "dependsOn": [
+        "correct-concept-viewer-orientation"
+      ],
+      "tool": {
+        "module": "engineering.structure-planning",
+        "command": "concept-standing-desk"
+      },
+      "inputs": [
+        "浏览器实测确认桌板 Y/Z 轴互换",
+        "浏览器实测确认 3 秒项目轮询导致相机复位",
+        "已确认升降桌尺寸与套件方向保持不变"
+      ],
+      "outputs": [
+        "optimization.structure_json",
+        "plan.structure_json",
+        "assembly.structure_json",
+        "preview.structure_glb"
+      ],
+      "acceptanceCriteria": [
+        "桌板在 Viewer 中水平且双立柱竖直落在 T 型脚上",
+        "禁入区以可切换线框表达而不遮挡装配",
+        "常规项目轮询不重建 Three.js 场景或复位用户视角",
+        "GLB URL 绑定登记 SHA-256，工件变化才重新加载",
+        "v3 工件独立登记且保留旧版审计记录"
+      ],
+      "blockers": [],
+      "executions": [
+        {
+          "id": "execution-0001",
+          "module": "engineering.structure-planning",
+          "command": "concept-standing-desk",
+          "argv": [
+            "uv",
+            "run",
+            "sindri-structure",
+            "concept-standing-desk",
+            "--width-mm",
+            "1400",
+            "--depth-mm",
+            "700",
+            "--top-thickness-mm",
+            "25",
+            "--desktop-height-mm",
+            "950",
+            "--min-height-mm",
+            "650",
+            "--max-height-mm",
+            "1250",
+            "--load-kg",
+            "80",
+            "--column-spacing-mm",
+            "900",
+            "--reference-model",
+            "ET223IB-public-envelope",
+            "--out",
+            "artifacts/electronic-standing-desk/concept-v3"
+          ],
+          "effect": "artifacts",
+          "status": "succeeded",
+          "startedAt": "2026-07-17T15:45:43.315Z",
+          "finishedAt": "2026-07-17T15:45:44.481Z",
+          "exitCode": 0
+        }
+      ],
+      "notes": [
+        {
+          "at": "2026-07-17T15:53:19.375Z",
+          "text": "v3 已修正桌板与立柱坐标；Three.js 节点名兼容后支撑、载荷、禁入区图层可正确显隐；Viewer 实际拖动并跨过 3 秒轮询后保持同一视角；GLB URL 绑定登记哈希。"
+        }
+      ]
+    },
+    {
+      "id": "redesign-with-official-reference",
+      "title": "依据公开技术资料重做完整升降工作台概念",
+      "status": "completed",
+      "owner": "agent",
+      "capability": "structure-planning",
+      "dependsOn": [
+        "repair-concept-geometry-and-camera"
+      ],
+      "tool": {
+        "module": "engineering.structure-planning",
+        "command": "concept-standing-desk"
+      },
+      "inputs": [
+        "冻结基线：1400×700×25 mm 桌面、650–1250 mm 系统高度、80 kg 使用载荷",
+        "TiMOTION TEK22 官方产品页和 20260630-O 数据表",
+        "Loctek ET223IB 官方产品页作为性能交叉参考"
+      ],
+      "outputs": [
+        "optimization.structure_json",
+        "plan.structure_json",
+        "assembly.structure_json",
+        "preview.structure_glb"
+      ],
+      "acceptanceCriteria": [
+        "官方公开值、工程选型和未验证假设在工件中明确区分",
+        "Viewer 可见 90×60 三节柱、680 mm T 脚、550 mm 顶托、双 25×40 横梁以及控制与走线部件",
+        "桌面包络和系统软限位符合冻结基线，整体构型和装配依赖合理",
+        "未公开孔位与扭矩只作为采购件接口待回填，不阻塞完整概念与装配设计",
+        "新版工件完成哈希登记且在统一 Viewer 中通过人工视觉检查"
+      ],
+      "blockers": [],
+      "executions": [
+        {
+          "id": "execution-0001",
+          "module": "engineering.structure-planning",
+          "command": "concept-standing-desk",
+          "argv": [
+            "uv",
+            "run",
+            "sindri-structure",
+            "concept-standing-desk",
+            "--width-mm",
+            "1400",
+            "--depth-mm",
+            "700",
+            "--top-thickness-mm",
+            "25",
+            "--desktop-height-mm",
+            "950",
+            "--min-height-mm",
+            "650",
+            "--max-height-mm",
+            "1250",
+            "--load-kg",
+            "80",
+            "--column-spacing-mm",
+            "1100",
+            "--reference-model",
+            "TiMOTION-TEK22-reference-configuration",
+            "--frame-family",
+            "TEK22",
+            "--column-width-mm",
+            "90",
+            "--column-depth-mm",
+            "60",
+            "--foot-length-mm",
+            "680",
+            "--top-support-length-mm",
+            "550",
+            "--frame-height-min-mm",
+            "600",
+            "--frame-height-max-mm",
+            "1260",
+            "--reference-source",
+            "https://www.timotion.com/_upload/files/DataSheet_TEK22-O_EN.pdf",
+            "--reference-source",
+            "https://www.timotion.com/en/products/height-adjustable-desk-kits/tek22-series",
+            "--reference-source",
+            "https://www.loctekmotion.com/Desk-Frames/Dual-Motors/ET223IB",
+            "--reference-fact",
+            "TEK22 frame width 1050-1800 mm; recommended work surface 1100-2000 x 700-1000 mm",
+            "--reference-fact",
+            "TEK22 3-stage M frame height 600-1260 mm with 660 mm stroke",
+            "--reference-fact",
+            "TEK22 reference column TL31S-K profile is 90x60 mm",
+            "--reference-fact",
+            "TEK22 reference hardware uses 550 mm top supports, 680 mm T feet, and twin adjustable 25x40 mm frame pipes",
+            "--reference-fact",
+            "ET223IB reports 125 kg, 38 mm/s, 100-240 V, under 50 dB and anti-collision",
+            "--out",
+            "artifacts/electronic-standing-desk/tek22-reference-v4"
+          ],
+          "effect": "artifacts",
+          "status": "succeeded",
+          "startedAt": "2026-07-17T16:16:30.300Z",
+          "finishedAt": "2026-07-17T16:16:30.989Z",
+          "exitCode": 0
+        }
+      ],
+      "notes": [
+        {
+          "at": "2026-07-17T16:19:53.525Z",
+          "text": "已生成并登记 TEK22 公开资料参考的 v4 完整工作台概念；Viewer 实查显示桌板、双三节柱、680 mm T 脚、550 mm 顶托、双 25×40 横梁、控制盒、防碰撞传感器、手控器和走线托盘方向及装配关系合理。关闭 OrbitControls 阻尼后，拖动停止并等待4秒的视角保持不变。"
+        }
+      ]
+    },
+    {
+      "id": "visualize-self-built-lift-system",
+      "title": "可视化完全自制双丝杆升降系统",
+      "status": "completed",
+      "owner": "agent",
+      "capability": "structure-planning",
+      "dependsOn": [
+        "redesign-with-official-reference"
+      ],
+      "tool": {
+        "module": "engineering.structure-planning",
+        "command": "concept-standing-desk"
+      },
+      "inputs": [
+        "用户决定放弃成熟升降套件，改为完全自制升降机构与控制系统",
+        "冻结的1400×700×25 mm桌面、650–1250 mm高度和80 kg使用载荷",
+        "双TR12×4丝杆、双NEMA23编码步进电机、金属安全螺母与轴承座参考架构",
+        "STM32G4、TMC5160、24 V电源、限位与防碰撞电子需求"
+      ],
+      "outputs": [
+        "optimization.structure_json",
+        "plan.structure_json",
+        "assembly.structure_json",
+        "preview.structure_glb",
+        "requirements.printed_connectors"
+      ],
+      "acceptanceCriteria": [
+        "结构、传动、电子元器件和打印件可在Viewer中独立显隐与点选",
+        "双丝杆、金属安全螺母、轴承座、双电机、电源、控制器、驱动器、限位和防碰撞组件有明确位置",
+        "打印件仅用于防护、限位支架、电子外壳、手控器和线缆管理，不承担主载荷或防坠功能",
+        "打印需求包含数量、功能、载荷等级、缺失接口和CAD阻塞状态",
+        "全部工件完成大小及SHA-256登记，且Viewer通过视觉检查"
+      ],
+      "blockers": [],
+      "executions": [
+        {
+          "id": "execution-0001",
+          "module": "engineering.structure-planning",
+          "command": "concept-standing-desk",
+          "argv": [
+            "uv",
+            "run",
+            "sindri-structure",
+            "concept-standing-desk",
+            "--width-mm",
+            "1400",
+            "--depth-mm",
+            "700",
+            "--top-thickness-mm",
+            "25",
+            "--desktop-height-mm",
+            "950",
+            "--min-height-mm",
+            "650",
+            "--max-height-mm",
+            "1250",
+            "--load-kg",
+            "80",
+            "--column-spacing-mm",
+            "1100",
+            "--reference-model",
+            "Sindri-custom-dual-TR12x4-v1",
+            "--frame-family",
+            "custom-two-stage-column",
+            "--column-width-mm",
+            "90",
+            "--column-depth-mm",
+            "70",
+            "--foot-length-mm",
+            "680",
+            "--top-support-length-mm",
+            "550",
+            "--frame-height-min-mm",
+            "625",
+            "--frame-height-max-mm",
+            "1225",
+            "--drive-mode",
+            "custom-dual-leadscrew",
+            "--screw-diameter-mm",
+            "12",
+            "--screw-lead-mm",
+            "4",
+            "--reference-source",
+            "https://www.analog.com/en/products/tmc5160.html",
+            "--reference-source",
+            "https://www.st.com/en/microcontrollers-microprocessors/stm32g4-series.html",
+            "--reference-source",
+            "https://www.meanwell.com/productseries.aspx",
+            "--reference-source",
+            "https://www.igus.eu/threaded-rod",
+            "--reference-source",
+            "https://components.omron.com/eu-en/products/switches/D2HW",
+            "--reference-fact",
+            "TMC5160 supports ABN encoder input, StallGuard2 load detection and passive braking features",
+            "--reference-fact",
+            "STM32G4 provides advanced motor-control timers and integrated analog peripherals",
+            "--reference-fact",
+            "Mean Well LRS family provides enclosed single-output supplies with safety certifications; exact 24 V order code remains unverified",
+            "--reference-fact",
+            "igus dryspin lead-screw technology provides self-lubricating nut options and sizing tools; final screw and nut require load-life verification",
+            "--reference-fact",
+            "Omron D2HW is a sealed subminiature snap-action switch family; exact actuator and rating remain unverified",
+            "--out",
+            "artifacts/electronic-standing-desk/custom-lift-v5"
+          ],
+          "effect": "artifacts",
+          "status": "succeeded",
+          "startedAt": "2026-07-17T16:44:52.859Z",
+          "finishedAt": "2026-07-17T16:44:53.371Z",
+          "exitCode": 0
+        }
+      ],
+      "notes": [
+        {
+          "at": "2026-07-17T16:47:44.652Z",
+          "text": "v5自制双丝杆系统已登记并在Viewer实查：两节柱、双TR12×4丝杆、金属工作/安全螺母座、双NEMA23电机、24V电源、STM32G4控制器、双TMC5160驱动、限位、防碰撞、7个打印件均可点选；结构、传动、电子和打印件图层可独立显隐。"
+        }
+      ]
+    },
+    {
+      "id": "design-self-built-motion-electronics",
+      "title": "设计自制双轴运动控制电子系统",
+      "status": "blocked",
+      "owner": "agent",
+      "capability": "electronics-and-system-architecture",
+      "dependsOn": [
+        "visualize-self-built-lift-system"
+      ],
+      "tool": null,
+      "inputs": [
+        "双电机扭矩、电流与编码器需求",
+        "同步、限位、防夹、失电和急停行为",
+        "中国大陆220 V输入与24 V直流母线"
+      ],
+      "outputs": [
+        "系统框图与电源预算",
+        "原理图和PCB接口定义",
+        "线束与连接器表",
+        "控制状态机和故障矩阵"
+      ],
+      "acceptanceCriteria": [
+        "主控、双驱动、电源、编码器、限位、电流检测、IMU和手控器额定值可追溯",
+        "双轴同步、防夹、过流、过温、失步、断电和故障恢复行为可测试",
+        "高压输入与低压控制在电气和机械上隔离"
+      ],
+      "blockers": [
+        "电子规划模块已生成10类架构、32行详细BOM、18个可视部件和56条逐引脚连接；最终订购代码、生产PCB与固件仍需样机验证",
+        "电机扭矩速度计算、编码器接口、精确相电流及220 V安全设计尚未冻结"
+      ],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-18T03:41:03.741Z",
+          "text": "统一生成已登记电子计划、32行详细BOM、Local Circuit Lab交互式逐引脚电路和验证状态；系统互连已完整设计，最终生产PCB、热设计与电气安全仍需独立工程验证。"
+        }
+      ]
+    },
+    {
+      "id": "model-self-built-lift-printed-parts",
+      "title": "生成自制升降系统非承载打印件CAD",
+      "status": "blocked",
+      "owner": "agent",
+      "capability": "3d-printing",
+      "dependsOn": [
+        "design-self-built-motion-electronics"
+      ],
+      "tool": {
+        "module": "manufacturing.3d-printing",
+        "command": "publish"
+      },
+      "inputs": [
+        "已登记requirements.printed_connectors",
+        "冻结的电机、联轴器、限位开关、PCB、显示器、连接器和线缆接口"
+      ],
+      "outputs": [
+        "cad.step",
+        "mesh.stl",
+        "preview.glb",
+        "print.3mf",
+        "validation.geometry",
+        "validation.slice"
+      ],
+      "acceptanceCriteria": [
+        "每个打印件具有明确安装对象、间隙、材料、方向和非承载声明",
+        "完整布局位于A1 mini 170×170 mm安全区域并通过几何与切片验证",
+        "CAD与结构需求接口一致且全部工件登记"
+      ],
+      "blockers": [
+        "5种非承载打印件的STEP/STL/GLB概念CAD已生成，但电机联轴器、PCB连接器、显示开孔、开关行程和线缆弯曲半径仍需实测",
+        "尚未完成切片、首件打印、装配适配、热与疲劳验证，因此不得进入制造放行"
+      ],
+      "executions": [],
+      "notes": [
+        {
+          "at": "2026-07-18T03:41:03.741Z",
+          "text": "R2独立生成控制盒、电机罩、手控器外壳、限位支架和线缆夹，共5种设计12件；未改动现有cad/model.py，所有单件几何均可放入A1 mini构建空间。"
+        }
+      ]
+    },
+    {
+      "id": "build-self-built-system-bom",
+      "title": "建立自制升降系统可追溯BOM",
+      "status": "blocked",
+      "owner": "agent",
+      "capability": "bom-and-sourcing",
+      "dependsOn": [
+        "engineer-lift-and-safety-architecture",
+        "design-self-built-motion-electronics"
+      ],
+      "tool": null,
+      "inputs": [
+        "冻结的机械接口",
+        "冻结的电子额定值",
+        "金属加工与打印件需求",
+        "人民币预算"
+      ],
+      "outputs": [
+        "机械、电气、紧固件和打印材料BOM",
+        "订购代码与替代料规则",
+        "成本与交期风险"
+      ],
+      "acceptanceCriteria": [
+        "每个关键件有准确型号、数量、额定值、来源和验证状态",
+        "丝杆、螺母、轴承、电机、驱动、电源、传感器和线束接口彼此兼容",
+        "成本、加工能力和单一来源风险已记录"
+      ],
+      "blockers": [
+        "电子BOM已细化为32个行项目，但最终供应商订购代码、报价、热参数与替代料规则仍需采购验证",
+        "丝杆/螺母、轴承、导向件、焊接件和线束的制造规格尚未完成可采购冻结"
+      ],
+      "executions": [],
+      "notes": []
+    },
+    {
+      "id": "integrate-self-built-lift-prototype",
+      "title": "集成并证明自制升降工作台原型",
+      "status": "blocked",
+      "owner": "human",
+      "capability": "prototype-integration-and-proof",
+      "dependsOn": [
+        "build-self-built-system-bom",
+        "analyze-selected-structure",
+        "model-self-built-lift-printed-parts"
+      ],
+      "tool": null,
+      "inputs": [
+        "验证后的机械、电控、BOM、FEM和打印工件",
+        "装配与测试规程"
+      ],
+      "outputs": [
+        "首件装配记录",
+        "空载/额定/偏载循环记录",
+        "防夹和失电测试",
+        "证明载荷证据"
+      ],
+      "acceptanceCriteria": [
+        "双轴全行程无卡滞且同步误差在冻结限值内",
+        "限位、防夹、急停、过流、失步和失电行为全部可重复",
+        "最高位偏载稳定性、热和证明载荷测试通过"
+      ],
+      "blockers": [
+        "R2概念工件已齐，但机械、电控、BOM、FEM材料/连接数据和打印件接口仍未达到制造放行状态",
+        "物理装配与测试必须由人工在受控环境执行"
+      ],
+      "executions": [],
+      "notes": []
+    },
+    {
+      "id": "release-self-built-standing-desk",
+      "title": "执行自制升降工作台release审查",
+      "status": "proposed",
+      "owner": "human",
+      "capability": "release-review",
+      "dependsOn": [
+        "integrate-self-built-lift-prototype"
+      ],
+      "tool": null,
+      "inputs": [
+        "全部登记工件、风险、测试和blocker状态"
+      ],
+      "outputs": [
+        "release或继续blocked的正式结论"
+      ],
+      "acceptanceCriteria": [
+        "不存在未关闭的防坠、防夹、同步、电气、结构或制造blocker",
+        "适用范围、禁用方式和剩余风险明确"
+      ],
+      "blockers": [],
+      "executions": [],
+      "notes": []
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "artifact-0025",
+      "task": "analyze-selected-structure",
+      "module": "engineering.fem",
+      "type": "report.fem_json",
+      "path": "modules/fem/artifacts/electronic-standing-desk/generated-v3/report.json",
+      "bytes": 101951,
+      "sha256": "12a30ff5dbc8ac3a417f6e1b483b05f7c9c0a8f826b43437fe3ed185fbda6b9c",
+      "recordedAt": "2026-07-18T15:54:08.104Z"
+    },
+    {
+      "id": "artifact-0026",
+      "task": "analyze-selected-structure",
+      "module": "engineering.fem",
+      "type": "report.fem_html",
+      "path": "modules/fem/artifacts/electronic-standing-desk/generated-v3/report.html",
+      "bytes": 4870766,
+      "sha256": "bad8998c1a5124c9f0047457fddabedb8bf524af1998d01d85df9bcfd02d7fba",
+      "recordedAt": "2026-07-18T15:54:08.104Z"
+    },
+    {
+      "id": "artifact-0003",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "optimization.structure_json",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/optimization.json",
+      "bytes": 44730,
+      "sha256": "bdd2b39446970a9d3bbad3cacd2f45b43990629cb159ecc968ad267b7cdefe63",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0004",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "plan.structure_json",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/plan.json",
+      "bytes": 19016,
+      "sha256": "1a89b6246a9ecab87240a90786f597b5f93a3dde844473d480ba4773210f2a5d",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0005",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "bom.structure_json",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/bom.json",
+      "bytes": 3803,
+      "sha256": "94d8688c9b1696333b496077e9e0f44ff2adbf78843becc577fb2579eff2fc3f",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0006",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.structure_csv",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/cut-list.csv",
+      "bytes": 2042,
+      "sha256": "109b6f1580b8813d6229ffa17966d8f1bce9214360aa121b0ab7d158a871a52a",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0007",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "assembly.structure_json",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/assembly.json",
+      "bytes": 3136,
+      "sha256": "4ad7f6fd0da8957ba4cd74a03de2bd82affb019876cf31c10479ca5b192477af",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0008",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "preview.structure_glb",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/preview.glb",
+      "bytes": 29656,
+      "sha256": "079e784242b0c76d36229cce42cd60173e29027d83078662ceff453a21f91b4a",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0009",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "model.fem_input",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/fem-input.yaml",
+      "bytes": 5697,
+      "sha256": "ae0aff471beb68271231b1177d4ced8b73278a3cfdd6652741b09b3bb92e0ce4",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0010",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "validation.structure_screening",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/screening.json",
+      "bytes": 199,
+      "sha256": "c2b935c5408811819b15ac0449c69c721979ba689238e126e1176122cca599c6",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0011",
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "requirements.printed_connectors",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/printed-requirements.json",
+      "bytes": 1636,
+      "sha256": "0b0be9d2a2cb1b6a5583cc79602ba4fd8db3f641a8492c6e61060558648b8950",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0012",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "plan.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/plan.json",
+      "bytes": 1609,
+      "sha256": "8f94a208b12390dc0c69c7d423986bc1698235cd97ad9b58221738ba402251c3",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0013",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "bom.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/bom.json",
+      "bytes": 17568,
+      "sha256": "4b145f612ad414097fb343a55919a99c804c4c6164f84b872948ca40d18ab87e",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0014",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "viewer.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/electronics-viewer.json",
+      "bytes": 11005,
+      "sha256": "99ed6dc8cef566d63adcaa7e0d48afeee164bf04bc2c0865c7b587ea300dfee0",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0015",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "diagram.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/diagram.json",
+      "bytes": 7232,
+      "sha256": "37c8d495a71e9fa4d04333a8eedd5cac2cbb8bb8e7071bbaed9f7fa022eec801",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0016",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "catalog.electronics_components",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/component-catalog.json",
+      "bytes": 18237,
+      "sha256": "e9b13ecfd71e6a1256383fd5616c465b878f033de4f2014e89124c9d3d6c9c1b",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0017",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "procurement.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/procurement.json",
+      "bytes": 7094,
+      "sha256": "0eb0cd69f802edc8203a03f567de8bd666d536ad712dcdfcdcf1d2046379988a",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0018",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "lock.electronics_assets",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/asset-lock.json",
+      "bytes": 5500,
+      "sha256": "560d72fa1220a3767cd204744f5712d2799873b64d4ede0bc50e9b8ae41f747a",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0019",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "bundle.electronics",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/electronics-kit.json",
+      "bytes": 23537,
+      "sha256": "7f3534471388a9456a3705733d5cecdac4b788fa570f41b366a05a172407cc67",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0020",
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "validation.electronics",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/validation.json",
+      "bytes": 546,
+      "sha256": "4ae638548c6a0307e9b29fef6f8dc1db56d6ac8a6f79e1055b7bd9c463a5f3bb",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0021",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "cad.step",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/model.step",
+      "bytes": 291750,
+      "sha256": "d797f00079087e16c52c54f1810598b444673b43e6adc2b1f286d62391dbb7df",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0022",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "mesh.stl",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/model.stl",
+      "bytes": 15684,
+      "sha256": "a3a72f74f88a557505439e39c106bb3961aad58718c4fbe35650af9b535e0d7c",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0023",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "mesh.3mf",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/model.3mf",
+      "bytes": 4121,
+      "sha256": "6866caca0417a85b987ac3cd5fb9f81717d905260913cf61845e9c996e4ef2eb",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0024",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "preview.glb",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/model.glb",
+      "bytes": 19004,
+      "sha256": "19f68bfa654b3b41c822b71b6bd629fcd7d479c52c8c88445e2256629b1b3197",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0025",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "topology.cad_glb",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/.model.step.glb",
+      "bytes": 149808,
+      "sha256": "ba4e2854a1479792aab3e956432778ed8ae4946f34265718bf1d6d19dc25e93d",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0026",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "manifest.cad",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/cad-manifest.json",
+      "bytes": 10056,
+      "sha256": "5087435d91a3b7c050dd32195f73352b31f091cca04ce8d7395807d0a2ad4e24",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0027",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "inspection.cad",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/inspection.json",
+      "bytes": 5865,
+      "sha256": "20007ccaf163b026a2256a881f9bf578024c0067a017d072d8ea88ef42157942",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0028",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "snapshot.cad_png",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/snapshot.png",
+      "bytes": 319619,
+      "sha256": "143cf3f510849ff3a862726bff5f8ee62917115fc2205e052e697ad141a8fd3e",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0029",
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "manifest.printed_kit",
+      "path": "modules/3d-printing/artifacts/electronic-standing-desk/linked-v5/kit.json",
+      "bytes": 6935,
+      "sha256": "357e09b5f3f4e25013d49bb2f6f7b5a7dfd985d8edfa4629c8b2f8937e47d94a",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0030",
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "preview.glb",
+      "path": "modules/3d-printing/artifacts/electronic-standing-desk/linked-v5/preview.glb",
+      "bytes": 19004,
+      "sha256": "19f68bfa654b3b41c822b71b6bd629fcd7d479c52c8c88445e2256629b1b3197",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0031",
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "print.3mf",
+      "path": "modules/3d-printing/artifacts/electronic-standing-desk/linked-v5/print-kit.3mf",
+      "bytes": 4121,
+      "sha256": "6866caca0417a85b987ac3cd5fb9f81717d905260913cf61845e9c996e4ef2eb",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    },
+    {
+      "id": "artifact-0032",
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "validation.geometry",
+      "path": "modules/3d-printing/artifacts/electronic-standing-desk/linked-v5/validation.json",
+      "bytes": 3980,
+      "sha256": "79a6ce923410ef653adecebcada559be2a43787fe4a7e3f27d38322ba442fbff",
+      "recordedAt": "2026-07-31T16:39:54.811Z"
+    }
+  ],
+  "createdAt": "2026-07-17T12:03:50.323Z",
+  "updatedAt": "2026-07-31T16:39:54.811Z",
+  "generation": {
+    "status": "generated",
+    "revision": 5,
+    "plannedAt": "2026-07-31T16:39:54.811Z",
+    "generatedAt": "2026-07-31T16:39:54.811Z",
+    "recipe": "projects/electronic-standing-desk/.sindri/generate.json",
+    "steps": [
+      {
+        "id": "structure",
+        "module": "engineering.structure-planning",
+        "command": "optimize-assembly",
+        "dependsOn": []
+      },
+      {
+        "id": "electronics",
+        "module": "engineering.electronics-planning",
+        "command": "generate",
+        "dependsOn": []
+      },
+      {
+        "id": "printing-cad",
+        "module": "engineering.cad",
+        "command": "generate",
+        "dependsOn": [
+          "structure",
+          "electronics"
+        ]
+      },
+      {
+        "id": "printing",
+        "module": "manufacturing.3d-printing",
+        "command": "package",
+        "dependsOn": [
+          "printing-cad"
+        ]
+      }
+    ],
+    "outputs": 30
+  },
+  "productGraph": {
+    "schemaVersion": 1,
+    "product": {
+      "id": "electronic-standing-desk",
+      "title": "电子升降工作台",
+      "prompt": "设计一套由大型框架、电子控制和非承载打印件组成的电子升降工作台。",
+      "objective": "用一个共享接口图同步生成结构、接线与 BOM、外壳和线缆管理打印件。",
+      "successCriteria": [
+        "梁与板材系统输出整体 3D、供应商 STEP、型材下料和板材排版。",
+        "电子系统输出逐引脚接线方案与可追溯 BOM。",
+        "打印系统输出外壳、支架和线缆管理零件的 STEP、STL、GLB 与 3MF。"
+      ],
+      "constraints": {
+        "physical_print": "not-authorized",
+        "printed_parts": "non-structural-only"
+      }
+    },
+    "site": null,
+    "revision": 5,
+    "compiledAt": "2026-07-31T16:39:28.423Z",
+    "systems": {
+      "structure": {
+        "id": "structure",
+        "module": "engineering.structure-planning",
+        "command": "optimize-assembly",
+        "sourceFingerprint": "de50935b0a9af491a315b6700fab4d63aade55e43e5e4db2eef79e492a2d458f",
+        "interfaceFingerprint": "4244c440b71bef2bdee71db3fbacc4615c6347f5c26ab03476525b69ae7a8428",
+        "fingerprint": "ccccae70c8f5deadc6917b83251fbc26bbf424c71ef5c57edda13e0100c3ea84",
+        "consumes": [
+          "controller-enclosure",
+          "motor-guard",
+          "handset-enclosure",
+          "limit-switch-mount",
+          "cable-routing"
+        ],
+        "update": "CURRENT"
+      },
+      "electronics": {
+        "id": "electronics",
+        "module": "engineering.electronics-planning",
+        "command": "generate",
+        "sourceFingerprint": "939ff1b52ab2d3f27476dbf574d0615f33c25774fee06f45c3a65410ddecad7a",
+        "interfaceFingerprint": "4244c440b71bef2bdee71db3fbacc4615c6347f5c26ab03476525b69ae7a8428",
+        "fingerprint": "ff8334d80bc8e432b884557d95bea8960d6531f8a6340e29ff724431519cdcc9",
+        "consumes": [
+          "controller-enclosure",
+          "motor-guard",
+          "handset-enclosure",
+          "limit-switch-mount",
+          "cable-routing"
+        ],
+        "update": "CURRENT"
+      },
+      "printing": {
+        "id": "printing",
+        "module": "manufacturing.3d-printing",
+        "command": "package",
+        "sourceFingerprint": "ccaaa05b3c8254d8d5976af0cc36bc28d1f5a4c334868cc3b25bc225bc6939bf",
+        "interfaceFingerprint": "4244c440b71bef2bdee71db3fbacc4615c6347f5c26ab03476525b69ae7a8428",
+        "fingerprint": "cf1a56038b949702dafcb611d3adebfcfe4e8ffb60173c10f226f188f0c5f216",
+        "consumes": [
+          "controller-enclosure",
+          "motor-guard",
+          "handset-enclosure",
+          "limit-switch-mount",
+          "cable-routing"
+        ],
+        "update": "CURRENT"
+      }
+    },
+    "interfaces": [
+      {
+        "id": "controller-enclosure",
+        "kind": "electronic-mechanical-print",
+        "systems": [
+          "structure",
+          "electronics",
+          "printing"
+        ],
+        "values": [
+          "controller_pcb_depth_mm",
+          "controller_pcb_width_mm",
+          "controller_shell_height_mm"
+        ],
+        "notes": [
+          "PCB envelope controls both the structure keepout and printed enclosure cavity."
+        ],
+        "resolvedValues": {
+          "controller_pcb_depth_mm": 70,
+          "controller_pcb_width_mm": 150,
+          "controller_shell_height_mm": 32
+        }
+      },
+      {
+        "id": "motor-guard",
+        "kind": "motion-electronic-print",
+        "systems": [
+          "structure",
+          "electronics",
+          "printing"
+        ],
+        "values": [
+          "motor_body_width_mm",
+          "motor_cover_height_mm"
+        ],
+        "notes": [
+          "Motor envelope controls mounting space and the non-structural finger guard."
+        ],
+        "resolvedValues": {
+          "motor_body_width_mm": 57,
+          "motor_cover_height_mm": 42
+        }
+      },
+      {
+        "id": "handset-enclosure",
+        "kind": "electronic-mechanical-print",
+        "systems": [
+          "structure",
+          "electronics",
+          "printing"
+        ],
+        "values": [
+          "handset_pcb_depth_mm",
+          "handset_pcb_width_mm",
+          "handset_shell_height_mm"
+        ],
+        "notes": [],
+        "resolvedValues": {
+          "handset_pcb_depth_mm": 45,
+          "handset_pcb_width_mm": 100,
+          "handset_shell_height_mm": 24
+        }
+      },
+      {
+        "id": "limit-switch-mount",
+        "kind": "control-mechanical-print",
+        "systems": [
+          "structure",
+          "electronics",
+          "printing"
+        ],
+        "values": [
+          "limit_bracket_depth_mm",
+          "limit_bracket_height_mm",
+          "limit_bracket_width_mm",
+          "limit_switch_width_mm"
+        ],
+        "notes": [],
+        "resolvedValues": {
+          "limit_bracket_depth_mm": 30,
+          "limit_bracket_height_mm": 28,
+          "limit_bracket_width_mm": 42,
+          "limit_switch_width_mm": 24
+        }
+      },
+      {
+        "id": "cable-routing",
+        "kind": "wiring-mechanical-print",
+        "systems": [
+          "structure",
+          "electronics",
+          "printing"
+        ],
+        "values": [
+          "cable_bundle_diameter_mm",
+          "cable_clip_depth_mm",
+          "cable_clip_height_mm",
+          "cable_clip_width_mm"
+        ],
+        "notes": [],
+        "resolvedValues": {
+          "cable_bundle_diameter_mm": 6,
+          "cable_clip_depth_mm": 18,
+          "cable_clip_height_mm": 16,
+          "cable_clip_width_mm": 28
+        }
+      }
+    ],
+    "links": [
+      {
+        "id": "controller-enclosure:structure:electronics",
+        "interface": "controller-enclosure",
+        "from": "structure",
+        "to": "electronics",
+        "values": [
+          "controller_pcb_depth_mm",
+          "controller_pcb_width_mm",
+          "controller_shell_height_mm"
+        ]
+      },
+      {
+        "id": "controller-enclosure:structure:printing",
+        "interface": "controller-enclosure",
+        "from": "structure",
+        "to": "printing",
+        "values": [
+          "controller_pcb_depth_mm",
+          "controller_pcb_width_mm",
+          "controller_shell_height_mm"
+        ]
+      },
+      {
+        "id": "controller-enclosure:electronics:printing",
+        "interface": "controller-enclosure",
+        "from": "electronics",
+        "to": "printing",
+        "values": [
+          "controller_pcb_depth_mm",
+          "controller_pcb_width_mm",
+          "controller_shell_height_mm"
+        ]
+      },
+      {
+        "id": "motor-guard:structure:electronics",
+        "interface": "motor-guard",
+        "from": "structure",
+        "to": "electronics",
+        "values": [
+          "motor_body_width_mm",
+          "motor_cover_height_mm"
+        ]
+      },
+      {
+        "id": "motor-guard:structure:printing",
+        "interface": "motor-guard",
+        "from": "structure",
+        "to": "printing",
+        "values": [
+          "motor_body_width_mm",
+          "motor_cover_height_mm"
+        ]
+      },
+      {
+        "id": "motor-guard:electronics:printing",
+        "interface": "motor-guard",
+        "from": "electronics",
+        "to": "printing",
+        "values": [
+          "motor_body_width_mm",
+          "motor_cover_height_mm"
+        ]
+      },
+      {
+        "id": "handset-enclosure:structure:electronics",
+        "interface": "handset-enclosure",
+        "from": "structure",
+        "to": "electronics",
+        "values": [
+          "handset_pcb_depth_mm",
+          "handset_pcb_width_mm",
+          "handset_shell_height_mm"
+        ]
+      },
+      {
+        "id": "handset-enclosure:structure:printing",
+        "interface": "handset-enclosure",
+        "from": "structure",
+        "to": "printing",
+        "values": [
+          "handset_pcb_depth_mm",
+          "handset_pcb_width_mm",
+          "handset_shell_height_mm"
+        ]
+      },
+      {
+        "id": "handset-enclosure:electronics:printing",
+        "interface": "handset-enclosure",
+        "from": "electronics",
+        "to": "printing",
+        "values": [
+          "handset_pcb_depth_mm",
+          "handset_pcb_width_mm",
+          "handset_shell_height_mm"
+        ]
+      },
+      {
+        "id": "limit-switch-mount:structure:electronics",
+        "interface": "limit-switch-mount",
+        "from": "structure",
+        "to": "electronics",
+        "values": [
+          "limit_bracket_depth_mm",
+          "limit_bracket_height_mm",
+          "limit_bracket_width_mm",
+          "limit_switch_width_mm"
+        ]
+      },
+      {
+        "id": "limit-switch-mount:structure:printing",
+        "interface": "limit-switch-mount",
+        "from": "structure",
+        "to": "printing",
+        "values": [
+          "limit_bracket_depth_mm",
+          "limit_bracket_height_mm",
+          "limit_bracket_width_mm",
+          "limit_switch_width_mm"
+        ]
+      },
+      {
+        "id": "limit-switch-mount:electronics:printing",
+        "interface": "limit-switch-mount",
+        "from": "electronics",
+        "to": "printing",
+        "values": [
+          "limit_bracket_depth_mm",
+          "limit_bracket_height_mm",
+          "limit_bracket_width_mm",
+          "limit_switch_width_mm"
+        ]
+      },
+      {
+        "id": "cable-routing:structure:electronics",
+        "interface": "cable-routing",
+        "from": "structure",
+        "to": "electronics",
+        "values": [
+          "cable_bundle_diameter_mm",
+          "cable_clip_depth_mm",
+          "cable_clip_height_mm",
+          "cable_clip_width_mm"
+        ]
+      },
+      {
+        "id": "cable-routing:structure:printing",
+        "interface": "cable-routing",
+        "from": "structure",
+        "to": "printing",
+        "values": [
+          "cable_bundle_diameter_mm",
+          "cable_clip_depth_mm",
+          "cable_clip_height_mm",
+          "cable_clip_width_mm"
+        ]
+      },
+      {
+        "id": "cable-routing:electronics:printing",
+        "interface": "cable-routing",
+        "from": "electronics",
+        "to": "printing",
+        "values": [
+          "cable_bundle_diameter_mm",
+          "cable_clip_depth_mm",
+          "cable_clip_height_mm",
+          "cable_clip_width_mm"
+        ]
+      }
+    ],
+    "assetLock": [
+      {
+        "ref": "allegro.acs724llctr-20ab-t@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "analog-devices.tmc5160a-ta@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "littelfuse.smcj33a@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "mean-well.lrs-350-24@1.0.0",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "omron.d2vw-01l1a-1m@1.0.2",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "schneider.xb4bs84425@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "sindri-custom.standing-desk-controller@1.0.0",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "sindri-custom.standing-desk-driver@1.0.0",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "sindri-custom.standing-desk-handset@1.0.0",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "sindri-reference.current-sensor-10a@1.0.0",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "sindri-reference.panel-pushbutton@1.0.0",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "st.stm32c011f6p6@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "st.stm32g474ret6@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "stepperonline.23hs45-4204d-e1000@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "tdk.icm-42688-p@1.0.3",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "ti.am26c32idr@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "ti.csd18540q5b@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "ti.lm76002rnpr@1.0.2",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "ti.sn74hcs74dr@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "ti.tlv75533pdbvr@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "vishay.wsk2512r0100fea@1.0.1",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "waveshare.0.96inch-oled-b@1.0.0",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "ref": "wokwi.mpu6050-module@1.0.0",
+        "domain": "electronics",
+        "status": "SELECTED_UNVERIFIED"
+      }
+    ],
+    "changedSystems": [],
+    "impactedSystems": [],
+    "status": "COMPILED"
+  }
+}

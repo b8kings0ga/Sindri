@@ -1,0 +1,10 @@
+schema_version: '1.0'
+kind: free-angle-bracket
+units: mm
+visual_fidelity: official-drawing-derived
+parameters:
+  plate_width_mm: 30
+  plate_length_mm: 38
+  thickness_mm: 5
+  pivot_diameter_mm: 8
+  preview_angle_deg: 24

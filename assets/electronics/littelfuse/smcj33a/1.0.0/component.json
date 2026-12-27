@@ -1,0 +1,60 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "littelfuse.smcj33a",
+  "capabilities": {
+    "interfaces": [
+      "power-protection"
+    ],
+    "pulse_power_w": 1500,
+    "standoff_voltage_v": 33
+  },
+  "category": "tvs-diode",
+  "description": "1.5 kW 33 V unidirectional TVS diode",
+  "files": [
+    {
+      "bytes": 9564,
+      "path": "appearance.webp",
+      "sha256": "90736c2806952299e0eb65a8035451a86164eecb1df6bd43c1544d91f9a6763e"
+    },
+    {
+      "bytes": 306,
+      "path": "symbol.svg",
+      "sha256": "ed9bdae064d4d80fab3541cfa6ae525be9184dcb0b4adffc7b9dda3ec9482f03"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 749,
+      "path": "sources.json",
+      "sha256": "44fd02c4f7f3d8ead545916340770c841e07fc84b838be97e39679102a090ea1"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Littelfuse",
+  "manufacturer_slug": "littelfuse",
+  "mechanical": {
+    "envelope_mm": [
+      7.11,
+      6.22,
+      2.62
+    ]
+  },
+  "mpn": "SMCJ33A",
+  "mpn_slug": "smcj33a",
+  "package": "DO-214AB",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Littelfuse",
+      "url": "https://www.littelfuse.com/products/overvoltage-protection/tvs-diodes/surface-mount/smcj/smcj33a"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

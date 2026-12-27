@@ -1,0 +1,7 @@
+(footprint "J1_footprint" (version 20240108) (generator "pcbnew") (layer "F.Cu")
+(attr through_hole)
+(fp_text reference "REF**" (at 0 0 0) (layer "F.SilkS") hide (effects (font (size 0.86 0.86) (thickness 0.13))))
+(fp_text value "J1_footprint" (at 0 0 0) (layer "F.Fab") hide (effects (font (size 0.86 0.86) (thickness 0.13))))
+(pad "1" thru_hole rect (at 0 0) (size 1.75 1.75) (drill 1) (layers "*.Cu" "*.Mask"))
+(pad "2" thru_hole circle (at 2.54 0) (size 1.75 1.75) (drill 1) (layers "*.Cu" "*.Mask"))
+)

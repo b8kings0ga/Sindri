@@ -1,0 +1,27 @@
+{
+  "coordinate_status": "SOURCE_EXTRACTED",
+  "electrical_status": "UNVERIFIED",
+  "pins": [
+    {
+      "name": "24V",
+      "x": 0.05333333,
+      "y": 0.31111111
+    },
+    {
+      "name": "GND",
+      "x": 0.05333333,
+      "y": 0.68888889
+    },
+    {
+      "name": "OUT",
+      "x": 0.94666667,
+      "y": 0.31111111
+    },
+    {
+      "name": "MOTOR",
+      "x": 0.94666667,
+      "y": 0.68888889
+    }
+  ],
+  "schema_version": "1.0"
+}

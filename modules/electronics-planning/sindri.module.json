@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schemas/module.schema.json",
+  "id": "engineering.electronics-planning",
+  "name": "Electronics Planning",
+  "version": "0.1.0",
+  "description": "Generate an auditable interactive low-voltage circuit, component BOM and validation package.",
+  "inputs": ["product.power", "product.motion", "product.controls", "product.safety_behaviors"],
+  "artifacts": ["plan.electronics_json", "bom.electronics_json", "viewer.electronics_json", "diagram.electronics_json", "catalog.electronics_components", "procurement.electronics_json", "lock.electronics_assets", "bundle.electronics", "validation.electronics"],
+  "commands": {
+    "generate": {
+      "argv": ["python3", "-I", "-S", "generate.py"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "test": {
+      "argv": ["python3", "-I", "-S", "-m", "unittest", "discover", "-s", "tests"],
+      "cwd": ".",
+      "effect": "artifacts"
+    }
+  },
+  "safety": {"physicalSideEffect": false, "humanApprovalRequired": false, "approvalBinding": []}
+}

@@ -1,0 +1,150 @@
+schema_version: "1.0"
+metadata:
+  name: Common T-slot demo catalog
+  currency: CNY
+  source: Demo hollow-envelope approximations and indicative relative costs; not supplier data.
+  verified: false
+
+material:
+  id: aluminum-6063-t5-demo
+  elastic_modulus_mpa: 69000
+  shear_modulus_mpa: 25800
+  poisson_ratio: 0.33
+  unit_weight_n_per_mm3: 0.0000265
+  yield_strength_mpa: 110
+  source: Demo-only generic 6063-T5 values; replace with supplier certificate.
+  verified: false
+
+profiles:
+  - id: profile-2020-demo
+    series: "2020"
+    width_mm: 20
+    depth_mm: 20
+    area_mm2: 144
+    iy_mm4: 7872
+    iz_mm4: 7872
+    torsion_j_mm4: 15744
+    extreme_y_mm: 10
+    extreme_z_mm: 10
+    mass_kg_per_m: 0.389
+    cost_cny_per_m: 25
+    max_stock_length_mm: 6000
+    source: 20 x 20 x 2 mm hollow-envelope demo approximation; not a T-slot supplier profile.
+    verified: false
+  - id: profile-2040-demo
+    series: "2040"
+    width_mm: 20
+    depth_mm: 40
+    area_mm2: 224
+    iy_mm4: 39595
+    iz_mm4: 10731
+    torsion_j_mm4: 50326
+    extreme_y_mm: 20
+    extreme_z_mm: 10
+    mass_kg_per_m: 0.605
+    cost_cny_per_m: 40
+    max_stock_length_mm: 6000
+    source: 20 x 40 x 2 mm hollow-envelope demo approximation; not a T-slot supplier profile.
+    verified: false
+  - id: profile-3030-demo
+    series: "3030"
+    width_mm: 30
+    depth_mm: 30
+    area_mm2: 224
+    iy_mm4: 29472
+    iz_mm4: 29472
+    torsion_j_mm4: 58944
+    extreme_y_mm: 15
+    extreme_z_mm: 15
+    mass_kg_per_m: 0.605
+    cost_cny_per_m: 48
+    max_stock_length_mm: 6000
+    source: 30 x 30 x 2 mm hollow-envelope demo approximation; not a T-slot supplier profile.
+    verified: false
+  - id: profile-4040-demo
+    series: "4040"
+    width_mm: 40
+    depth_mm: 40
+    area_mm2: 304
+    iy_mm4: 73365
+    iz_mm4: 73365
+    torsion_j_mm4: 146730
+    extreme_y_mm: 20
+    extreme_z_mm: 20
+    mass_kg_per_m: 0.821
+    cost_cny_per_m: 65
+    max_stock_length_mm: 6000
+    source: 40 x 40 x 2 mm hollow-envelope demo approximation; not a T-slot supplier profile.
+    verified: false
+
+connections:
+  - id: corner-2020-demo
+    kind: corner-bracket
+    compatible_series: ["2020"]
+    force_capacity_n: 1200
+    moment_capacity_nmm: 30000
+    translational_stiffness_n_per_mm: 10000
+    rotational_stiffness_nmm_per_rad: 150000
+    unit_cost_cny: 4
+    unit_mass_kg: 0.025
+    fastener_id: m5-t-nut-bolt-demo
+    fasteners_per_bracket: 4
+    source: Demo-only connection envelope; replace with supplier or coupon data.
+    verified: false
+  - id: corner-2040-demo
+    kind: corner-bracket
+    compatible_series: ["2040"]
+    force_capacity_n: 1800
+    moment_capacity_nmm: 60000
+    translational_stiffness_n_per_mm: 14000
+    rotational_stiffness_nmm_per_rad: 240000
+    unit_cost_cny: 6
+    unit_mass_kg: 0.04
+    fastener_id: m5-t-nut-bolt-demo
+    fasteners_per_bracket: 4
+    source: Demo-only connection envelope; replace with supplier or coupon data.
+    verified: false
+  - id: corner-3030-demo
+    kind: corner-bracket
+    compatible_series: ["3030"]
+    force_capacity_n: 3000
+    moment_capacity_nmm: 150000
+    translational_stiffness_n_per_mm: 20000
+    rotational_stiffness_nmm_per_rad: 500000
+    unit_cost_cny: 8
+    unit_mass_kg: 0.065
+    fastener_id: m6-t-nut-bolt-demo
+    fasteners_per_bracket: 4
+    source: Demo-only connection envelope; replace with supplier or coupon data.
+    verified: false
+  - id: corner-4040-demo
+    kind: corner-bracket
+    compatible_series: ["4040"]
+    force_capacity_n: 4500
+    moment_capacity_nmm: 260000
+    translational_stiffness_n_per_mm: 28000
+    rotational_stiffness_nmm_per_rad: 800000
+    unit_cost_cny: 12
+    unit_mass_kg: 0.1
+    fastener_id: m8-t-nut-bolt-demo
+    fasteners_per_bracket: 4
+    source: Demo-only connection envelope; replace with supplier or coupon data.
+    verified: false
+  - id: brace-gusset-demo
+    kind: diagonal-brace
+    compatible_series: ["2020", "2040", "3030", "4040"]
+    force_capacity_n: 2500
+    moment_capacity_nmm: 100000
+    translational_stiffness_n_per_mm: 18000
+    rotational_stiffness_nmm_per_rad: 350000
+    unit_cost_cny: 10
+    unit_mass_kg: 0.08
+    fastener_id: m6-t-nut-bolt-demo
+    fasteners_per_bracket: 4
+    source: Demo-only diagonal brace envelope; replace with supplier or coupon data.
+    verified: false
+
+fasteners:
+  - {id: m5-t-nut-bolt-demo, description: M5 T-nut and bolt set, unit_cost_cny: 0.8, unit_mass_kg: 0.008, source: Indicative demo item, verified: false}
+  - {id: m6-t-nut-bolt-demo, description: M6 T-nut and bolt set, unit_cost_cny: 1.0, unit_mass_kg: 0.012, source: Indicative demo item, verified: false}
+  - {id: m8-t-nut-bolt-demo, description: M8 T-nut and bolt set, unit_cost_cny: 1.5, unit_mass_kg: 0.02, source: Indicative demo item, verified: false}

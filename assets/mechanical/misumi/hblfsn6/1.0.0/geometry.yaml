@@ -1,0 +1,12 @@
+schema_version: '1.0'
+kind: corner-bracket
+units: mm
+visual_fidelity: official-drawing-derived
+parameters:
+  leg_length_mm: 28
+  width_mm: 20
+  thickness_mm: 4.5
+  hole_diameter_mm: 6.3
+  hole_center_offset_mm: 12
+  tab_height_mm: 0.7
+  tab_width_mm: 8

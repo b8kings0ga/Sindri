@@ -1,0 +1,60 @@
+{
+  "asset_id": "sindri-reference.euro30-wall-anchor-plate",
+  "category": "wall-anchor-plate",
+  "compatibility": "compatibility.yaml",
+  "description": "Representative anti-tip wall connection plate; substrate anchor remains project-specific.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 157,
+      "path": "geometry.yaml",
+      "sha256": "2a07b5bc439403f3b710a7fa4f0dc5b26f070f2eab92a03fb7631f1a5758cdff"
+    },
+    {
+      "bytes": 175,
+      "path": "engineering.yaml",
+      "sha256": "c2a64bb6e706ef3ddd8d730265f5f88f2560181a1c45994bcd9720cf8ca51ac3"
+    },
+    {
+      "bytes": 75,
+      "path": "compatibility.yaml",
+      "sha256": "72781b407eee90b36d061b6e249f68cccb2edd27341be30d8a65203bbcca3284"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 1492,
+      "path": "preview.glb",
+      "sha256": "65cf51a936cfc9e06f7ddd0fc2a3bdb7516cac482a6cb9febae3ba8a4e8af73e"
+    },
+    {
+      "bytes": 18436,
+      "path": "model.step",
+      "sha256": "dc81ba17de72417da89713494a201b7031d9ed3f6634a29e022646662a540c24"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Wall Anchor Plate",
+  "model_file": "model.step",
+  "model_slug": "euro30-wall-anchor-plate",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      80,
+      30,
+      3
+    ],
+    "series": "3030",
+    "slot_width_mm": 8
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 2,
+  "revision": 5,
+  "commands": [
+    {
+      "id": "structure",
+      "module": "engineering.structure-planning",
+      "command": "optimize-assembly",
+      "dependsOn": [],
+      "args": [
+        "../../projects/electronic-standing-desk/.sindri/inputs/structure.yaml",
+        "--out",
+        "artifacts/electronic-standing-desk/linked-v5"
+      ]
+    },
+    {
+      "id": "electronics",
+      "module": "engineering.electronics-planning",
+      "command": "generate",
+      "dependsOn": [],
+      "args": [
+        "../../projects/electronic-standing-desk/.sindri/inputs/electronics.json",
+        "--out",
+        "artifacts/electronic-standing-desk/linked-v5"
+      ]
+    },
+    {
+      "id": "printing-cad",
+      "module": "engineering.cad",
+      "command": "generate",
+      "dependsOn": [
+        "structure",
+        "electronics"
+      ],
+      "args": [
+        "../../projects/electronic-standing-desk/.sindri/inputs/cad.json",
+        "--out",
+        "artifacts/electronic-standing-desk/linked-v5"
+      ]
+    },
+    {
+      "id": "printing",
+      "module": "manufacturing.3d-printing",
+      "command": "package",
+      "dependsOn": [
+        "printing-cad"
+      ],
+      "args": [
+        "../../projects/electronic-standing-desk/.sindri/inputs/printing.json",
+        "--cad-manifest",
+        "../cad/artifacts/electronic-standing-desk/linked-v5/cad-manifest.json",
+        "--out",
+        "artifacts/electronic-standing-desk/linked-v5"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "optimization.structure_json",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/optimization.json"
+    },
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "plan.structure_json",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/plan.json"
+    },
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "bom.structure_json",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/bom.json"
+    },
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "cut_list.structure_csv",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/cut-list.csv"
+    },
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "assembly.structure_json",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/assembly.json"
+    },
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "preview.structure_glb",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/preview.glb"
+    },
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "model.fem_input",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/fem-input.yaml"
+    },
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "validation.structure_screening",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/screening.json"
+    },
+    {
+      "task": "build-structure",
+      "module": "engineering.structure-planning",
+      "type": "requirements.printed_connectors",
+      "path": "modules/structure-planning/artifacts/electronic-standing-desk/linked-v5/printed-requirements.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "plan.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/plan.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "bom.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/bom.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "viewer.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/electronics-viewer.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "diagram.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/diagram.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "catalog.electronics_components",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/component-catalog.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "procurement.electronics_json",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/procurement.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "lock.electronics_assets",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/asset-lock.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "bundle.electronics",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/electronics-kit.json"
+    },
+    {
+      "task": "build-electronics",
+      "module": "engineering.electronics-planning",
+      "type": "validation.electronics",
+      "path": "modules/electronics-planning/artifacts/electronic-standing-desk/linked-v5/validation.json"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "cad.step",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/model.step"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "mesh.stl",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/model.stl"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "mesh.3mf",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/model.3mf"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "preview.glb",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/model.glb"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "topology.cad_glb",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/.model.step.glb"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "manifest.cad",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/cad-manifest.json"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "inspection.cad",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/inspection.json"
+    },
+    {
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "snapshot.cad_png",
+      "path": "modules/cad/artifacts/electronic-standing-desk/linked-v5/snapshot.png"
+    },
+    {
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "manifest.printed_kit",
+      "path": "modules/3d-printing/artifacts/electronic-standing-desk/linked-v5/kit.json"
+    },
+    {
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "preview.glb",
+      "path": "modules/3d-printing/artifacts/electronic-standing-desk/linked-v5/preview.glb"
+    },
+    {
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "print.3mf",
+      "path": "modules/3d-printing/artifacts/electronic-standing-desk/linked-v5/print-kit.3mf"
+    },
+    {
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "validation.geometry",
+      "path": "modules/3d-printing/artifacts/electronic-standing-desk/linked-v5/validation.json"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+schema_version: '1.0'
+sources:
+- type: manufacturer-catalog-drawing
+  url: https://my.c.misumi-ec.com/book/en_sea_2014_msm_fa_02/pdf/0497.pdf
+  verified: true
+limitations:
+- Geometry is reconstructed from the official catalog drawing; fillets, threads and the pivot mechanism are simplified.
+- Connection capacity and stiffness are not published on the cited sheet and remain unverified.

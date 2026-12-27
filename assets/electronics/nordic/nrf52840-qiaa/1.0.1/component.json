@@ -1,0 +1,67 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "asset_id": "nordic.nrf52840-qiaa",
+  "capabilities": {
+    "cpu": "arm-cortex-m4f",
+    "interfaces": [
+      "bluetooth-le",
+      "thread",
+      "zigbee",
+      "ieee-802.15.4",
+      "spi",
+      "i2c",
+      "uart",
+      "usb"
+    ]
+  },
+  "category": "wireless-soc",
+  "description": "Bluetooth LE, Thread, Zigbee and 2.4 GHz multiprotocol SoC",
+  "files": [
+    {
+      "bytes": 4412,
+      "path": "appearance.webp",
+      "sha256": "7e73e0c6f82f560f861021b4639764b084794d7a422de58b7021e9f4e45926c2"
+    },
+    {
+      "bytes": 312,
+      "path": "symbol.svg",
+      "sha256": "bce82bdff574828d7a2a253d2047cf8d2a9ef63eb857f593eff147554444fd92"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 819,
+      "path": "sources.json",
+      "sha256": "82a57232cdb0d5f20d92d12253d9da57d6db6367b7450fb96f16d948b6d3d640"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Nordic Semiconductor",
+  "manufacturer_slug": "nordic",
+  "mechanical": {
+    "body_mm": [
+      7,
+      7
+    ],
+    "pin_count": 73
+  },
+  "mpn": "nRF52840-QIAA",
+  "mpn_slug": "nrf52840-qiaa",
+  "package": "aQFN73-7x7",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Nordic Semiconductor",
+      "url": "https://www.nordicsemi.com/products/nrf52840"
+    }
+  ],
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

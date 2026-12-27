@@ -1,0 +1,61 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "tdk.icm-42688-p",
+  "capabilities": {
+    "axis_count": 6,
+    "interfaces": [
+      "i2c",
+      "spi",
+      "interrupt"
+    ]
+  },
+  "category": "six-axis-imu",
+  "description": "Six-axis low-noise IMU",
+  "files": [
+    {
+      "bytes": 303294,
+      "path": "appearance.webp",
+      "sha256": "3f508d2e37248066d60ce7c58e531a08ba5c8a0f568e5aad44eb12c8e10655d7"
+    },
+    {
+      "bytes": 310,
+      "path": "symbol.svg",
+      "sha256": "1b38e7a3f28220640af625524ce2c8aed55a718b67251438b63bbeb685c9df53"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 754,
+      "path": "sources.json",
+      "sha256": "78e203ee4a0813b5fefa91a77b9f0386fdc8e6b8ddca4f53b19832f5488cdcb8"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "TDK InvenSense",
+  "manufacturer_slug": "tdk",
+  "mechanical": {
+    "envelope_mm": [
+      3,
+      2.5,
+      0.91
+    ]
+  },
+  "mpn": "ICM-42688-P",
+  "mpn_slug": "icm-42688-p",
+  "package": "LGA-14",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "TDK InvenSense",
+      "url": "https://www.invensense.tdk.com/en-us/products/6-axis/icm-42688-p"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

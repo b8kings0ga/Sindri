@@ -1,0 +1,1283 @@
+{
+  "schema_version": "1.0",
+  "variables_file": "../interfaces.json",
+  "design_id": "electronic-standing-desk",
+  "status": "DESIGNED_UNVERIFIED",
+  "asset_lock": "asset-lock.json",
+  "viewer": {
+    "schemaVersion": 1,
+    "id": "electronic-standing-desk",
+    "diagram": "diagram.json",
+    "viewer": {
+      "name": "Electronic Standing Desk",
+      "subtitle": "Dual-axis power, motion, sensing and safety network",
+      "partSizes": {
+        "wokwi-text": {
+          "width": 780,
+          "height": 24
+        },
+        "wokwi-pushbutton": {
+          "width": 58,
+          "height": 58
+        },
+        "wokwi-mpu6050": {
+          "width": 105,
+          "height": 150
+        },
+        "board-desk-psu": {
+          "width": 240,
+          "height": 140
+        },
+        "board-desk-controller": {
+          "width": 300,
+          "height": 260
+        },
+        "board-desk-driver": {
+          "width": 210,
+          "height": 150
+        },
+        "board-desk-motor": {
+          "width": 170,
+          "height": 170
+        },
+        "board-desk-sensor": {
+          "width": 150,
+          "height": 90
+        },
+        "board-desk-handset": {
+          "width": 210,
+          "height": 110
+        }
+      },
+      "instanceSizes": {
+        "limit_l_up": {"width": 100, "height": 70},
+        "limit_l_dn": {"width": 100, "height": 70},
+        "limit_r_up": {"width": 100, "height": 70},
+        "limit_r_dn": {"width": 100, "height": 70},
+        "estop": {"width": 110, "height": 90}
+      },
+      "boards": {},
+      "wiring": {
+        "boardPartIds": [
+          "psu",
+          "ctrl",
+          "drv_l",
+          "drv_r",
+          "motor_l",
+          "motor_r",
+          "sense_l",
+          "sense_r",
+          "handset"
+        ],
+        "sharedPins": [
+          "psu:24V",
+          "psu:GND",
+          "handset:GND"
+        ],
+        "groundPins": [
+          "psu:GND",
+          "ctrl:GND",
+          "drv_l:GND",
+          "drv_r:GND",
+          "sense_l:GND",
+          "sense_r:GND",
+          "handset:GND",
+          "imu:GND",
+          "motor_l:ENC_GND",
+          "motor_r:ENC_GND"
+        ],
+        "powerPins": [
+          "psu:24V",
+          "ctrl:24V",
+          "ctrl:3V3",
+          "drv_l:24V",
+          "drv_r:24V",
+          "sense_l:24V",
+          "sense_r:24V",
+          "handset:24V",
+          "imu:VCC"
+        ],
+        "partLabels": {
+          "psu": "24V PSU",
+          "ctrl": "STM32G4",
+          "drv_l": "DRIVER L",
+          "drv_r": "DRIVER R",
+          "motor_l": "MOTOR L",
+          "motor_r": "MOTOR R",
+          "sense_l": "CURRENT L",
+          "sense_r": "CURRENT R",
+        "handset": "HANDSET",
+        "imu": "IMU",
+        "limit_l_up": "LEFT UPPER LIMIT",
+        "limit_l_dn": "LEFT LOWER LIMIT",
+        "limit_r_up": "RIGHT UPPER LIMIT",
+        "limit_r_dn": "RIGHT LOWER LIMIT",
+        "estop": "EMERGENCY STOP"
+        },
+        "expectedConnections": [
+          [
+            "psu:24V",
+            "ctrl:24V"
+          ],
+          [
+            "psu:GND",
+            "ctrl:GND"
+          ],
+          [
+            "psu:24V",
+            "drv_l:24V"
+          ],
+          [
+            "psu:GND",
+            "drv_l:GND"
+          ],
+          [
+            "psu:24V",
+            "drv_r:24V"
+          ],
+          [
+            "psu:GND",
+            "drv_r:GND"
+          ],
+          [
+            "psu:24V",
+            "sense_l:24V"
+          ],
+          [
+            "psu:GND",
+            "sense_l:GND"
+          ],
+          [
+            "psu:24V",
+            "sense_r:24V"
+          ],
+          [
+            "psu:GND",
+            "sense_r:GND"
+          ],
+          [
+            "psu:24V",
+            "handset:24V"
+          ],
+          [
+            "psu:GND",
+            "handset:GND"
+          ],
+          [
+            "ctrl:3V3",
+            "imu:VCC"
+          ],
+          [
+            "psu:GND",
+            "imu:GND"
+          ],
+          [
+            "ctrl:STEP_L",
+            "drv_l:STEP"
+          ],
+          [
+            "ctrl:DIR_L",
+            "drv_l:DIR"
+          ],
+          [
+            "ctrl:EN_L",
+            "drv_l:EN"
+          ],
+          [
+            "ctrl:STEP_R",
+            "drv_r:STEP"
+          ],
+          [
+            "ctrl:DIR_R",
+            "drv_r:DIR"
+          ],
+          [
+            "ctrl:EN_R",
+            "drv_r:EN"
+          ],
+          [
+            "drv_l:A-",
+            "motor_l:A-"
+          ],
+          [
+            "drv_l:A+",
+            "motor_l:A+"
+          ],
+          [
+            "drv_l:B+",
+            "motor_l:B+"
+          ],
+          [
+            "drv_l:B-",
+            "motor_l:B-"
+          ],
+          [
+            "drv_r:A-",
+            "motor_r:A-"
+          ],
+          [
+            "drv_r:A+",
+            "motor_r:A+"
+          ],
+          [
+            "drv_r:B+",
+            "motor_r:B+"
+          ],
+          [
+            "drv_r:B-",
+            "motor_r:B-"
+          ],
+          [
+            "motor_l:ENC_A",
+            "ctrl:ENC_L_A"
+          ],
+          [
+            "motor_l:ENC_B",
+            "ctrl:ENC_L_B"
+          ],
+          [
+            "motor_l:ENC_GND",
+            "psu:GND"
+          ],
+          [
+            "motor_r:ENC_A",
+            "ctrl:ENC_R_A"
+          ],
+          [
+            "motor_r:ENC_B",
+            "ctrl:ENC_R_B"
+          ],
+          [
+            "motor_r:ENC_GND",
+            "psu:GND"
+          ],
+          [
+            "drv_l:SENSE",
+            "sense_l:MOTOR"
+          ],
+          [
+            "sense_l:OUT",
+            "ctrl:CUR_L"
+          ],
+          [
+            "drv_r:SENSE",
+            "sense_r:MOTOR"
+          ],
+          [
+            "sense_r:OUT",
+            "ctrl:CUR_R"
+          ],
+          [
+            "ctrl:SDA",
+            "imu:SDA"
+          ],
+          [
+            "ctrl:SCL",
+            "imu:SCL"
+          ],
+          [
+            "handset:TX",
+            "ctrl:HMI_RX"
+          ],
+          [
+            "handset:RX",
+            "ctrl:HMI_TX"
+          ],
+          [
+            "up_button:1.r",
+            "handset:BTN_UP"
+          ],
+          [
+            "up_button:2.r",
+            "handset:GND"
+          ],
+          [
+            "down_button:1.r",
+            "handset:BTN_DN"
+          ],
+          [
+            "down_button:2.r",
+            "handset:GND"
+          ],
+          [
+            "ctrl:LIM_L_UP",
+            "limit_l_up:COM"
+          ],
+          [
+            "limit_l_up:NC",
+            "psu:GND"
+          ],
+          [
+            "ctrl:LIM_L_DN",
+            "limit_l_dn:COM"
+          ],
+          [
+            "limit_l_dn:NC",
+            "psu:GND"
+          ],
+          [
+            "ctrl:LIM_R_UP",
+            "limit_r_up:COM"
+          ],
+          [
+            "limit_r_up:NC",
+            "psu:GND"
+          ],
+          [
+            "ctrl:LIM_R_DN",
+            "limit_r_dn:COM"
+          ],
+          [
+            "limit_r_dn:NC",
+            "psu:GND"
+          ],
+          [
+            "ctrl:ESTOP",
+            "estop:NC1"
+          ],
+          [
+            "estop:NC2",
+            "psu:GND"
+          ]
+        ]
+      }
+    }
+  },
+  "diagram": {
+    "version": 1,
+    "author": "Sindri Electronics Planning",
+    "editor": "sindri-viewer",
+    "parts": [
+      {
+        "type": "wokwi-text",
+        "id": "title",
+        "top": -70,
+        "left": 20,
+        "attrs": {
+          "text": "ELECTRONIC STANDING DESK / COMPLETE LOW-VOLTAGE SYSTEM",
+          "font-size": "20",
+          "color": "white"
+        }
+      },
+      {
+        "type": "board-desk-psu",
+        "id": "psu",
+        "top": 40,
+        "left": -380,
+        "attrs": {}
+      },
+      {
+        "type": "board-desk-controller",
+        "id": "ctrl",
+        "top": 0,
+        "left": -40,
+        "attrs": {}
+      },
+      {
+        "type": "board-desk-driver",
+        "id": "drv_l",
+        "top": -10,
+        "left": 390,
+        "attrs": {}
+      },
+      {
+        "type": "board-desk-driver",
+        "id": "drv_r",
+        "top": 230,
+        "left": 390,
+        "attrs": {}
+      },
+      {
+        "type": "board-desk-motor",
+        "id": "motor_l",
+        "top": -20,
+        "left": 730,
+        "attrs": {}
+      },
+      {
+        "type": "board-desk-motor",
+        "id": "motor_r",
+        "top": 230,
+        "left": 730,
+        "attrs": {}
+      },
+      {
+        "type": "board-desk-sensor",
+        "id": "sense_l",
+        "top": 450,
+        "left": 360,
+        "attrs": {}
+      },
+      {
+        "type": "board-desk-sensor",
+        "id": "sense_r",
+        "top": 570,
+        "left": 360,
+        "attrs": {}
+      },
+      {
+        "type": "wokwi-mpu6050",
+        "id": "imu",
+        "top": 400,
+        "left": -15,
+        "attrs": {}
+      },
+      {
+        "type": "board-desk-handset",
+        "id": "handset",
+        "top": 480,
+        "left": -350,
+        "attrs": {}
+      },
+      {
+        "type": "wokwi-pushbutton",
+        "id": "up_button",
+        "top": 640,
+        "left": -330,
+        "attrs": {
+          "color": "green",
+          "label": "UP"
+        }
+      },
+      {
+        "type": "wokwi-pushbutton",
+        "id": "down_button",
+        "top": 640,
+        "left": -240,
+        "attrs": {
+          "color": "blue",
+          "label": "DOWN"
+        }
+      },
+      {
+        "type": "wokwi-pushbutton",
+        "id": "limit_l_up",
+        "top": 780,
+        "left": -130,
+        "attrs": {
+          "color": "yellow",
+          "label": "L UP NC"
+        }
+      },
+      {
+        "type": "wokwi-pushbutton",
+        "id": "limit_l_dn",
+        "top": 780,
+        "left": 0,
+        "attrs": {
+          "color": "yellow",
+          "label": "L DN NC"
+        }
+      },
+      {
+        "type": "wokwi-pushbutton",
+        "id": "limit_r_up",
+        "top": 780,
+        "left": 130,
+        "attrs": {
+          "color": "yellow",
+          "label": "R UP NC"
+        }
+      },
+      {
+        "type": "wokwi-pushbutton",
+        "id": "limit_r_dn",
+        "top": 780,
+        "left": 260,
+        "attrs": {
+          "color": "yellow",
+          "label": "R DN NC"
+        }
+      },
+      {
+        "type": "wokwi-pushbutton",
+        "id": "estop",
+        "top": 770,
+        "left": 500,
+        "attrs": {
+          "color": "red",
+          "label": "E-STOP NC"
+        }
+      }
+    ],
+    "connections": [
+      [
+        "psu:24V",
+        "ctrl:24V",
+        "red",
+        []
+      ],
+      [
+        "psu:GND",
+        "ctrl:GND",
+        "black",
+        []
+      ],
+      [
+        "psu:24V",
+        "drv_l:24V",
+        "red",
+        []
+      ],
+      [
+        "psu:GND",
+        "drv_l:GND",
+        "black",
+        []
+      ],
+      [
+        "psu:24V",
+        "drv_r:24V",
+        "red",
+        []
+      ],
+      [
+        "psu:GND",
+        "drv_r:GND",
+        "black",
+        []
+      ],
+      [
+        "psu:24V",
+        "sense_l:24V",
+        "red",
+        []
+      ],
+      [
+        "psu:GND",
+        "sense_l:GND",
+        "black",
+        []
+      ],
+      [
+        "psu:24V",
+        "sense_r:24V",
+        "red",
+        []
+      ],
+      [
+        "psu:GND",
+        "sense_r:GND",
+        "black",
+        []
+      ],
+      [
+        "psu:24V",
+        "handset:24V",
+        "red",
+        []
+      ],
+      [
+        "psu:GND",
+        "handset:GND",
+        "black",
+        []
+      ],
+      [
+        "ctrl:3V3",
+        "imu:VCC",
+        "red",
+        []
+      ],
+      [
+        "psu:GND",
+        "imu:GND",
+        "black",
+        []
+      ],
+      [
+        "ctrl:STEP_L",
+        "drv_l:STEP",
+        "green",
+        []
+      ],
+      [
+        "ctrl:DIR_L",
+        "drv_l:DIR",
+        "blue",
+        []
+      ],
+      [
+        "ctrl:EN_L",
+        "drv_l:EN",
+        "yellow",
+        []
+      ],
+      [
+        "ctrl:STEP_R",
+        "drv_r:STEP",
+        "green",
+        []
+      ],
+      [
+        "ctrl:DIR_R",
+        "drv_r:DIR",
+        "blue",
+        []
+      ],
+      [
+        "ctrl:EN_R",
+        "drv_r:EN",
+        "yellow",
+        []
+      ],
+      [
+        "drv_l:A-",
+        "motor_l:A-",
+        "orange",
+        []
+      ],
+      [
+        "drv_l:A+",
+        "motor_l:A+",
+        "orange",
+        []
+      ],
+      [
+        "drv_l:B+",
+        "motor_l:B+",
+        "purple",
+        []
+      ],
+      [
+        "drv_l:B-",
+        "motor_l:B-",
+        "purple",
+        []
+      ],
+      [
+        "drv_r:A-",
+        "motor_r:A-",
+        "orange",
+        []
+      ],
+      [
+        "drv_r:A+",
+        "motor_r:A+",
+        "orange",
+        []
+      ],
+      [
+        "drv_r:B+",
+        "motor_r:B+",
+        "purple",
+        []
+      ],
+      [
+        "drv_r:B-",
+        "motor_r:B-",
+        "purple",
+        []
+      ],
+      [
+        "motor_l:ENC_A",
+        "ctrl:ENC_L_A",
+        "cyan",
+        []
+      ],
+      [
+        "motor_l:ENC_B",
+        "ctrl:ENC_L_B",
+        "cyan",
+        []
+      ],
+      [
+        "motor_l:ENC_GND",
+        "psu:GND",
+        "black",
+        []
+      ],
+      [
+        "motor_r:ENC_A",
+        "ctrl:ENC_R_A",
+        "cyan",
+        []
+      ],
+      [
+        "motor_r:ENC_B",
+        "ctrl:ENC_R_B",
+        "cyan",
+        []
+      ],
+      [
+        "motor_r:ENC_GND",
+        "psu:GND",
+        "black",
+        []
+      ],
+      [
+        "drv_l:SENSE",
+        "sense_l:MOTOR",
+        "orange",
+        []
+      ],
+      [
+        "sense_l:OUT",
+        "ctrl:CUR_L",
+        "cyan",
+        []
+      ],
+      [
+        "drv_r:SENSE",
+        "sense_r:MOTOR",
+        "orange",
+        []
+      ],
+      [
+        "sense_r:OUT",
+        "ctrl:CUR_R",
+        "cyan",
+        []
+      ],
+      [
+        "ctrl:SDA",
+        "imu:SDA",
+        "green",
+        []
+      ],
+      [
+        "ctrl:SCL",
+        "imu:SCL",
+        "blue",
+        []
+      ],
+      [
+        "handset:TX",
+        "ctrl:HMI_RX",
+        "green",
+        []
+      ],
+      [
+        "handset:RX",
+        "ctrl:HMI_TX",
+        "blue",
+        []
+      ],
+      [
+        "up_button:1.r",
+        "handset:BTN_UP",
+        "green",
+        []
+      ],
+      [
+        "up_button:2.r",
+        "handset:GND",
+        "black",
+        []
+      ],
+      [
+        "down_button:1.r",
+        "handset:BTN_DN",
+        "blue",
+        []
+      ],
+      [
+        "down_button:2.r",
+        "handset:GND",
+        "black",
+        []
+      ],
+      [
+        "ctrl:LIM_L_UP",
+        "limit_l_up:COM",
+        "yellow",
+        []
+      ],
+      [
+        "limit_l_up:NC",
+        "psu:GND",
+        "black",
+        []
+      ],
+      [
+        "ctrl:LIM_L_DN",
+        "limit_l_dn:COM",
+        "yellow",
+        []
+      ],
+      [
+        "limit_l_dn:NC",
+        "psu:GND",
+        "black",
+        []
+      ],
+      [
+        "ctrl:LIM_R_UP",
+        "limit_r_up:COM",
+        "yellow",
+        []
+      ],
+      [
+        "limit_r_up:NC",
+        "psu:GND",
+        "black",
+        []
+      ],
+      [
+        "ctrl:LIM_R_DN",
+        "limit_r_dn:COM",
+        "yellow",
+        []
+      ],
+      [
+        "limit_r_dn:NC",
+        "psu:GND",
+        "black",
+        []
+      ],
+      [
+        "ctrl:ESTOP",
+        "estop:NC1",
+        "red",
+        []
+      ],
+      [
+        "estop:NC2",
+        "psu:GND",
+        "black",
+        []
+      ]
+    ]
+  },
+  "bom": {
+    "categories": [
+      {
+        "id": "psu-24v",
+        "description": "24 V 350 W enclosed AC/DC supply",
+        "quantity": 1,
+        "rating": "220 VAC in / 24 VDC 14.6 A out",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "controller",
+        "description": "STM32G4 dual-axis safety controller",
+        "quantity": 1,
+        "rating": "24 V input, isolated USB/service",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "driver",
+        "description": "TMC5160 external-MOSFET stepper driver",
+        "quantity": 2,
+        "rating": "24 V, >=6 A peak target",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "motor",
+        "description": "NEMA23 stepper with differential encoder",
+        "quantity": 2,
+        "rating": "24 V bus, torque-speed selection pending",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "upper-limit",
+        "description": "sealed normally-closed upper limit switch",
+        "quantity": 2,
+        "rating": "24 V logic interface",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "lower-limit",
+        "description": "sealed normally-closed lower limit switch",
+        "quantity": 2,
+        "rating": "24 V logic interface",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "current-sense",
+        "description": "isolated motor-current sensor",
+        "quantity": 2,
+        "rating": ">=10 A bidirectional",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "imu",
+        "description": "3-axis IMU for collision and tilt detection",
+        "quantity": 1,
+        "rating": "I2C, >=200 Hz",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "handset",
+        "description": "height display, up/down, memories and child lock",
+        "quantity": 1,
+        "rating": "isolated low-voltage serial interface",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "e-stop",
+        "description": "normally-closed emergency stop loop",
+        "quantity": 1,
+        "rating": "removes both driver enables",
+        "status": "DESIGNED"
+      }
+    ],
+    "components": [
+      {
+        "id": "PS1",
+        "category": "psu-24v",
+        "description": "certified enclosed 24 V / 350 W AC-DC supply",
+        "quantity": 1,
+        "rating": "220 VAC input, 24 VDC 14.6 A output",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "J1",
+        "category": "psu-24v",
+        "description": "IEC C14 switched and fused inlet",
+        "quantity": 1,
+        "rating": "250 VAC, >=10 A, touch-safe",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "F1",
+        "category": "psu-24v",
+        "description": "time-delay mains cartridge fuse",
+        "quantity": 1,
+        "rating": "250 VAC, value set from PSU inrush data",
+        "status": "TO_VERIFY"
+      },
+      {
+        "id": "PE1",
+        "category": "psu-24v",
+        "description": "protective-earth stud, star washer and green/yellow lead",
+        "quantity": 1,
+        "rating": "dedicated chassis bond",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "EMI1",
+        "category": "psu-24v",
+        "description": "single-phase mains EMI filter",
+        "quantity": 1,
+        "rating": "250 VAC, >=6 A",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "F2-F3",
+        "category": "psu-24v",
+        "description": "independent left/right 24 V axis fuse",
+        "quantity": 2,
+        "rating": "DC rated, value set from motor current",
+        "status": "TO_VERIFY"
+      },
+      {
+        "id": "TVS1-TVS3",
+        "category": "psu-24v",
+        "description": "24 V bus transient suppressor",
+        "quantity": 3,
+        "rating": "33 V standoff class, pulse rating pending",
+        "status": "TO_VERIFY"
+      },
+      {
+        "id": "QRP1",
+        "category": "psu-24v",
+        "description": "reverse-polarity protection MOSFET stage",
+        "quantity": 1,
+        "rating": ">=40 V, >=20 A",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "PCB1",
+        "category": "controller",
+        "description": "four-layer motion and safety controller PCB",
+        "quantity": 1,
+        "rating": "${controller_pcb_width_mm} x ${controller_pcb_depth_mm} mm envelope, separated power/logic zones",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "U1",
+        "category": "controller",
+        "description": "STM32G474RET6 motion-control MCU",
+        "quantity": 1,
+        "rating": "170 MHz Cortex-M4F, 3.3 V",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "id": "U2",
+        "category": "controller",
+        "description": "24 V to 5 V synchronous buck regulator",
+        "quantity": 1,
+        "rating": ">=36 V input, >=2 A output",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "U3",
+        "category": "controller",
+        "description": "5 V to 3.3 V low-noise regulator",
+        "quantity": 1,
+        "rating": ">=500 mA",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "U4-U5",
+        "category": "controller",
+        "description": "differential encoder line receiver",
+        "quantity": 2,
+        "rating": "RS-422, A/B channels",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "K1",
+        "category": "controller",
+        "description": "dual-channel hardware driver-enable safety latch",
+        "quantity": 1,
+        "rating": "de-energize-to-stop",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "U6-U7",
+        "category": "driver",
+        "description": "TMC5160A external-MOSFET stepper controller/driver",
+        "quantity": 2,
+        "rating": "SPI, 24 V bus",
+        "status": "SELECTED_UNVERIFIED"
+      },
+      {
+        "id": "Q1-Q16",
+        "category": "driver",
+        "description": "N-channel bridge MOSFET",
+        "quantity": 16,
+        "rating": ">=40 V, low Rds(on), gate charge thermally reviewed",
+        "status": "TO_VERIFY"
+      },
+      {
+        "id": "RSH1-RSH4",
+        "category": "driver",
+        "description": "four-terminal phase-current shunt",
+        "quantity": 4,
+        "rating": "value/power set from final phase current",
+        "status": "TO_VERIFY"
+      },
+      {
+        "id": "M1-M2",
+        "category": "motor",
+        "description": "NEMA23 stepper motor with differential A/B encoder",
+        "quantity": 2,
+        "rating": "24 V bus; torque-speed curve pending",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "LS1-LS2",
+        "category": "upper-limit",
+        "description": "sealed snap-action NC upper limit switch",
+        "quantity": 2,
+        "rating": "positive-opening preferred",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "LS3-LS4",
+        "category": "lower-limit",
+        "description": "sealed snap-action NC lower limit switch",
+        "quantity": 2,
+        "rating": "positive-opening preferred",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "CS1-CS2",
+        "category": "current-sense",
+        "description": "isolated bidirectional motor-current sensor",
+        "quantity": 2,
+        "rating": ">=10 A, analog output",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "IMU1",
+        "category": "imu",
+        "description": "six-axis IMU module",
+        "quantity": 1,
+        "rating": "I2C, >=200 Hz, interrupt output",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "ES1",
+        "category": "e-stop",
+        "description": "latching mushroom normally-closed emergency-stop switch",
+        "quantity": 1,
+        "rating": "two NC contacts, twist release",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "HMI1",
+        "category": "handset",
+        "description": "handset low-power MCU",
+        "quantity": 1,
+        "rating": "3.3 V, watchdog and CRC serial",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "DISP1",
+        "category": "handset",
+        "description": "0.96 inch OLED height display",
+        "quantity": 1,
+        "rating": "128 x 64, 3.3 V",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "SW1-SW8",
+        "category": "handset",
+        "description": "up/down, memory and lock keypad switches",
+        "quantity": 8,
+        "rating": ">=100k cycle target",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "J2-J3",
+        "category": "motor",
+        "description": "locking motor phase connector",
+        "quantity": 2,
+        "rating": "4 pole, >=10 A per contact",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "J4-J5",
+        "category": "motor",
+        "description": "shielded encoder connector",
+        "quantity": 2,
+        "rating": "A+/A-/B+/B-/power/ground",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "J6-J9",
+        "category": "upper-limit",
+        "description": "locking limit-switch connector",
+        "quantity": 4,
+        "rating": "2 pole, keyed",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "J10",
+        "category": "handset",
+        "description": "locking handset connector",
+        "quantity": 1,
+        "rating": "power, ground, TX, RX",
+        "status": "SPECIFIED"
+      },
+      {
+        "id": "WH1",
+        "category": "controller",
+        "description": "labelled low-voltage harness set",
+        "quantity": 1,
+        "rating": "motor, encoder, limit, sensor and handset branches",
+        "status": "DESIGNED"
+      },
+      {
+        "id": "ENC1",
+        "category": "controller",
+        "description": "printed controller enclosure with metal mounting plate",
+        "quantity": 1,
+        "rating": "touch-safe low-voltage enclosure",
+        "status": "DESIGNED_UNVERIFIED"
+      }
+    ],
+    "category_parts": {
+      "psu-24v": [
+        "psu"
+      ],
+      "controller": [
+        "ctrl"
+      ],
+      "driver": [
+        "drv_l",
+        "drv_r"
+      ],
+      "motor": [
+        "motor_l",
+        "motor_r"
+      ],
+      "upper-limit": [
+        "limit_l_up",
+        "limit_r_up"
+      ],
+      "lower-limit": [
+        "limit_l_dn",
+        "limit_r_dn"
+      ],
+      "current-sense": [
+        "sense_l",
+        "sense_r"
+      ],
+      "imu": [
+        "imu"
+      ],
+      "handset": [
+        "handset",
+        "up_button",
+        "down_button"
+      ],
+      "e-stop": [
+        "estop"
+      ]
+    }
+  },
+  "plan": {
+    "mechanical_interfaces": {
+      "controller_pcb_width_mm": {"$var": "controller_pcb_width_mm"},
+      "controller_pcb_depth_mm": {"$var": "controller_pcb_depth_mm"},
+      "motor_body_width_mm": {"$var": "motor_body_width_mm"},
+      "handset_pcb_width_mm": {"$var": "handset_pcb_width_mm"},
+      "handset_pcb_depth_mm": {"$var": "handset_pcb_depth_mm"},
+      "limit_switch_width_mm": {"$var": "limit_switch_width_mm"},
+      "cable_bundle_diameter_mm": {"$var": "cable_bundle_diameter_mm"}
+    },
+    "architecture": {
+      "power": "220 VAC -> fused and PE-bonded enclosed 24 V PSU -> dual protected driver bus",
+      "control": "STM32G4 closes independent position loops from two differential motor encoders",
+      "safety": "Four NC limits and NC e-stop are monitored independently; e-stop removes both driver enables",
+      "sensing": "Two isolated current channels plus I2C IMU provide jam, collision and tilt evidence",
+      "interfaces": [
+        "dual step/dir/enable",
+        "dual A/B encoder",
+        "four NC limits",
+        "dual current",
+        "IMU I2C",
+        "isolated handset serial"
+      ]
+    },
+    "state_machine": [
+      "OFF",
+      "SELF_TEST",
+      "IDLE",
+      "MOVING_UP",
+      "MOVING_DOWN",
+      "CONTROLLED_STOP",
+      "FAULT_LATCHED"
+    ],
+    "faults": [
+      "encoder disagreement",
+      "overcurrent",
+      "limit conflict",
+      "tilt/collision",
+      "driver overtemperature",
+      "communication timeout",
+      "e-stop open"
+    ],
+    "engineering_notes": [
+      "The diagram is a complete system-level interconnect design, not a production PCB schematic.",
+      "Final motor winding, connector family, creepage, thermal design and supplier part numbers require electrical review.",
+      "Mains remains inside a certified enclosed PSU and is never simulated by Sindri."
+    ]
+  },
+  "validation": {
+    "required_part_ids": [
+      "limit_l_up",
+      "limit_l_dn",
+      "limit_r_up",
+      "limit_r_dn"
+    ],
+    "required_pin_refs": [
+      "ctrl:ENC_L_A",
+      "ctrl:ENC_L_B",
+      "ctrl:ENC_R_A",
+      "ctrl:ENC_R_B",
+      "ctrl:EN_L",
+      "ctrl:EN_R",
+      "ctrl:ESTOP"
+    ],
+    "unverified_checks": [
+      "supplier_ratings_verified",
+      "schematic_reviewed",
+      "prototype_tested"
+    ]
+  }
+}

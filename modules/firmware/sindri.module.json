@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schemas/module.schema.json",
+  "id": "engineering.firmware",
+  "name": "Firmware Engineering",
+  "version": "0.1.0",
+  "description": "Build hash-locked ESP32 firmware and prepare separately approved digital HIL runs.",
+  "inputs": ["firmware.sindri_yaml", "electronics.logical_nets", "electronics.asset_lock", "firmware.test_contract"],
+  "artifacts": ["manifest.firmware", "firmware.merged_bin", "firmware.application_bin", "firmware.partitions_bin", "firmware.elf", "firmware.map", "lock.firmware_source", "contract.firmware_test", "report.firmware_build", "report.firmware_hil"],
+  "commands": {
+    "validate": { "argv": ["node", "firmware-tool.mjs", "validate"], "cwd": ".", "effect": "read" },
+    "build": { "argv": ["node", "firmware-tool.mjs", "build"], "cwd": ".", "effect": "artifacts" },
+    "device-status": { "argv": ["node", "firmware-tool.mjs", "device-status"], "cwd": ".", "effect": "read" },
+    "run-prepare": { "argv": ["node", "firmware-tool.mjs", "run-prepare"], "cwd": ".", "effect": "artifacts" },
+    "run-approve": { "argv": ["node", "firmware-tool.mjs", "run-approve"], "cwd": ".", "effect": "physical" },
+    "run-status": { "argv": ["node", "firmware-tool.mjs", "run-status"], "cwd": ".", "effect": "read" },
+    "restore-prepare": { "argv": ["node", "firmware-tool.mjs", "restore-prepare"], "cwd": ".", "effect": "artifacts" },
+    "restore-approve": { "argv": ["node", "firmware-tool.mjs", "restore-approve"], "cwd": ".", "effect": "physical" },
+    "test": { "argv": ["npm", "test"], "cwd": ".", "effect": "artifacts" }
+  },
+  "safety": {
+    "physicalSideEffect": true,
+    "humanApprovalRequired": true,
+    "approvalBinding": ["deviceFingerprint", "fixtureFingerprint", "firmwareSha256", "testContractSha256", "backupSha256", "nonce", "expiresAt"]
+  }
+}

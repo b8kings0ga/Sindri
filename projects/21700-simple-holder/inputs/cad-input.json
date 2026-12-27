@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "source": "../model.py",
+  "sourceSha256": "5680be89d54aac5d08c4a849a585587051015b99e3129f5ecbf0fb70f1ed7983",
+  "parametersFile": "parameters.json",
+  "parts": [
+    {
+      "id": "cradle",
+      "quantity": 1,
+      "interface": "single flat-top 21700 cell with two M3 brass standoffs"
+    },
+    {
+      "id": "link-front",
+      "quantity": 1,
+      "interface": "M3 bridge, 8 mm hole pitch, neighbour at 44 mm centre pitch"
+    },
+    {
+      "id": "link-rear",
+      "quantity": 1,
+      "interface": "M3 bridge, 8 mm hole pitch, neighbour at 44 mm centre pitch"
+    }
+  ],
+  "lockedAssets": [],
+  "mesh": {
+    "linearDeflection": 0.02,
+    "angularDeflection": 0.05
+  }
+}

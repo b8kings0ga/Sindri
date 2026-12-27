@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "4177b964c71c6e884ad4fe8e236f86de27ad0ed546eb20b598e34d90d5c79ed4",
+    "height": 546,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 870
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "40d67261884eb473161392d33d97be3751b70a95c9de407a960579627f0e03c6",
+      "page_url": "https://www.waveshare.com/wiki/0.96inch_OLED_(B)",
+      "redistribution": "local-only",
+      "resource_url": "https://www.waveshare.com/w/upload/a/ab/0.96inch-OLED-B_l.jpg",
+      "retrieved_at": "2026-07-18T15:15:28.674230+00:00",
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

@@ -1,0 +1,788 @@
+schema_version: '1.0'
+kind: explicit-asset-assembly
+preset_ref: sindri.furniture.euro30-birch-cost-first@1.0.0
+metadata:
+  name: Two-post floor-to-ceiling wall shelving
+  intended_use: Indoor non-human-support wall-backed storage shelving
+  human_support: false
+envelope:
+  width_mm: 1800
+  depth_mm: 500
+  height_mm: 2400
+material_system:
+  frame_system_asset: sindri-reference.euro30-frame-system@1.1.0
+  panel_asset: sindri-reference.birch-marine-plywood-18@1.0.0
+  asset_overrides:
+    compression_jack: ganter.gn31-50-m12-60-b1-sk@1.0.1
+    wall_anchor: sindri-reference.euro30-wall-anchor-standoff@1.5.0
+  finish: natural
+installation:
+  adjustable_feet: true
+  ceiling_mount: true
+  ceiling_type: concrete-slab
+  wall_anchors: true
+  accessible_fastener_sides:
+    - front
+    - back
+    - left
+    - right
+    - bottom
+  wall_plane: depth-min
+manufacturing:
+  extrusion_stock_length_mm: 6000
+  saw_kerf_mm: 3
+  end_trim_mm: 1
+  max_transport_length_mm: 2400
+  sheet_width_mm: 1220
+  sheet_length_mm: 2440
+members:
+  - id: upright-left
+    role: upright
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm:
+      - 325.0
+      - 45.0
+      - !!float 475
+    end_mm:
+      - 325.0
+      - 2325.5
+      - !!float 475
+    start_inset_mm: 0
+    end_inset_mm: 0
+  - id: upright-right
+    role: upright
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm:
+      - 1475.0
+      - 45.0
+      - !!float 475
+    end_mm:
+      - 1475.0
+      - 2325.5
+      - !!float 475
+    start_inset_mm: 0
+    end_inset_mm: 0
+  - id: shelf-1-left-depth-rail
+    role: shelf-support
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [325.0, 700.0, 475.0]
+    end_mm: [325.0, 700.0, 25.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+  - id: shelf-1-right-depth-rail
+    role: shelf-support
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [1475.0, 700.0, 475.0]
+    end_mm: [1475.0, 700.0, 25.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+  - id: shelf-1-center-cross-rail
+    role: shelf-rail
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [325.0, 700.0, 250.0]
+    end_mm: [1475.0, 700.0, 250.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+  - id: shelf-2-left-depth-rail
+    role: shelf-support
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [325.0, 1300.0, 475.0]
+    end_mm: [325.0, 1300.0, 25.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+  - id: shelf-2-right-depth-rail
+    role: shelf-support
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [1475.0, 1300.0, 475.0]
+    end_mm: [1475.0, 1300.0, 25.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+  - id: shelf-2-center-cross-rail
+    role: shelf-rail
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [325.0, 1300.0, 250.0]
+    end_mm: [1475.0, 1300.0, 250.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+  - id: shelf-3-left-depth-rail
+    role: shelf-support
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [325.0, 1900.0, 475.0]
+    end_mm: [325.0, 1900.0, 25.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+  - id: shelf-3-right-depth-rail
+    role: shelf-support
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [1475.0, 1900.0, 475.0]
+    end_mm: [1475.0, 1900.0, 25.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+  - id: shelf-3-center-cross-rail
+    role: shelf-rail
+    asset_ref: sindri-reference.euro-3030-slot8@1.0.1
+    start_mm: [325.0, 1900.0, 250.0]
+    end_mm: [1475.0, 1900.0, 250.0]
+    start_inset_mm: 15
+    end_inset_mm: 15
+panels:
+  - id: shelf-panel-1
+    role: shelf-panel
+    asset_ref: sindri-reference.birch-marine-plywood-18@1.0.0
+    center_mm:
+      - 900.0
+      - 724.0
+      - !!float 230
+    extents_mm:
+      - 1800.0
+      - 18.0
+      - 460.0
+    grain_direction: free
+  - id: shelf-panel-2
+    role: shelf-panel
+    asset_ref: sindri-reference.birch-marine-plywood-18@1.0.0
+    center_mm:
+      - 900.0
+      - 1324.0
+      - !!float 230
+    extents_mm:
+      - 1800.0
+      - 18.0
+      - 460.0
+    grain_direction: free
+  - id: shelf-panel-3
+    role: shelf-panel
+    asset_ref: sindri-reference.birch-marine-plywood-18@1.0.0
+    center_mm:
+      - 900.0
+      - 1924.0
+      - !!float 230
+    extents_mm:
+      - 1800.0
+      - 18.0
+      - 460.0
+    grain_direction: free
+joints:
+  - id: joint-001
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-1-left-depth-rail
+      - upright-left
+    position_mm: [325.0, 700.0, 475.0]
+    rail_axis: 2
+    support_axis: 1
+    normal_axis: 0
+    rail_sign: -1
+    support_sign: -1
+    normal_sign: 1
+    accessible_side: right
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-002
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-1-right-depth-rail
+      - upright-right
+    position_mm: [1475.0, 700.0, 475.0]
+    rail_axis: 2
+    support_axis: 1
+    normal_axis: 0
+    rail_sign: -1
+    support_sign: -1
+    normal_sign: -1
+    accessible_side: left
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-013
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-1-center-cross-rail
+      - shelf-1-left-depth-rail
+    position_mm: [325.0, 700.0, 250.0]
+    rail_axis: 0
+    support_axis: 2
+    normal_axis: 1
+    rail_sign: 1
+    support_sign: 1
+    normal_sign: -1
+    accessible_side: bottom
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-014
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-1-center-cross-rail
+      - shelf-1-right-depth-rail
+    position_mm: [1475.0, 700.0, 250.0]
+    rail_axis: 0
+    support_axis: 2
+    normal_axis: 1
+    rail_sign: -1
+    support_sign: 1
+    normal_sign: -1
+    accessible_side: bottom
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-015
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-2-left-depth-rail
+      - upright-left
+    position_mm: [325.0, 1300.0, 475.0]
+    rail_axis: 2
+    support_axis: 1
+    normal_axis: 0
+    rail_sign: -1
+    support_sign: -1
+    normal_sign: 1
+    accessible_side: right
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-016
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-2-right-depth-rail
+      - upright-right
+    position_mm: [1475.0, 1300.0, 475.0]
+    rail_axis: 2
+    support_axis: 1
+    normal_axis: 0
+    rail_sign: -1
+    support_sign: -1
+    normal_sign: -1
+    accessible_side: left
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-027
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-2-center-cross-rail
+      - shelf-2-left-depth-rail
+    position_mm: [325.0, 1300.0, 250.0]
+    rail_axis: 0
+    support_axis: 2
+    normal_axis: 1
+    rail_sign: 1
+    support_sign: 1
+    normal_sign: -1
+    accessible_side: bottom
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-028
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-2-center-cross-rail
+      - shelf-2-right-depth-rail
+    position_mm: [1475.0, 1300.0, 250.0]
+    rail_axis: 0
+    support_axis: 2
+    normal_axis: 1
+    rail_sign: -1
+    support_sign: 1
+    normal_sign: -1
+    accessible_side: bottom
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-029
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-3-left-depth-rail
+      - upright-left
+    position_mm: [325.0, 1900.0, 475.0]
+    rail_axis: 2
+    support_axis: 1
+    normal_axis: 0
+    rail_sign: -1
+    support_sign: -1
+    normal_sign: 1
+    accessible_side: right
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-030
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-3-right-depth-rail
+      - upright-right
+    position_mm: [1475.0, 1900.0, 475.0]
+    rail_axis: 2
+    support_axis: 1
+    normal_axis: 0
+    rail_sign: -1
+    support_sign: -1
+    normal_sign: -1
+    accessible_side: left
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-041
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-3-center-cross-rail
+      - shelf-3-left-depth-rail
+    position_mm: [325.0, 1900.0, 250.0]
+    rail_axis: 0
+    support_axis: 2
+    normal_axis: 1
+    rail_sign: 1
+    support_sign: 1
+    normal_sign: -1
+    accessible_side: bottom
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+  - id: joint-042
+    asset_ref: misumi.hblfsn6@1.0.0
+    member_ids:
+      - shelf-3-center-cross-rail
+      - shelf-3-right-depth-rail
+    position_mm: [1475.0, 1900.0, 250.0]
+    rail_axis: 0
+    support_axis: 2
+    normal_axis: 1
+    rail_sign: -1
+    support_sign: 1
+    normal_sign: -1
+    accessible_side: bottom
+    bolt_asset_ref: misumi.cbm6-12@1.0.0
+    t_nut_asset_ref: misumi.hntt6-6@1.0.0
+    fastener_quantity: 2
+    t_nut_quantity: 2
+hardware:
+  - asset_ref: misumi.hblfsn6@1.0.0
+    quantity: 12
+    reason: Two brackets connect the side depth rails to the uprights and two brackets connect the center cross rail to the side depth rails on each shelf.
+  - asset_ref: misumi.cbm6-12@1.0.0
+    quantity: 24
+    reason: Two M6 socket screws per declared HBLFSN6 bracket.
+  - asset_ref: misumi.hntt6-6@1.0.0
+    quantity: 24
+    reason: Two M6 slot nuts per declared HBLFSN6 bracket.
+  - asset_ref: sindri-reference.euro30-panel-bracket@1.0.0
+    quantity: 18
+    reason: Six panel brackets per shelf panel; supplier-neutral and load-unverified.
+  - asset_ref: sindri-reference.euro30-m8-leveling-foot@1.0.0
+    quantity: 2
+    reason: One adjustable foot under each floor-to-ceiling upright.
+  - asset_ref: ganter.gn31-50-m12-60-b1-sk@1.0.1
+    quantity: 2
+    reason: One official-drawing-derived Ganter GN 31-50-M12-60-B1-SK foot per upright, inverted against a confirmed concrete slab.
+  - asset_ref: sindri-reference.euro30-wall-anchor-standoff@1.5.0
+    quantity: 6
+    reason: Two round wall feet anchor the left and right rear nodes of each shelf to the declared depth-min wall plane; substrate anchors remain project-specific.
+hardware_instances:
+  - id: floor-foot-left
+    asset_ref: sindri-reference.euro30-m8-leveling-foot@1.0.0
+    role: leveling-foot
+    position_mm:
+      - 325.0
+      - 6.0
+      - !!float 475
+    rotation_deg_xyz:
+      - -90
+      - 0
+      - 0
+  - id: floor-foot-right
+    asset_ref: sindri-reference.euro30-m8-leveling-foot@1.0.0
+    role: leveling-foot
+    position_mm:
+      - 1475.0
+      - 6.0
+      - !!float 475
+    rotation_deg_xyz:
+      - -90
+      - 0
+      - 0
+  - id: ceiling-jack-left
+    asset_ref: ganter.gn31-50-m12-60-b1-sk@1.0.1
+    role: compression-jack
+    position_mm:
+      - 325.0
+      - 2385.5
+      - !!float 475
+    rotation_deg_xyz:
+      - 90
+      - 0
+      - 0
+  - id: ceiling-jack-right
+    asset_ref: ganter.gn31-50-m12-60-b1-sk@1.0.1
+    role: compression-jack
+    position_mm:
+      - 1475.0
+      - 2385.5
+      - !!float 475
+    rotation_deg_xyz:
+      - 90
+      - 0
+      - 0
+  - id: wall-foot-shelf-1-left
+    asset_ref: sindri-reference.euro30-wall-anchor-standoff@1.5.0
+    role: wall-anchor
+    position_mm:
+      - 327.0
+      - 700.0
+      - 4.0
+    rotation_deg_xyz:
+      - 180
+      - 0
+      - 0
+  - id: wall-foot-shelf-1-right
+    asset_ref: sindri-reference.euro30-wall-anchor-standoff@1.5.0
+    role: wall-anchor
+    position_mm:
+      - 1473.0
+      - 700.0
+      - 4.0
+    rotation_deg_xyz:
+      - 180
+      - 0
+      - 0
+  - id: wall-foot-shelf-2-left
+    asset_ref: sindri-reference.euro30-wall-anchor-standoff@1.5.0
+    role: wall-anchor
+    position_mm:
+      - 327.0
+      - 1300.0
+      - 4.0
+    rotation_deg_xyz:
+      - 180
+      - 0
+      - 0
+  - id: wall-foot-shelf-2-right
+    asset_ref: sindri-reference.euro30-wall-anchor-standoff@1.5.0
+    role: wall-anchor
+    position_mm:
+      - 1473.0
+      - 1300.0
+      - 4.0
+    rotation_deg_xyz:
+      - 180
+      - 0
+      - 0
+  - id: wall-foot-shelf-3-left
+    asset_ref: sindri-reference.euro30-wall-anchor-standoff@1.5.0
+    role: wall-anchor
+    position_mm:
+      - 327.0
+      - 1900.0
+      - 4.0
+    rotation_deg_xyz:
+      - 180
+      - 0
+      - 0
+  - id: wall-foot-shelf-3-right
+    asset_ref: sindri-reference.euro30-wall-anchor-standoff@1.5.0
+    role: wall-anchor
+    position_mm:
+      - 1473.0
+      - 1900.0
+      - 4.0
+    rotation_deg_xyz:
+      - 180
+      - 0
+      - 0
+mounting_points:
+  - id: floor-foot-left-support
+    position_mm:
+      - 325.0
+      - 45.0
+      - !!float 475
+    interface: leveling-foot-translation
+  - id: floor-foot-right-support
+    position_mm:
+      - 1475.0
+      - 45.0
+      - !!float 475
+    interface: leveling-foot-translation
+  - id: ceiling-jack-left-support
+    position_mm:
+      - 325.0
+      - 2325.5
+      - !!float 475
+    interface: compression-jack-vertical
+  - id: ceiling-jack-right-support
+    position_mm:
+      - 1475.0
+      - 2325.5
+      - !!float 475
+    interface: compression-jack-vertical
+  - id: wall-anchor-shelf-1-left
+    position_mm:
+      - 325.0
+      - 700.0
+      - 25.0
+    interface: wall-anchor-translation
+  - id: wall-anchor-shelf-1-right
+    position_mm:
+      - 1475.0
+      - 700.0
+      - 25.0
+    interface: wall-anchor-translation
+  - id: wall-anchor-shelf-2-left
+    position_mm:
+      - 325.0
+      - 1300.0
+      - 25.0
+    interface: wall-anchor-translation
+  - id: wall-anchor-shelf-2-right
+    position_mm:
+      - 1475.0
+      - 1300.0
+      - 25.0
+    interface: wall-anchor-translation
+  - id: wall-anchor-shelf-3-left
+    position_mm:
+      - 325.0
+      - 1900.0
+      - 25.0
+    interface: wall-anchor-translation
+  - id: wall-anchor-shelf-3-right
+    position_mm:
+      - 1475.0
+      - 1900.0
+      - 25.0
+    interface: wall-anchor-translation
+loads:
+  - id: shelf-1-left-front-service-load
+    position_mm: [325.0, 700.0, 400.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-1-left-rear-service-load
+    position_mm: [325.0, 700.0, 100.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-1-center-left-service-load
+    position_mm: [600.0, 700.0, 250.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-1-center-right-service-load
+    position_mm: [1200.0, 700.0, 250.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-1-right-front-service-load
+    position_mm: [1475.0, 700.0, 400.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-1-right-rear-service-load
+    position_mm: [1475.0, 700.0, 100.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-2-left-front-service-load
+    position_mm: [325.0, 1300.0, 400.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-2-left-rear-service-load
+    position_mm: [325.0, 1300.0, 100.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-2-center-left-service-load
+    position_mm: [600.0, 1300.0, 250.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-2-center-right-service-load
+    position_mm: [1200.0, 1300.0, 250.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-2-right-front-service-load
+    position_mm: [1475.0, 1300.0, 400.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-2-right-rear-service-load
+    position_mm: [1475.0, 1300.0, 100.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-3-left-front-service-load
+    position_mm: [325.0, 1900.0, 400.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-3-left-rear-service-load
+    position_mm: [325.0, 1900.0, 100.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-3-center-left-service-load
+    position_mm: [600.0, 1900.0, 250.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-3-center-right-service-load
+    position_mm: [1200.0, 1900.0, 250.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-3-right-front-service-load
+    position_mm: [1475.0, 1900.0, 400.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+  - id: shelf-3-right-rear-service-load
+    position_mm: [1475.0, 1900.0, 100.0]
+    force_n: [0, -50, 0]
+    description: One-sixth of the representative 300 N uniformly distributed shelf load; verify physically.
+assembly_steps:
+  - id: verify-cuts
+    title: 核对型材与三块层板下料，去毛刺并标记每个连接点
+    depends_on: []
+    member_ids:
+      - upright-left
+      - upright-right
+      - shelf-1-left-depth-rail
+      - shelf-1-right-depth-rail
+      - shelf-1-center-cross-rail
+      - shelf-2-left-depth-rail
+      - shelf-2-right-depth-rail
+      - shelf-2-center-cross-rail
+      - shelf-3-left-depth-rail
+      - shelf-3-right-depth-rail
+      - shelf-3-center-cross-rail
+      - shelf-panel-1
+      - shelf-panel-2
+      - shelf-panel-3
+    joint_ids: []
+  - id: install-uprights
+    title: 在层板前沿安装两根通高立柱、调平脚和顶部顶紧件
+    depends_on:
+      - verify-cuts
+    member_ids:
+      - upright-left
+      - upright-right
+    joint_ids: []
+    hardware_instance_ids:
+      - floor-foot-left
+      - floor-foot-right
+      - ceiling-jack-left
+      - ceiling-jack-right
+  - id: assemble-shelf-1
+    title: 组装第 1 层水平层架，前沿连接立柱，后沿左右节点连接墙撑
+    depends_on:
+      - install-uprights
+    member_ids:
+      - shelf-1-left-depth-rail
+      - shelf-1-right-depth-rail
+      - shelf-1-center-cross-rail
+    joint_ids:
+      - joint-001
+      - joint-002
+      - joint-013
+      - joint-014
+    hardware_instance_ids:
+      - wall-foot-shelf-1-left
+      - wall-foot-shelf-1-right
+  - id: assemble-shelf-2
+    title: 组装第 2 层水平层架，前沿连接立柱，后沿左右节点连接墙撑
+    depends_on:
+      - assemble-shelf-1
+    member_ids:
+      - shelf-2-left-depth-rail
+      - shelf-2-right-depth-rail
+      - shelf-2-center-cross-rail
+    joint_ids:
+      - joint-015
+      - joint-016
+      - joint-027
+      - joint-028
+    hardware_instance_ids:
+      - wall-foot-shelf-2-left
+      - wall-foot-shelf-2-right
+  - id: assemble-shelf-3
+    title: 组装第 3 层水平层架，前沿连接立柱，后沿左右节点连接墙撑
+    depends_on:
+      - assemble-shelf-2
+    member_ids:
+      - shelf-3-left-depth-rail
+      - shelf-3-right-depth-rail
+      - shelf-3-center-cross-rail
+    joint_ids:
+      - joint-029
+      - joint-030
+      - joint-041
+      - joint-042
+    hardware_instance_ids:
+      - wall-foot-shelf-3-left
+      - wall-foot-shelf-3-right
+  - id: install-panels
+    title: 安装三块18毫米桦木海洋板层板并复核前沿水平度
+    depends_on:
+      - assemble-shelf-3
+    member_ids:
+      - shelf-panel-1
+      - shelf-panel-2
+      - shelf-panel-3
+    joint_ids: []
+  - id: anchor-and-tension
+    title: 按墙体基层选择锚栓，锁紧墙连接板后仅对实体楼板施加顶部顶紧
+    depends_on:
+      - install-panels
+    member_ids:
+      - upright-left
+      - upright-right
+    joint_ids: []
+  - id: proof-check
+    title: 空载复核角码与墙锚，再逐层进行受控试载；未验证前不得按额定储物载荷使用
+    depends_on:
+      - anchor-and-tension
+    member_ids:
+      - upright-left
+      - upright-right
+      - shelf-1-left-depth-rail
+      - shelf-1-right-depth-rail
+      - shelf-1-center-cross-rail
+      - shelf-2-left-depth-rail
+      - shelf-2-right-depth-rail
+      - shelf-2-center-cross-rail
+      - shelf-3-left-depth-rail
+      - shelf-3-right-depth-rail
+      - shelf-3-center-cross-rail
+      - shelf-panel-1
+      - shelf-panel-2
+      - shelf-panel-3
+    joint_ids:
+      - joint-001
+      - joint-002
+      - joint-013
+      - joint-014
+      - joint-015
+      - joint-016
+      - joint-027
+      - joint-028
+      - joint-029
+      - joint-030
+      - joint-041
+      - joint-042
+    hardware_instance_ids:
+      - floor-foot-left
+      - floor-foot-right
+      - ceiling-jack-left
+      - ceiling-jack-right
+      - wall-foot-shelf-1-left
+      - wall-foot-shelf-1-right
+      - wall-foot-shelf-2-left
+      - wall-foot-shelf-2-right
+      - wall-foot-shelf-3-left
+      - wall-foot-shelf-3-right
+engineering_notes:
+  - No back panel is used; the only floor-to-ceiling members are the two front-edge uprights.
+  - The physical wall is the depth-min plane at z=0. The two floor-to-ceiling uprights are on the opposite, front edge at z=475, so each shelf spans between the wall side and upright side.
+  - Each rectangular shelf panel is 1800 x 460 mm and is centered over the 1200 mm-wide I-frame. It rests on both side depth rails and the center cross rail, with approximately 310 mm of unsupported cantilever beyond each rail's outside face.
+  - "Each shelf uses the rotated plan-view I-shaped support: full-depth rails at the left and right edges plus one full-width center cross rail. The depth rails span directly from the two front uprights to the two rear wall supports."
+  - The two 3030 uprights and wall supports retain their 1150 mm center-to-center spacing and are centered within the 1800 mm shelf width; the uprights remain 25 mm behind the shelf front envelope face.
+  - Each wall support includes a modeled 50 mm round wall foot, central metal standoff and visible U-clamp around the rear rail; select the two flange anchors after inspecting the actual wall substrate.
+  - The ceiling feet use official-drawing-derived Ganter GN 31-50-M12-60-B1-SK dimensions; inverted compression use and the M12 profile-end adapter still require project verification.
+  - Compression feet are permitted only against a confirmed concrete slab and do not replace wall anchoring.
+  - Shelf panel fasteners and all generic structural capacities remain unverified pending supplier data and controlled proof loading.
+  - The FEM beam model applies the representative 300 N shelf load to the supported frame nodes; it does not validate concentrated loads placed on the unsupported 310 mm panel overhangs.

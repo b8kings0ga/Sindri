@@ -1,0 +1,58 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "sindri-custom.standing-desk-controller",
+  "capabilities": {
+    "interfaces": [
+      "step-dir",
+      "encoder",
+      "i2c",
+      "uart",
+      "safety-input"
+    ],
+    "voltage_v": 24
+  },
+  "category": "controller-board",
+  "description": "",
+  "files": [
+    {
+      "bytes": 3476,
+      "path": "appearance.webp",
+      "sha256": "0e9b9df4870103ad9c7232c9efe351b5813464f287cac977f5d6b90efeaaf325"
+    },
+    {
+      "bytes": 754,
+      "path": "symbol.svg",
+      "sha256": "bf8af0229e0baea7d3c2ead103ccff7f5fa194a4d81df903d4104e14fa99e23c"
+    },
+    {
+      "bytes": 2046,
+      "path": "pins.json",
+      "sha256": "fde3567d01a11ead1b4a40293fe246f209912470e346990f1dfe5da9473fd5e2"
+    },
+    {
+      "bytes": 492,
+      "path": "sources.json",
+      "sha256": "2a71f042f84ee49fa5a49b6a06db8b09bf7b7c536a7116d9a3b0f561fd0a0fdd"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Sindri Custom",
+  "manufacturer_slug": "sindri-custom",
+  "mechanical": {
+    "envelope_mm": [
+      120,
+      95,
+      28
+    ]
+  },
+  "mpn": "STANDING-DESK-CONTROLLER",
+  "mpn_slug": "standing-desk-controller",
+  "package": "assembly",
+  "pins": "pins.json",
+  "procurement": [],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

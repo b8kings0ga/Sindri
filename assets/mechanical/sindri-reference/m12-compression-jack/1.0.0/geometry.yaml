@@ -1,0 +1,9 @@
+schema_version: '1.0'
+kind: compression-jack
+units: mm
+visual_fidelity: representative
+parameters:
+  stem_diameter_mm: 12
+  adjustment_length_mm: 80
+  pad_diameter_mm: 100
+  pad_thickness_mm: 8

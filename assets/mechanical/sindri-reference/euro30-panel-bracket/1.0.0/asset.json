@@ -1,0 +1,60 @@
+{
+  "asset_id": "sindri-reference.euro30-panel-bracket",
+  "category": "panel-bracket",
+  "compatibility": "compatibility.yaml",
+  "description": "Representative slot-8 bracket for attaching rectangular sheet panels.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 171,
+      "path": "geometry.yaml",
+      "sha256": "2a116e4e44babe1b2866c01909c1edb773768aa07912990a071cf8d569cc5e39"
+    },
+    {
+      "bytes": 175,
+      "path": "engineering.yaml",
+      "sha256": "1db8c14a2eabe92bc7f293f66916090c8719c688e8743ebe7cab198caa9f4d59"
+    },
+    {
+      "bytes": 75,
+      "path": "compatibility.yaml",
+      "sha256": "72781b407eee90b36d061b6e249f68cccb2edd27341be30d8a65203bbcca3284"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 236968,
+      "path": "preview.glb",
+      "sha256": "9c5ecbde7455cf49a31d35825ff88ac17bd4bf05c851b5509b17b83787fd20ff"
+    },
+    {
+      "bytes": 44466,
+      "path": "model.step",
+      "sha256": "21429bfacd37d2082b26491736301bb346dd35c71ffa8b97b1f818a9f42c54b7"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Panel Bracket",
+  "model_file": "model.step",
+  "model_slug": "euro30-panel-bracket",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      20,
+      18,
+      20
+    ],
+    "series": "3030",
+    "slot_width_mm": 8
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

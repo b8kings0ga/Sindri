@@ -1,0 +1,52 @@
+{
+  "asset_id": "bosch.bme280",
+  "revision": "1.0.1",
+  "manufacturer": "Bosch Sensortec",
+  "manufacturer_slug": "bosch",
+  "mpn": "BME280",
+  "mpn_slug": "bme280",
+  "category": "environmental-sensor",
+  "package": "LGA8-2.5x2.5",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "Digital humidity, barometric pressure and temperature sensor",
+  "capabilities": {
+    "interfaces": ["i2c", "spi"],
+    "measurements": ["humidity", "pressure", "temperature"]
+  },
+  "mechanical": {
+    "envelope_mm": [2.5, 2.5, 0.93],
+    "pin_count": 8
+  },
+  "source": {
+    "page_url": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bme280-ds002.pdf",
+    "type": "manufacturer-package-data-derived",
+    "redistribution": "local-only",
+    "selection": {
+      "subject_match": "exact",
+      "image_role": "package",
+      "view": "orthographic-top",
+      "review": "official-datasheet-cross-check"
+    }
+  },
+  "render": {
+    "mode": "package-top-view",
+    "view": "orthographic-top",
+    "body_mm": [2.5, 2.5],
+    "pin_count": 8,
+    "package_family": "LGA",
+    "body_style": "metal-lid",
+    "hide_pads": true
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Bosch Sensortec",
+      "url": "https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "2c8ad6c54cad31c87cef8e818860327fe1aaac4adb0b054880416b743842da22",
+    "height": 700,
+    "processing": "manufacturer-package-data,orthographic-top-render",
+    "width": 900
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": "https://www.allegromicro.com/en/products/sense/current-sensor-ics/integrated-current-sensors/acs724-5",
+      "redistribution": "local-only",
+      "resource_url": null,
+      "retrieved_at": "2026-07-18T15:51:52.015244+00:00",
+      "type": "manufacturer-package-data-derived"
+    }
+  ]
+}

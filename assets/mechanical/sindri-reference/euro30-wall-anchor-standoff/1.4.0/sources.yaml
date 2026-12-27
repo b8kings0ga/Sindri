@@ -1,0 +1,10 @@
+schema_version: '1.0'
+sources:
+- type: generated-reference
+  retrieved_at: null
+  redistribution: repository
+  verified: false
+limitations:
+- Representative wall plate, tubular spacers, U-shaped profile clamp and side socket heads are not supplier manufacturing CAD.
+- The two visible side socket heads represent M6 slot fasteners; exact bolt and T-nut revisions remain to be supplier-locked.
+- Wall anchor bolts must be selected after the actual substrate is identified.

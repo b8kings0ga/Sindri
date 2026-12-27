@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "3f508d2e37248066d60ce7c58e531a08ba5c8a0f568e5aad44eb12c8e10655d7",
+    "height": 486,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 648
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "2b26d5c21bf3fad3374e6c1bca6b2b81eeb57837561b25da44a26d36cea16ad1",
+      "page_url": "https://www.invensense.tdk.com/en-us/products/6-axis/icm-42688-p",
+      "redistribution": "local-only",
+      "resource_url": "https://d17t6iyxenbwp1.cloudfront.net/s3fs-public/2026-02/feature3.png?VersionId=JBKtUveawnCs3DJuFm_3BqK83gEX4c9F",
+      "retrieved_at": "2026-07-18T15:14:58.459859+00:00",
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

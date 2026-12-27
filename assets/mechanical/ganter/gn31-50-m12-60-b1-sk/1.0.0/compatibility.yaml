@@ -1,0 +1,6 @@
+schema_version: '1.0'
+profile_series: '3030'
+slot_width_mm: 8
+thread: M12
+compatible_system: Euro 30 with a separately verified M12 end-thread adapter
+requires: []

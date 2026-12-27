@@ -1,0 +1,37 @@
+{
+  "coordinate_status": "SOURCE_EXTRACTED",
+  "electrical_status": "UNVERIFIED",
+  "pins": [
+    {
+      "name": "24V",
+      "x": 0.03809524,
+      "y": 0.2
+    },
+    {
+      "name": "GND",
+      "x": 0.03809524,
+      "y": 0.40909091
+    },
+    {
+      "name": "TX",
+      "x": 0.03809524,
+      "y": 0.61818182
+    },
+    {
+      "name": "RX",
+      "x": 0.03809524,
+      "y": 0.82727273
+    },
+    {
+      "name": "BTN_UP",
+      "x": 0.96190476,
+      "y": 0.34545455
+    },
+    {
+      "name": "BTN_DN",
+      "x": 0.96190476,
+      "y": 0.68181818
+    }
+  ],
+  "schema_version": "1.0"
+}

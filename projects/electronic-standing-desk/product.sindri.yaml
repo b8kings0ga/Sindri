@@ -1,0 +1,84 @@
+schemaVersion: 2
+$schema: ../../schemas/product.schema.json
+revision: 5
+product:
+  id: electronic-standing-desk
+  title: 电子升降工作台
+  prompt: 设计一套由大型框架、电子控制和非承载打印件组成的电子升降工作台。
+  objective: 用一个共享接口图同步生成结构、接线与 BOM、外壳和线缆管理打印件。
+  successCriteria:
+    - 梁与板材系统输出整体 3D、供应商 STEP、型材下料和板材排版。
+    - 电子系统输出逐引脚接线方案与可追溯 BOM。
+    - 打印系统输出外壳、支架和线缆管理零件的 STEP、STL、GLB 与 3MF。
+  constraints:
+    physical_print: not-authorized
+    printed_parts: non-structural-only
+
+variables:
+  width_mm: 1400
+  depth_mm: 700
+  top_thickness_mm: 25
+  desktop_height_mm: 950
+  min_height_mm: 650
+  max_height_mm: 1250
+  column_spacing_mm: 1100
+  load_kg: 80
+  column_width_mm: 90
+  column_depth_mm: 60
+  foot_length_mm: 680
+  top_support_length_mm: 550
+  screw_diameter_mm: 12
+  screw_length_mm: 720
+  frame_height_mm: 1225
+
+systems:
+  structure:
+    command: optimize-assembly
+    source: inputs/structure.yaml
+  electronics:
+    source: inputs/electronics/design.json
+  printing:
+    source: inputs/printing.json
+    cadSource: model.py
+
+interfaces:
+  controller-enclosure:
+    kind: electronic-mechanical-print
+    systems: [structure, electronics, printing]
+    values:
+      controller_pcb_width_mm: 150
+      controller_pcb_depth_mm: 70
+      controller_shell_height_mm: 32
+    notes:
+      - PCB envelope controls both the structure keepout and printed enclosure cavity.
+  motor-guard:
+    kind: motion-electronic-print
+    systems: [structure, electronics, printing]
+    values:
+      motor_body_width_mm: 57
+      motor_cover_height_mm: 42
+    notes:
+      - Motor envelope controls mounting space and the non-structural finger guard.
+  handset-enclosure:
+    kind: electronic-mechanical-print
+    systems: [structure, electronics, printing]
+    values:
+      handset_pcb_width_mm: 100
+      handset_pcb_depth_mm: 45
+      handset_shell_height_mm: 24
+  limit-switch-mount:
+    kind: control-mechanical-print
+    systems: [structure, electronics, printing]
+    values:
+      limit_switch_width_mm: 24
+      limit_bracket_width_mm: 42
+      limit_bracket_depth_mm: 30
+      limit_bracket_height_mm: 28
+  cable-routing:
+    kind: wiring-mechanical-print
+    systems: [structure, electronics, printing]
+    values:
+      cable_bundle_diameter_mm: 6
+      cable_clip_width_mm: 28
+      cable_clip_depth_mm: 18
+      cable_clip_height_mm: 16

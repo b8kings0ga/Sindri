@@ -1,0 +1,6 @@
+schema_version: '1.0'
+material: zinc-plated steel baseline
+unit_mass_kg: 0.23
+unit_cost_cny: 35
+verified: false
+source: Sindri supplier-neutral two-plate geometry baseline; verify profile-slot fasteners, wall substrate, anchors and spacer compression before installation.

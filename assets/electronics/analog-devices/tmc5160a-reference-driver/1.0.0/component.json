@@ -1,0 +1,61 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "analog-devices.tmc5160a-reference-driver",
+  "capabilities": {
+    "current_a": 4.2,
+    "interfaces": [
+      "step-dir",
+      "motor-4wire"
+    ],
+    "voltage_v": 35
+  },
+  "category": "motor-driver",
+  "description": "",
+  "files": [
+    {
+      "bytes": 3730,
+      "path": "appearance.webp",
+      "sha256": "14327a05565e0e591081b0881a6b53809d26abf733f13bc11d7fe5c17d17bc44"
+    },
+    {
+      "bytes": 486,
+      "path": "symbol.svg",
+      "sha256": "ec7428c2ea4244a788882e9e947526408656967fdd02ddb3407e6db89b931cc8"
+    },
+    {
+      "bytes": 882,
+      "path": "pins.json",
+      "sha256": "c7657ce250fa946b3dddc8c4c8f431bd6c6f99af30d4bb522824cf51badbf4a6"
+    },
+    {
+      "bytes": 537,
+      "path": "sources.json",
+      "sha256": "a7c78883262d54d15170bf32dafdbf1b09c14c8567e65dc0dfbb8e451a5abbf0"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Analog Devices",
+  "manufacturer_slug": "analog-devices",
+  "mechanical": {
+    "envelope_mm": [
+      85,
+      60,
+      25
+    ]
+  },
+  "mpn": "TMC5160A-REFERENCE-DRIVER",
+  "mpn_slug": "tmc5160a-reference-driver",
+  "package": "assembly",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Analog Devices",
+      "url": "https://www.analog.com/en/products/TMC5160.html"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

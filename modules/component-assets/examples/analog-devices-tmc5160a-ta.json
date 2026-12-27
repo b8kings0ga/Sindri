@@ -1,0 +1,37 @@
+{
+  "asset_id": "analog-devices.tmc5160a-ta",
+  "revision": "1.0.0",
+  "manufacturer": "Analog Devices",
+  "manufacturer_slug": "analog-devices",
+  "mpn": "TMC5160A-TA",
+  "mpn_slug": "tmc5160a-ta",
+  "category": "motor-driver-ic",
+  "package": "eTQFP48-EP-7x7",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "High-power stepper motor controller and driver IC using external N-channel MOSFETs.",
+  "capabilities": {
+    "voltage_v": 60,
+    "interfaces": ["spi", "uart", "step-dir", "encoder", "reference-switch"]
+  },
+  "mechanical": {"envelope_mm": [9, 9, 1.6]},
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": [
+      {"name":"PIN1","x":0.04,"y":0.84},{"name":"PIN2","x":0.04,"y":0.78},{"name":"PIN3","x":0.04,"y":0.72},{"name":"PIN4","x":0.04,"y":0.66},{"name":"PIN5","x":0.04,"y":0.60},{"name":"PIN6","x":0.04,"y":0.54},{"name":"PIN7","x":0.04,"y":0.46},{"name":"PIN8","x":0.04,"y":0.40},{"name":"PIN9","x":0.04,"y":0.34},{"name":"PIN10","x":0.04,"y":0.28},{"name":"PIN11","x":0.04,"y":0.22},{"name":"PIN12","x":0.04,"y":0.16},
+      {"name":"PIN13","x":0.16,"y":0.04},{"name":"PIN14","x":0.22,"y":0.04},{"name":"PIN15","x":0.28,"y":0.04},{"name":"PIN16","x":0.34,"y":0.04},{"name":"PIN17","x":0.40,"y":0.04},{"name":"PIN18","x":0.46,"y":0.04},{"name":"PIN19","x":0.54,"y":0.04},{"name":"PIN20","x":0.60,"y":0.04},{"name":"PIN21","x":0.66,"y":0.04},{"name":"PIN22","x":0.72,"y":0.04},{"name":"PIN23","x":0.78,"y":0.04},{"name":"PIN24","x":0.84,"y":0.04},
+      {"name":"PIN25","x":0.96,"y":0.16},{"name":"PIN26","x":0.96,"y":0.22},{"name":"PIN27","x":0.96,"y":0.28},{"name":"PIN28","x":0.96,"y":0.34},{"name":"PIN29","x":0.96,"y":0.40},{"name":"PIN30","x":0.96,"y":0.46},{"name":"PIN31","x":0.96,"y":0.54},{"name":"PIN32","x":0.96,"y":0.60},{"name":"PIN33","x":0.96,"y":0.66},{"name":"PIN34","x":0.96,"y":0.72},{"name":"PIN35","x":0.96,"y":0.78},{"name":"PIN36","x":0.96,"y":0.84},
+      {"name":"PIN37","x":0.84,"y":0.96},{"name":"PIN38","x":0.78,"y":0.96},{"name":"PIN39","x":0.72,"y":0.96},{"name":"PIN40","x":0.66,"y":0.96},{"name":"PIN41","x":0.60,"y":0.96},{"name":"PIN42","x":0.54,"y":0.96},{"name":"PIN43","x":0.46,"y":0.96},{"name":"PIN44","x":0.40,"y":0.96},{"name":"PIN45","x":0.34,"y":0.96},{"name":"PIN46","x":0.28,"y":0.96},{"name":"PIN47","x":0.22,"y":0.96},{"name":"PIN48","x":0.16,"y":0.96}
+    ]
+  },
+  "procurement": [
+    {"supplier": "Analog Devices", "url": "https://www.analog.com/en/products/TMC5160.html"}
+  ],
+  "source": {
+    "type": "manufacturer-product-image",
+    "page_url": "https://www.analog.com/en/products/TMC5160.html",
+    "url": "https://mds.analog.com/api/public/content/tmc5160a-ta.jpg",
+    "redistribution": "local-only"
+  }
+}

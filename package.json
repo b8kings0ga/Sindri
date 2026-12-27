@@ -3,24 +3,40 @@
   "version": "0.1.0",
   "private": true,
   "workspaces": [
-    "modules/*"
+    "modules/*",
+    "packages/*",
+    "viewer"
   ],
   "scripts": {
     "sindri": "node scripts/sindri.mjs",
     "3d:setup": "npm --workspace @sindri/3d-printing run setup",
-    "3d:dev": "npm --workspace @sindri/3d-printing run local",
-    "3d:publish": "npm --workspace @sindri/3d-printing run cad:publish --",
+    "3d:dev": "npm --workspace @sindri/3d-printing run api",
+    "cad:publish": "cd modules/cad && uv run python cad_tool.py publish",
+    "cad:test": "cd modules/cad && uv run pytest && cd ../.. && npm --workspace cadjs test",
     "3d:test": "npm --workspace @sindri/3d-printing test",
+    "viewer:dev": "concurrently -k -n VIEWER,API -c cyan,green \"npm --workspace @sindri/viewer run dev\" \"npm --workspace @sindri/viewer run api\"",
+    "viewer:test": "npm --workspace @sindri/viewer test",
+    "structure:test": "cd modules/structure-planning && uv run pytest",
+    "electronics:test": "npm run sindri -- tool run engineering.electronics-planning test",
+    "firmware:test": "npm --workspace @sindri/firmware test",
+    "assets:test": "cd modules/component-assets && uv run pytest",
     "fem:test": "cd modules/fem && uv run pytest",
+    "space:test": "cd modules/space-reconstruction && uv run pytest",
     "module:validate": "node scripts/validate-modules.mjs",
     "test:cli": "node --test tests/*.test.mjs",
-    "test": "npm run module:validate && npm run test:cli && npm run 3d:test && npm run fem:test",
-    "lint": "npm --workspace @sindri/3d-printing run lint"
+    "test:integration": "python3 -I -S -m unittest discover -s tests-python",
+    "test": "npm run module:validate && npm run test:cli && npm run firmware:test && npm run assets:test && npm run cad:test && npm run structure:test && npm run electronics:test && npm run 3d:test && npm run fem:test && npm run space:test && npm run test:integration && npm run viewer:test",
+    "lint": "npm --workspace @sindri/viewer run lint"
   },
   "devDependencies": {
-    "ajv": "8.20.0"
+    "ajv": "8.20.0",
+    "concurrently": "10.0.3"
   },
   "engines": {
     "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "yaml": "^2.8.1"
   }
 }

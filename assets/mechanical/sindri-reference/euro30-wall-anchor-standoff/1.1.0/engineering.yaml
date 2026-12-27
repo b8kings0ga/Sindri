@@ -1,0 +1,6 @@
+schema_version: '1.0'
+material: zinc-plated steel baseline
+unit_mass_kg: 0.16
+unit_cost_cny: 24
+verified: false
+source: Sindri supplier-neutral geometry baseline; verify wall substrate, anchors, bent bridge and spacer compression before installation.

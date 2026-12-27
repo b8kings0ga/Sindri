@@ -1,0 +1,219 @@
+{
+  "schema_version": "1.0",
+  "design_id": "smart-photo-frame",
+  "status": "DESIGNED_UNVERIFIED",
+  "asset_lock": "asset-lock.json",
+  "viewer": {
+    "schemaVersion": 1,
+    "id": "smart-photo-frame",
+    "diagram": "diagram.json",
+    "viewer": {
+      "name": "Sindri Smart Photo Frame",
+      "subtitle": "5 V display, Linux controller, local storage and single-button control",
+      "placement": {
+        "title": "DISPLAY REAR / LANDSCAPE INSTALLATION PLAN",
+        "status": "GENERATED_UNVERIFIED",
+        "coordinateSystem": {
+          "view": "rear-landscape",
+          "origin": "display-case-top-left",
+          "units": "mm",
+          "width": 274.118,
+          "height": 187
+        },
+        "sources": [
+          {
+            "id": "waveshare-case-dxf",
+            "title": "Waveshare 10.1inch HDMI LCD (B) (with case) 2D DXF/PDF",
+            "url": "https://files.waveshare.com/wiki/10.1inch_HDMI_LCD_B_with_case/10.1inch_HDMI_LCD_B_with_case_2D_PDF_20260116.pdf",
+            "revision": "2026-01-16"
+          },
+          {
+            "id": "pi-zero-2-mechanical",
+            "title": "Raspberry Pi Zero 2 W mechanical drawing",
+            "url": "https://pip.raspberrypi.com/documents/RP-008358-DS",
+            "revision": "2025-10-06"
+          }
+        ],
+        "display": {
+          "outline": {"x": 0, "y": 0, "width": 274.118, "height": 187, "radius": 4},
+          "activeArea": {"x": 28.138, "y": 25.2, "width": 217.96, "height": 136.6, "view": "front-projected"},
+          "mountPoints": [
+            {"id": "M1", "x": 4.507, "y": 4, "diameter": 3, "status": "MANUFACTURER_DXF"},
+            {"id": "M2", "x": 137.062, "y": 4, "diameter": 3, "status": "MANUFACTURER_DXF"},
+            {"id": "M3", "x": 269.617, "y": 4, "diameter": 3, "status": "MANUFACTURER_DXF"},
+            {"id": "M4", "x": 4.507, "y": 125.5, "diameter": 3, "status": "MANUFACTURER_DXF"},
+            {"id": "M5", "x": 269.617, "y": 125.5, "diameter": 3, "status": "MANUFACTURER_DXF"},
+            {"id": "M6", "x": 4.507, "y": 183, "diameter": 3, "status": "MANUFACTURER_DXF"},
+            {"id": "M7", "x": 137.062, "y": 183, "diameter": 3, "status": "MANUFACTURER_DXF"},
+            {"id": "M8", "x": 269.617, "y": 183, "diameter": 3, "status": "MANUFACTURER_DXF"}
+          ]
+        },
+        "placements": [
+          {"id": "ENC1", "label": "CONTROLLER POD", "x": 166, "y": 108, "width": 81, "height": 46, "kind": "enclosure", "status": "PROJECT_GENERATED"},
+          {"id": "SBC1", "label": "PI ZERO 2 WH", "x": 174, "y": 116, "width": 65, "height": 30, "kind": "controller", "status": "MANUFACTURER_ENVELOPE"},
+          {"id": "WH1", "label": "5V SPLIT", "x": 119, "y": 119, "width": 34, "height": 19, "kind": "power", "status": "PROJECT_PROPOSED"}
+        ],
+        "points": [
+          {"id": "P1", "label": "DISPLAY 5V", "x": 119, "y": 178, "kind": "power", "status": "SOURCE_DERIVED_UNVERIFIED"},
+          {"id": "P2", "label": "DISPLAY HDMI", "x": 144, "y": 178, "kind": "signal", "status": "SOURCE_DERIVED_UNVERIFIED"},
+          {"id": "P3", "label": "F1 / 1A", "x": 148, "y": 116, "kind": "protection", "status": "PROJECT_PROPOSED"},
+          {"id": "P4", "label": "F2 / 2.5A", "x": 157, "y": 137, "kind": "protection", "status": "PROJECT_PROPOSED"},
+          {"id": "P5", "label": "PI MINI-HDMI", "x": 186.4, "y": 146, "kind": "signal", "status": "MANUFACTURER_DRAWING"},
+          {"id": "P6", "label": "PI USB POWER", "x": 228, "y": 146, "kind": "power", "status": "MANUFACTURER_DRAWING"},
+          {"id": "P7", "label": "GPIO17 BUTTON", "x": 258, "y": 165, "kind": "control", "status": "PROJECT_PROPOSED"},
+          {"id": "P8", "label": "8MM CABLE EXIT", "x": 247, "y": 149, "kind": "service", "status": "PROJECT_GENERATED"},
+          {"id": "P9", "label": "5V FRAME ENTRY", "x": 269, "y": 139, "kind": "power", "status": "PROJECT_PROPOSED"}
+        ],
+        "routes": [
+          {"id": "HDMI", "kind": "signal", "points": [[144, 178], [144, 155], [186.4, 155], [186.4, 146]]},
+          {"id": "DISPLAY_5V", "kind": "power", "points": [[119, 178], [119, 128], [148, 128], [148, 116]]},
+          {"id": "CONTROLLER_5V", "kind": "power", "points": [[136, 128], [157, 128], [157, 137], [228, 137], [228, 146]]},
+          {"id": "BUTTON", "kind": "control", "points": [[196, 116], [196, 105], [258, 105], [258, 165]]}
+        ],
+        "notes": [
+          "M1-M8 and the display envelope are extracted from the official 2026-01-16 DXF; coordinate origin is normalized to the case top-left in landscape orientation.",
+          "P5/P6 are derived from the Raspberry Pi mechanical drawing inside the proposed board placement.",
+          "Project-proposed points require cable-bend, thermal and first-article checks before drilling or adhesive mounting."
+        ]
+      },
+      "partSizes": {
+        "wokwi-text": {"width": 170, "height": 58},
+        "wokwi-pushbutton": {"width": 72, "height": 72},
+        "board-frame-psu": {"width": 210, "height": 120},
+        "board-frame-display": {"width": 310, "height": 205},
+        "board-frame-controller": {"width": 220, "height": 120},
+        "board-frame-storage": {"width": 110, "height": 90}
+      },
+      "instanceSizes": {
+        "control_button": {"width": 86, "height": 86}
+      },
+      "boards": {},
+      "wiring": {
+        "boardPartIds": ["psu", "display", "controller", "storage"],
+        "sharedPins": ["distribution:GND", "controller:GND"],
+        "groundPins": ["psu:GND", "distribution:GND", "display:GND", "controller:GND"],
+        "powerPins": ["psu:5V", "distribution:VIN", "display:5V", "controller:5V"],
+        "partLabels": {
+          "psu": "EXTERNAL 5V / 4A ADAPTER",
+          "distribution": "LOW-VOLTAGE SPLIT HARNESS",
+          "display_fuse": "DISPLAY 1A FUSE",
+          "controller_fuse": "CONTROLLER 2.5A FUSE",
+          "display": "10.1IN IPS DISPLAY",
+          "controller": "PI ZERO 2 WH",
+          "storage": "32GB HIGH ENDURANCE",
+          "control_button": "NEXT / ROTATE / SHUTDOWN"
+        },
+        "expectedConnections": [
+          ["psu:5V", "distribution:VIN"],
+          ["psu:GND", "distribution:GND"],
+          ["distribution:DISPLAY_5V", "display_fuse:IN"],
+          ["display_fuse:OUT", "display:5V"],
+          ["distribution:GND", "display:GND"],
+          ["distribution:CONTROLLER_5V", "controller_fuse:IN"],
+          ["controller_fuse:OUT", "controller:5V"],
+          ["distribution:GND", "controller:GND"],
+          ["controller:MINI_HDMI", "display:HDMI"],
+          ["controller:MICROSD", "storage:HOST"],
+          ["control_button:1.r", "controller:GPIO17"],
+          ["control_button:2.r", "controller:GND"]
+        ]
+      }
+    }
+  },
+  "diagram": {
+    "version": 1,
+    "author": "Sindri Electronics Planning",
+    "editor": "sindri-viewer",
+    "parts": [
+      {"type": "wokwi-text", "id": "title", "top": -95, "left": -140, "attrs": {"text": "SMART PHOTO FRAME / SELV 5V SYSTEM", "font-size": "20", "color": "white"}},
+      {"type": "board-frame-psu", "id": "psu", "top": 20, "left": -430, "attrs": {}},
+      {"type": "wokwi-text", "id": "distribution", "top": 65, "left": -155, "attrs": {"text": "5V SPLIT", "color": "#e3bb75"}},
+      {"type": "wokwi-text", "id": "display_fuse", "top": -5, "left": 65, "attrs": {"text": "F1 1A", "color": "#e3bb75"}},
+      {"type": "wokwi-text", "id": "controller_fuse", "top": 205, "left": 65, "attrs": {"text": "F2 2.5A", "color": "#e3bb75"}},
+      {"type": "board-frame-display", "id": "display", "top": -55, "left": 330, "attrs": {}},
+      {"type": "board-frame-controller", "id": "controller", "top": 220, "left": 345, "attrs": {}},
+      {"type": "board-frame-storage", "id": "storage", "top": 430, "left": 410, "attrs": {}},
+      {"type": "wokwi-pushbutton", "id": "control_button", "top": 405, "left": 135, "attrs": {"color": "#b58b55", "label": "CONTROL"}}
+    ],
+    "connections": [
+      ["psu:5V", "distribution:VIN", "red", []],
+      ["psu:GND", "distribution:GND", "black", []],
+      ["distribution:DISPLAY_5V", "display_fuse:IN", "red", []],
+      ["display_fuse:OUT", "display:5V", "red", []],
+      ["distribution:GND", "display:GND", "black", []],
+      ["distribution:CONTROLLER_5V", "controller_fuse:IN", "red", []],
+      ["controller_fuse:OUT", "controller:5V", "red", []],
+      ["distribution:GND", "controller:GND", "black", []],
+      ["controller:MINI_HDMI", "display:HDMI", "blue", []],
+      ["controller:MICROSD", "storage:HOST", "purple", []],
+      ["control_button:1.r", "controller:GPIO17", "green", []],
+      ["control_button:2.r", "controller:GND", "black", []]
+    ]
+  },
+  "bom": {
+    "categories": [
+      {"id": "power", "description": "External regulated power and branch protection", "quantity": 1, "rating": "5 V / 4 A", "status": "DESIGNED_UNVERIFIED"},
+      {"id": "display", "description": "Cased IPS display", "quantity": 1, "rating": "1280 x 800 HDMI", "status": "SELECTED_UNVERIFIED"},
+      {"id": "compute", "description": "Linux controller", "quantity": 1, "rating": "Wi-Fi and mini-HDMI", "status": "SELECTED_UNVERIFIED"},
+      {"id": "storage", "description": "Operating system and photo storage", "quantity": 1, "rating": "32 GB High Endurance", "status": "SELECTED_UNVERIFIED"},
+      {"id": "control", "description": "Local multi-function control", "quantity": 1, "rating": "GPIO dry contact", "status": "DESIGNED_UNVERIFIED"},
+      {"id": "cabling", "description": "Signal and low-voltage power cabling", "quantity": 1, "rating": "5 V SELV", "status": "SPECIFICATION_ONLY"},
+      {"id": "enclosure", "description": "Printed service pod and stands", "quantity": 1, "rating": "non-structural prototype", "status": "GENERATED_UNVERIFIED"},
+      {"id": "finish", "description": "Replaceable wood veneer trim", "quantity": 1, "rating": "cosmetic only", "status": "SPECIFICATION_ONLY"}
+    ],
+    "components": [
+      {"id": "PS1", "category": "power", "description": "external regulated desktop adapter", "quantity": 1, "rating": "5 VDC / 4 A, 20 W", "status": "SELECTED_UNVERIFIED"},
+      {"id": "F1", "category": "power", "description": "display branch replaceable or resettable fuse", "quantity": 1, "rating": "1 A DC", "status": "SPECIFICATION_ONLY"},
+      {"id": "F2", "category": "power", "description": "controller branch replaceable or resettable fuse", "quantity": 1, "rating": "2.5 A DC", "status": "SPECIFICATION_ONLY"},
+      {"id": "DISP1", "category": "display", "description": "10.1 inch IPS HDMI display with acrylic case", "quantity": 1, "rating": "1280 x 800, 5 V", "status": "SELECTED_UNVERIFIED"},
+      {"id": "SBC1", "category": "compute", "description": "Raspberry Pi Zero 2 W with GPIO header", "quantity": 1, "rating": "512 MB, Wi-Fi, mini-HDMI", "status": "SELECTED_UNVERIFIED"},
+      {"id": "SD1", "category": "storage", "description": "High Endurance microSDHC", "quantity": 1, "rating": "32 GB", "status": "SELECTED_UNVERIFIED"},
+      {"id": "SW1", "category": "control", "description": "momentary panel pushbutton", "quantity": 1, "rating": "dry contact to GPIO17", "status": "SELECTED_UNVERIFIED"},
+      {"id": "WH1", "category": "cabling", "description": "fused 5 V split harness with common ground", "quantity": 1, "rating": "4 A input; 1 A and 2.5 A branches", "status": "SPECIFICATION_ONLY"},
+      {"id": "CBL1", "category": "cabling", "description": "mini-HDMI to HDMI cable", "quantity": 1, "rating": "short flexible lead", "status": "SPECIFICATION_ONLY"},
+      {"id": "CBL2", "category": "cabling", "description": "5 V micro-USB controller power lead", "quantity": 1, "rating": ">=2.5 A", "status": "SPECIFICATION_ONLY"},
+      {"id": "ENC1", "category": "enclosure", "description": "printed vented controller service pod", "quantity": 1, "rating": "81 x 46 x 24 mm nominal", "status": "SPECIFICATION_ONLY"},
+      {"id": "ST1", "category": "enclosure", "description": "printed landscape stand", "quantity": 1, "rating": "desktop use only", "status": "SPECIFICATION_ONLY"},
+      {"id": "ST2", "category": "enclosure", "description": "printed portrait stand", "quantity": 1, "rating": "desktop use only", "status": "SPECIFICATION_ONLY"},
+      {"id": "FIN1", "category": "finish", "description": "self-adhesive real-wood veneer strips", "quantity": 1, "rating": "cosmetic, removable", "status": "SPECIFICATION_ONLY"}
+    ],
+    "category_parts": {
+      "power": ["psu", "distribution", "display_fuse", "controller_fuse"],
+      "display": ["display"],
+      "compute": ["controller"],
+      "storage": ["storage"],
+      "control": ["control_button"],
+      "cabling": ["distribution"],
+      "enclosure": ["controller"],
+      "finish": ["display"]
+    }
+  },
+  "plan": {
+    "mechanical_interfaces": {
+      "display_width_mm": {"$var": "display_width_mm"},
+      "display_height_mm": {"$var": "display_height_mm"},
+      "display_depth_mm": {"$var": "display_depth_mm"},
+      "controller_width_mm": {"$var": "controller_width_mm"},
+      "controller_depth_mm": {"$var": "controller_depth_mm"},
+      "cable_bundle_diameter_mm": {"$var": "cable_bundle_diameter_mm"}
+    },
+    "architecture": {
+      "power": "External certified AC/DC adapter -> 5 V SELV split harness -> independent display and controller protection",
+      "compute": "Raspberry Pi Zero 2 WH runs the local upload API, photo index and fullscreen renderer",
+      "display": "HDMI carries video; touch USB remains disconnected; the display OSD controls brightness",
+      "storage": "High Endurance microSD stores Raspberry Pi OS, SQLite metadata and uploaded originals",
+      "control": "One normally-open GPIO17 button uses short, double and long press gestures"
+    },
+    "engineering_notes": [
+      "This is a system-level low-voltage interconnect, not a production PCB schematic.",
+      "The frame contains no mains wiring and the external adapter must remain outside the printed enclosure.",
+      "Fuse family, connectors and harness construction remain specification-only until a physical sourcing review.",
+      "Touch is intentionally unused even though the selected display assembly includes a touch controller."
+    ]
+  },
+  "validation": {
+    "required_part_ids": ["psu", "display", "controller", "storage", "control_button"],
+    "required_pin_refs": ["controller:MINI_HDMI", "display:HDMI", "controller:GPIO17", "controller:MICROSD"],
+    "unverified_checks": ["supplier_ratings_verified", "harness_reviewed", "prototype_power_tested", "thermal_soak_passed"]
+  }
+}

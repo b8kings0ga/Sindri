@@ -1,0 +1,62 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "asset_id": "ti.lm76002rnpr",
+  "capabilities": {
+    "input_voltage_max_v": 60,
+    "interfaces": [
+      "power"
+    ],
+    "output_current_a": 2.5,
+    "output_voltage_v": 5
+  },
+  "category": "buck-regulator",
+  "description": "60 V, 2.5 A synchronous buck regulator",
+  "files": [
+    {
+      "bytes": 3694,
+      "path": "appearance.webp",
+      "sha256": "e53765f5c9188bac6c0033c42a1f7f52bac45620fb9622ec9dc962893dd40c54"
+    },
+    {
+      "bytes": 310,
+      "path": "symbol.svg",
+      "sha256": "e33342eda3575b33983d297f3f2363d0cf0ef34487fa62255067c8cef4188474"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 601,
+      "path": "sources.json",
+      "sha256": "5a80a7d3ec5fe238a0a228487d4e189abcac65d971bcec4ab824565c6e5d37ab"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Texas Instruments",
+  "manufacturer_slug": "ti",
+  "mechanical": {
+    "envelope_mm": [
+      6,
+      4,
+      1
+    ]
+  },
+  "mpn": "LM76002RNPR",
+  "mpn_slug": "lm76002rnpr",
+  "package": "WQFN-30",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Texas Instruments",
+      "url": "https://www.ti.com/product/LM76002/part-details/LM76002RNPR"
+    }
+  ],
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

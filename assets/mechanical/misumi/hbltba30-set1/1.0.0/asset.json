@@ -1,0 +1,61 @@
+{
+  "asset_id": "misumi.hbltba30-set1",
+  "category": "free-angle-bracket",
+  "compatibility": "compatibility.yaml",
+  "description": "MISUMI HBLTBA30 free-angle side-face bracket set for HFS6 30 mm slot-8 extrusion, including M6 screws and slot nuts.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 145,
+      "path": "compatibility.yaml",
+      "sha256": "f06013cc9f31410f3184e1698fcfbaac0dfabe5e8575846978dccf5f28af390a"
+    },
+    {
+      "bytes": 370,
+      "path": "engineering.yaml",
+      "sha256": "75bb29ea679e7dc208952776e8733f0dabe356cb13f21db0e88f011173f5777e"
+    },
+    {
+      "bytes": 219,
+      "path": "geometry.yaml",
+      "sha256": "8d85a23fe7a37be4e96cfb40b4d56a5e4c5a12494532725858487b628a323ab3"
+    },
+    {
+      "bytes": 49198,
+      "path": "model.step",
+      "sha256": "ece9723d6199b2dc810a345d084560dd6005c152517d3593fed9877194c8f02d"
+    },
+    {
+      "bytes": 55824,
+      "path": "preview.glb",
+      "sha256": "3a358c07d1f95f2b29ca10fb4fef72b8b8d8bf50364cf3c8840fc5fe8f8d3efa"
+    },
+    {
+      "bytes": 388,
+      "path": "sources.yaml",
+      "sha256": "01125b233549ef1b84536727152d3b57263653a07e35e5de0b9d4c0f0a7b12dc"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "MISUMI",
+  "manufacturer_slug": "misumi",
+  "model": "HBLTBA30-SET1",
+  "model_file": "model.step",
+  "model_slug": "hbltba30-set1",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      38,
+      30,
+      16
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M6"
+  },
+  "sources": "sources.yaml",
+  "status": "SOURCE_VERIFIED"
+}

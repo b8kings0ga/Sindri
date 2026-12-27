@@ -1,0 +1,8 @@
+schema_version: '1.0'
+material: A6N01SS-T5 aluminum alloy
+surface_treatment: anodized
+unit_mass_kg: 0.033
+unit_cost_cny: 35
+verified: false
+source: https://my.c.misumi-ec.com/book/en_sea_2014_msm_fa_02/pdf/0497.pdf
+application_note: Official geometry and compatibility are source-backed; Sindri uses a conservative unverified connection stiffness and capacity envelope.

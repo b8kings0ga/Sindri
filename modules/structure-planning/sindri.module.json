@@ -1,0 +1,89 @@
+{
+  "$schema": "../../schemas/module.schema.json",
+  "id": "engineering.structure-planning",
+  "name": "Structure Planning",
+  "version": "0.1.0",
+  "description": "Validate and manufacture exact Agent-authored non-human-support Asset assemblies without inferring a product layout.",
+  "inputs": [
+    "product.envelope",
+    "product.supports",
+    "product.load_requirements",
+    "product.mounting_points",
+    "product.keepout_zones",
+    "product.access_requirements",
+    "product.budget",
+    "manufacturing.profile_catalog",
+    "manufacturing.mechanical_asset_lock",
+    "manufacturing.connection_catalog",
+    "manufacturing.printed_connector_policy",
+    "manufacturing.panel_catalog",
+    "manufacturing.stock_and_sheet_rules",
+    "product.installation_constraints",
+    "product.external_components"
+  ],
+  "artifacts": [
+    "optimization.structure_json",
+    "plan.structure_json",
+    "bom.structure_json",
+    "cut_list.structure_csv",
+    "assembly.structure_json",
+    "preview.structure_glb",
+    "model.fem_input",
+    "validation.structure_screening",
+    "requirements.printed_connectors"
+    ,"procurement.structure_json"
+    ,"nesting.extrusion_json"
+    ,"cut_list.extrusion_csv"
+    ,"cut_list.panel_csv"
+    ,"layout.panel_json"
+    ,"layout.panel_svg"
+    ,"cad.structure_step"
+    ,"cad.panel_step"
+    ,"lock.mechanical_assets"
+    ,"dimensions.structure_json"
+    ,"lock.product_preset"
+    ,"report.asset_coverage"
+  ],
+  "commands": {
+    "validate": {
+      "argv": ["uv", "run", "sindri-structure", "validate"],
+      "cwd": ".",
+      "effect": "read"
+    },
+    "optimize": {
+      "argv": ["uv", "run", "sindri-structure", "optimize"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "select": {
+      "argv": ["uv", "run", "sindri-structure", "select"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "optimize-assembly": {
+      "argv": ["uv", "run", "sindri-structure", "optimize-assembly"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "build": {
+      "argv": ["uv", "run", "sindri-structure", "build"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "demo": {
+      "argv": ["uv", "run", "sindri-structure", "optimize", "examples/equipment-stand.yaml", "--catalog", "catalog/common-t-slot-demo.yaml", "--out", "artifacts/demo"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "test": {
+      "argv": ["uv", "run", "pytest"],
+      "cwd": ".",
+      "effect": "artifacts"
+    }
+  },
+  "safety": {
+    "physicalSideEffect": false,
+    "humanApprovalRequired": false,
+    "approvalBinding": []
+  }
+}

@@ -1,0 +1,2130 @@
+{
+  "components": [
+    {
+      "appearance_view": "isometric-front",
+      "asset_id": "adafruit.feather-nrf52840-express-4062",
+      "capabilities": {
+        "battery_charging": true,
+        "interfaces": [
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "swd"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Adafruit Industries",
+      "mechanical": {
+        "envelope_mm": [
+          51,
+          23,
+          7.2
+        ],
+        "form_factor": "adafruit-feather",
+        "header_rows": 2
+      },
+      "mpn": "4062",
+      "package": "adafruit-feather",
+      "path": "assets/electronics/adafruit/feather-nrf52840-express-4062/1.0.0",
+      "ref": "adafruit.feather-nrf52840-express-4062@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "adafruit.feather-nrf52840-express-4062",
+      "capabilities": {
+        "battery_charging": true,
+        "interfaces": [
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "swd"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Adafruit Industries",
+      "mechanical": {
+        "envelope_mm": [
+          51,
+          23,
+          7.2
+        ],
+        "form_factor": "adafruit-feather",
+        "header_rows": 2
+      },
+      "mpn": "4062",
+      "package": "adafruit-feather",
+      "path": "assets/electronics/adafruit/feather-nrf52840-express-4062/1.0.1",
+      "ref": "adafruit.feather-nrf52840-express-4062@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "adafruit.feather-nrf52840-express-4062",
+      "capabilities": {
+        "battery_charging": true,
+        "interfaces": [
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "swd"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Adafruit Industries",
+      "mechanical": {
+        "envelope_mm": [
+          51,
+          23,
+          7.2
+        ],
+        "form_factor": "adafruit-feather",
+        "header_rows": 2
+      },
+      "mpn": "4062",
+      "package": "adafruit-feather",
+      "path": "assets/electronics/adafruit/feather-nrf52840-express-4062/1.0.2",
+      "ref": "adafruit.feather-nrf52840-express-4062@1.0.2",
+      "revision": "1.0.2",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "allegro.acs724llctr-20ab-t",
+      "capabilities": {
+        "bandwidth_khz": 120,
+        "current_a": 20,
+        "interfaces": [
+          "analog"
+        ],
+        "supply_voltage_v": 5
+      },
+      "category": "isolated-current-sensor",
+      "lifecycle": "active",
+      "manufacturer": "Allegro MicroSystems",
+      "mechanical": {
+        "envelope_mm": [
+          10,
+          7.5,
+          2.5
+        ]
+      },
+      "mpn": "ACS724LLCTR-20AB-T",
+      "package": "SOIC-8-LC",
+      "path": "assets/electronics/allegro/acs724llctr-20ab-t/1.0.0",
+      "ref": "allegro.acs724llctr-20ab-t@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "allegro.acs724llctr-20ab-t",
+      "capabilities": {
+        "bandwidth_khz": 120,
+        "current_a": 20,
+        "interfaces": [
+          "analog"
+        ],
+        "supply_voltage_v": 5
+      },
+      "category": "isolated-current-sensor",
+      "lifecycle": "active",
+      "manufacturer": "Allegro MicroSystems",
+      "mechanical": {
+        "envelope_mm": [
+          10,
+          7.5,
+          2.5
+        ]
+      },
+      "mpn": "ACS724LLCTR-20AB-T",
+      "package": "SOIC-8-LC",
+      "path": "assets/electronics/allegro/acs724llctr-20ab-t/1.0.1",
+      "ref": "allegro.acs724llctr-20ab-t@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "analog-devices.tmc5160a-reference-driver",
+      "capabilities": {
+        "current_a": 4.2,
+        "interfaces": [
+          "step-dir",
+          "motor-4wire"
+        ],
+        "voltage_v": 35
+      },
+      "category": "motor-driver",
+      "lifecycle": "active",
+      "manufacturer": "Analog Devices",
+      "mechanical": {
+        "envelope_mm": [
+          85,
+          60,
+          25
+        ]
+      },
+      "mpn": "TMC5160A-REFERENCE-DRIVER",
+      "package": "assembly",
+      "path": "assets/electronics/analog-devices/tmc5160a-reference-driver/1.0.0",
+      "ref": "analog-devices.tmc5160a-reference-driver@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "analog-devices.tmc5160a-ta",
+      "capabilities": {
+        "interfaces": [
+          "spi",
+          "uart",
+          "step-dir",
+          "encoder",
+          "reference-switch"
+        ],
+        "voltage_v": 60
+      },
+      "category": "motor-driver-ic",
+      "lifecycle": "active",
+      "manufacturer": "Analog Devices",
+      "mechanical": {
+        "envelope_mm": [
+          9,
+          9,
+          1.6
+        ]
+      },
+      "mpn": "TMC5160A-TA",
+      "package": "eTQFP48-EP-7x7",
+      "path": "assets/electronics/analog-devices/tmc5160a-ta/1.0.0",
+      "ref": "analog-devices.tmc5160a-ta@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "analog-devices.tmc5160a-ta",
+      "capabilities": {
+        "interfaces": [
+          "spi",
+          "uart",
+          "step-dir",
+          "encoder",
+          "reference-switch"
+        ],
+        "voltage_v": 60
+      },
+      "category": "motor-driver-ic",
+      "lifecycle": "active",
+      "manufacturer": "Analog Devices",
+      "mechanical": {
+        "envelope_mm": [
+          9,
+          9,
+          1.6
+        ]
+      },
+      "mpn": "TMC5160A-TA",
+      "package": "eTQFP48-EP-7x7",
+      "path": "assets/electronics/analog-devices/tmc5160a-ta/1.0.1",
+      "ref": "analog-devices.tmc5160a-ta@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "arduino.nano-33-iot-abx00027",
+      "capabilities": {
+        "interfaces": [
+          "wifi",
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb"
+        ],
+        "onboard_sensors": [
+          "imu"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Arduino",
+      "mechanical": {
+        "form_factor": "arduino-nano",
+        "header_rows": 2
+      },
+      "mpn": "ABX00027",
+      "package": "arduino-nano",
+      "path": "assets/electronics/arduino/nano-33-iot-abx00027/1.0.0",
+      "ref": "arduino.nano-33-iot-abx00027@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "arduino.nano-33-iot-abx00027",
+      "capabilities": {
+        "interfaces": [
+          "wifi",
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb"
+        ],
+        "onboard_sensors": [
+          "imu"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Arduino",
+      "mechanical": {
+        "form_factor": "arduino-nano",
+        "header_rows": 2
+      },
+      "mpn": "ABX00027",
+      "package": "arduino-nano",
+      "path": "assets/electronics/arduino/nano-33-iot-abx00027/1.0.1",
+      "ref": "arduino.nano-33-iot-abx00027@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "arduino.nano-33-iot-abx00027",
+      "capabilities": {
+        "interfaces": [
+          "wifi",
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb"
+        ],
+        "onboard_sensors": [
+          "imu"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Arduino",
+      "mechanical": {
+        "form_factor": "arduino-nano",
+        "header_rows": 2
+      },
+      "mpn": "ABX00027",
+      "package": "arduino-nano",
+      "path": "assets/electronics/arduino/nano-33-iot-abx00027/1.0.2",
+      "ref": "arduino.nano-33-iot-abx00027@1.0.2",
+      "revision": "1.0.2",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "bosch.bme280",
+      "capabilities": {
+        "interfaces": [
+          "i2c",
+          "spi"
+        ],
+        "measurements": [
+          "humidity",
+          "pressure",
+          "temperature"
+        ]
+      },
+      "category": "environmental-sensor",
+      "lifecycle": "active",
+      "manufacturer": "Bosch Sensortec",
+      "mechanical": {
+        "envelope_mm": [
+          2.5,
+          2.5,
+          0.93
+        ],
+        "pin_count": 8
+      },
+      "mpn": "BME280",
+      "package": "LGA8-2.5x2.5",
+      "path": "assets/electronics/bosch/bme280/1.0.0",
+      "ref": "bosch.bme280@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "bosch.bme280",
+      "capabilities": {
+        "interfaces": [
+          "i2c",
+          "spi"
+        ],
+        "measurements": [
+          "humidity",
+          "pressure",
+          "temperature"
+        ]
+      },
+      "category": "environmental-sensor",
+      "lifecycle": "active",
+      "manufacturer": "Bosch Sensortec",
+      "mechanical": {
+        "envelope_mm": [
+          2.5,
+          2.5,
+          0.93
+        ],
+        "pin_count": 8
+      },
+      "mpn": "BME280",
+      "package": "LGA8-2.5x2.5",
+      "path": "assets/electronics/bosch/bme280/1.0.1",
+      "ref": "bosch.bme280@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "diodes.ap2112k-3.3trg1",
+      "capabilities": {
+        "input_voltage_max_v": 6,
+        "interfaces": [
+          "power"
+        ],
+        "output_current_a": 0.6,
+        "output_voltage_v": 3.3
+      },
+      "category": "ldo-regulator",
+      "lifecycle": "active",
+      "manufacturer": "Diodes Incorporated",
+      "mechanical": {
+        "envelope_mm": [
+          3.0,
+          3.1,
+          1.45
+        ]
+      },
+      "mpn": "AP2112K-3.3TRG1",
+      "package": "SOT-23-5",
+      "path": "assets/electronics/diodes/ap2112k-3.3trg1/1.0.0",
+      "ref": "diodes.ap2112k-3.3trg1@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "espressif.esp32-s3",
+      "capabilities": {
+        "cpu": "dual-core-xtensa-lx7",
+        "interfaces": [
+          "wifi-4",
+          "bluetooth-le",
+          "spi",
+          "i2c",
+          "uart",
+          "usb-otg"
+        ]
+      },
+      "category": "wireless-microcontroller",
+      "lifecycle": "active",
+      "manufacturer": "Espressif Systems",
+      "mechanical": {
+        "body_mm": [
+          7,
+          7
+        ],
+        "pin_count": 56
+      },
+      "mpn": "ESP32-S3",
+      "package": "QFN56-7x7",
+      "path": "assets/electronics/espressif/esp32-s3/1.0.0",
+      "ref": "espressif.esp32-s3@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "espressif.esp32-s3",
+      "capabilities": {
+        "cpu": "dual-core-xtensa-lx7",
+        "interfaces": [
+          "wifi-4",
+          "bluetooth-le",
+          "spi",
+          "i2c",
+          "uart",
+          "usb-otg"
+        ]
+      },
+      "category": "wireless-microcontroller",
+      "lifecycle": "active",
+      "manufacturer": "Espressif Systems",
+      "mechanical": {
+        "body_mm": [
+          7,
+          7
+        ],
+        "pin_count": 56
+      },
+      "mpn": "ESP32-S3",
+      "package": "QFN56-7x7",
+      "path": "assets/electronics/espressif/esp32-s3/1.0.1",
+      "ref": "espressif.esp32-s3@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "espressif.esp32-s3-devkitc-1-n8r8-rev1.0",
+      "capabilities": {
+        "buttons": [
+          "reset",
+          "boot"
+        ],
+        "interfaces": [
+          "wifi-4",
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "usb-to-uart"
+        ],
+        "pcb_revision": "1.0",
+        "rgb_led_gpio": 48,
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "unknown",
+      "manufacturer": "Espressif Systems",
+      "mechanical": {
+        "envelope_mm": [
+          62.74,
+          25.4
+        ],
+        "form_factor": "breadboard-development-board",
+        "header_rows": 2
+      },
+      "mpn": "ESP32-S3-DevKitC-1-N8R8 rev1.0",
+      "package": "dual-row-dev-board",
+      "path": "assets/electronics/espressif/esp32-s3-devkitc-1-n8r8-rev1.0/1.0.0",
+      "ref": "espressif.esp32-s3-devkitc-1-n8r8-rev1.0@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "espressif.esp32-s3-devkitc-1-n8r8-rev1.0",
+      "capabilities": {
+        "buttons": [
+          "reset",
+          "boot"
+        ],
+        "interfaces": [
+          "wifi-4",
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "usb-to-uart"
+        ],
+        "pcb_revision": "1.0",
+        "rgb_led_gpio": 48,
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "unknown",
+      "manufacturer": "Espressif Systems",
+      "mechanical": {
+        "envelope_mm": [
+          62.74,
+          25.4
+        ],
+        "form_factor": "breadboard-development-board",
+        "header_rows": 2
+      },
+      "mpn": "ESP32-S3-DevKitC-1-N8R8 rev1.0",
+      "package": "dual-row-dev-board",
+      "path": "assets/electronics/espressif/esp32-s3-devkitc-1-n8r8-rev1.0/1.0.1",
+      "ref": "espressif.esp32-s3-devkitc-1-n8r8-rev1.0@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "isometric-front",
+      "asset_id": "espressif.esp32-s3-devkitc-1-v1.1",
+      "capabilities": {
+        "buttons": [
+          "reset",
+          "boot"
+        ],
+        "interfaces": [
+          "wifi-4",
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "usb-to-uart"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Espressif Systems",
+      "mechanical": {
+        "form_factor": "breadboard-development-board",
+        "header_rows": 2
+      },
+      "mpn": "ESP32-S3-DevKitC-1 v1.1",
+      "package": "dual-row-dev-board",
+      "path": "assets/electronics/espressif/esp32-s3-devkitc-1-v1.1/1.0.0",
+      "ref": "espressif.esp32-s3-devkitc-1-v1.1@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "espressif.esp32-s3-devkitc-1-v1.1",
+      "capabilities": {
+        "buttons": [
+          "reset",
+          "boot"
+        ],
+        "interfaces": [
+          "wifi-4",
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "usb-to-uart"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Espressif Systems",
+      "mechanical": {
+        "form_factor": "breadboard-development-board",
+        "header_rows": 2
+      },
+      "mpn": "ESP32-S3-DevKitC-1 v1.1",
+      "package": "dual-row-dev-board",
+      "path": "assets/electronics/espressif/esp32-s3-devkitc-1-v1.1/1.0.1",
+      "ref": "espressif.esp32-s3-devkitc-1-v1.1@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "espressif.esp32-s3-devkitc-1-v1.1",
+      "capabilities": {
+        "buttons": [
+          "reset",
+          "boot"
+        ],
+        "interfaces": [
+          "wifi-4",
+          "bluetooth-le",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "usb-to-uart"
+        ],
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Espressif Systems",
+      "mechanical": {
+        "form_factor": "breadboard-development-board",
+        "header_rows": 2
+      },
+      "mpn": "ESP32-S3-DevKitC-1 v1.1",
+      "package": "dual-row-dev-board",
+      "path": "assets/electronics/espressif/esp32-s3-devkitc-1-v1.1/1.0.2",
+      "ref": "espressif.esp32-s3-devkitc-1-v1.1@1.0.2",
+      "revision": "1.0.2",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "espressif.esp32-wroom-32d",
+      "capabilities": {
+        "input_voltage_max_v": 3.6,
+        "interfaces": [
+          "uart",
+          "wifi",
+          "bluetooth",
+          "gpio"
+        ]
+      },
+      "category": "wifi-ble-module",
+      "lifecycle": "nrnd",
+      "manufacturer": "Espressif Systems",
+      "mechanical": {
+        "envelope_mm": [
+          18,
+          25.5,
+          3.1
+        ]
+      },
+      "mpn": "ESP32-WROOM-32D",
+      "package": "ESP32-WROOM-32D",
+      "path": "assets/electronics/espressif/esp32-wroom-32d/1.0.0",
+      "ref": "espressif.esp32-wroom-32d@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "littelfuse.smcj33a",
+      "capabilities": {
+        "interfaces": [
+          "power-protection"
+        ],
+        "pulse_power_w": 1500,
+        "standoff_voltage_v": 33
+      },
+      "category": "tvs-diode",
+      "lifecycle": "active",
+      "manufacturer": "Littelfuse",
+      "mechanical": {
+        "envelope_mm": [
+          7.11,
+          6.22,
+          2.62
+        ]
+      },
+      "mpn": "SMCJ33A",
+      "package": "DO-214AB",
+      "path": "assets/electronics/littelfuse/smcj33a/1.0.0",
+      "ref": "littelfuse.smcj33a@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "littelfuse.smcj33a",
+      "capabilities": {
+        "interfaces": [
+          "power-protection"
+        ],
+        "pulse_power_w": 1500,
+        "standoff_voltage_v": 33
+      },
+      "category": "tvs-diode",
+      "lifecycle": "active",
+      "manufacturer": "Littelfuse",
+      "mechanical": {
+        "envelope_mm": [
+          7.11,
+          6.22,
+          2.62
+        ]
+      },
+      "mpn": "SMCJ33A",
+      "package": "DO-214AB",
+      "path": "assets/electronics/littelfuse/smcj33a/1.0.1",
+      "ref": "littelfuse.smcj33a@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "mean-well.gst25a05-p1j",
+      "capabilities": {
+        "current_a": 4,
+        "interfaces": [
+          "ac-input",
+          "5v-dc"
+        ],
+        "power_w": 20,
+        "voltage_v": 5
+      },
+      "category": "external-power-supply",
+      "lifecycle": "active",
+      "manufacturer": "MEAN WELL",
+      "mechanical": {
+        "envelope_mm": [
+          79,
+          54,
+          33
+        ]
+      },
+      "mpn": "GST25A05-P1J",
+      "package": "desktop-adapter-2.1mm-dc-plug",
+      "path": "assets/electronics/mean-well/gst25a05-p1j/1.0.0",
+      "ref": "mean-well.gst25a05-p1j@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "mean-well.lrs-350-24",
+      "capabilities": {
+        "current_a": 14.6,
+        "interfaces": [
+          "ac-input",
+          "24v-dc"
+        ],
+        "power_w": 350.4,
+        "voltage_v": 24
+      },
+      "category": "power-supply",
+      "lifecycle": "active",
+      "manufacturer": "Mean Well",
+      "mechanical": {
+        "envelope_mm": [
+          215,
+          115,
+          30
+        ]
+      },
+      "mpn": "LRS-350-24",
+      "package": "assembly",
+      "path": "assets/electronics/mean-well/lrs-350-24/1.0.0",
+      "ref": "mean-well.lrs-350-24@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "nordic.nrf52840-qiaa",
+      "capabilities": {
+        "cpu": "arm-cortex-m4f",
+        "interfaces": [
+          "bluetooth-le",
+          "thread",
+          "zigbee",
+          "ieee-802.15.4",
+          "spi",
+          "i2c",
+          "uart",
+          "usb"
+        ]
+      },
+      "category": "wireless-soc",
+      "lifecycle": "active",
+      "manufacturer": "Nordic Semiconductor",
+      "mechanical": {
+        "body_mm": [
+          7,
+          7
+        ],
+        "pin_count": 73
+      },
+      "mpn": "nRF52840-QIAA",
+      "package": "aQFN73-7x7",
+      "path": "assets/electronics/nordic/nrf52840-qiaa/1.0.0",
+      "ref": "nordic.nrf52840-qiaa@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "nordic.nrf52840-qiaa",
+      "capabilities": {
+        "cpu": "arm-cortex-m4f",
+        "interfaces": [
+          "bluetooth-le",
+          "thread",
+          "zigbee",
+          "ieee-802.15.4",
+          "spi",
+          "i2c",
+          "uart",
+          "usb"
+        ]
+      },
+      "category": "wireless-soc",
+      "lifecycle": "active",
+      "manufacturer": "Nordic Semiconductor",
+      "mechanical": {
+        "body_mm": [
+          7,
+          7
+        ],
+        "pin_count": 73
+      },
+      "mpn": "nRF52840-QIAA",
+      "package": "aQFN73-7x7",
+      "path": "assets/electronics/nordic/nrf52840-qiaa/1.0.1",
+      "ref": "nordic.nrf52840-qiaa@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "omron.d2vw-01l1a-1m",
+      "capabilities": {
+        "interfaces": [
+          "normally-closed-contact"
+        ]
+      },
+      "category": "limit-switch",
+      "lifecycle": "active",
+      "manufacturer": "Omron",
+      "mechanical": {
+        "envelope_mm": [
+          27.8,
+          10.3,
+          15.9
+        ]
+      },
+      "mpn": "D2VW-01L1A-1M",
+      "package": "sealed-lever-switch",
+      "path": "assets/electronics/omron/d2vw-01l1a-1m/1.0.0",
+      "ref": "omron.d2vw-01l1a-1m@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "omron.d2vw-01l1a-1m",
+      "capabilities": {
+        "interfaces": [
+          "normally-closed-contact"
+        ]
+      },
+      "category": "limit-switch",
+      "lifecycle": "active",
+      "manufacturer": "Omron",
+      "mechanical": {
+        "envelope_mm": [
+          27.8,
+          10.3,
+          15.9
+        ]
+      },
+      "mpn": "D2VW-01L1A-1M",
+      "package": "sealed-lever-switch",
+      "path": "assets/electronics/omron/d2vw-01l1a-1m/1.0.1",
+      "ref": "omron.d2vw-01l1a-1m@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "omron.d2vw-01l1a-1m",
+      "capabilities": {
+        "interfaces": [
+          "normally-closed-contact"
+        ]
+      },
+      "category": "limit-switch",
+      "lifecycle": "active",
+      "manufacturer": "Omron",
+      "mechanical": {
+        "envelope_mm": [
+          27.8,
+          10.3,
+          15.9
+        ]
+      },
+      "mpn": "D2VW-01L1A-1M",
+      "package": "sealed-lever-switch",
+      "path": "assets/electronics/omron/d2vw-01l1a-1m/1.0.2",
+      "ref": "omron.d2vw-01l1a-1m@1.0.2",
+      "revision": "1.0.2",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "raspberry-pi.pico-w-sc0918",
+      "capabilities": {
+        "buttons": [
+          "bootsel"
+        ],
+        "interfaces": [
+          "wifi-4",
+          "bluetooth-5.2",
+          "gpio",
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "pio"
+        ],
+        "onboard_flash_mb": 2,
+        "subject_level": "development-board"
+      },
+      "category": "development-board",
+      "lifecycle": "active",
+      "manufacturer": "Raspberry Pi Ltd",
+      "mechanical": {
+        "envelope_mm": [
+          51,
+          21,
+          3.9
+        ],
+        "form_factor": "raspberry-pi-pico",
+        "header_rows": 2
+      },
+      "mpn": "SC0918",
+      "package": "raspberry-pi-pico",
+      "path": "assets/electronics/raspberry-pi/pico-w-sc0918/1.0.0",
+      "ref": "raspberry-pi.pico-w-sc0918@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "raspberry-pi.rp2040",
+      "capabilities": {
+        "cpu": "dual-core-arm-cortex-m0-plus",
+        "interfaces": [
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "pio"
+        ]
+      },
+      "category": "microcontroller",
+      "lifecycle": "active",
+      "manufacturer": "Raspberry Pi Ltd",
+      "mechanical": {
+        "body_mm": [
+          7,
+          7
+        ],
+        "pin_count": 56
+      },
+      "mpn": "RP2040",
+      "package": "QFN56-7x7",
+      "path": "assets/electronics/raspberry-pi/rp2040/1.0.0",
+      "ref": "raspberry-pi.rp2040@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "raspberry-pi.rp2040",
+      "capabilities": {
+        "cpu": "dual-core-arm-cortex-m0-plus",
+        "interfaces": [
+          "spi",
+          "i2c",
+          "uart",
+          "usb",
+          "pio"
+        ]
+      },
+      "category": "microcontroller",
+      "lifecycle": "active",
+      "manufacturer": "Raspberry Pi Ltd",
+      "mechanical": {
+        "body_mm": [
+          7,
+          7
+        ],
+        "pin_count": 56
+      },
+      "mpn": "RP2040",
+      "package": "QFN56-7x7",
+      "path": "assets/electronics/raspberry-pi/rp2040/1.0.1",
+      "ref": "raspberry-pi.rp2040@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "raspberry-pi.zero-2-wh",
+      "capabilities": {
+        "cpu_cores": 4,
+        "interfaces": [
+          "wifi",
+          "bluetooth",
+          "mini-hdmi",
+          "microsd",
+          "gpio",
+          "micro-usb-power"
+        ],
+        "ram_mb": 512,
+        "recommended_supply_current_a": 2.5,
+        "supply_voltage_v": 5
+      },
+      "category": "linux-single-board-computer",
+      "lifecycle": "active",
+      "manufacturer": "Raspberry Pi Ltd",
+      "mechanical": {
+        "envelope_mm": [
+          65,
+          30,
+          13
+        ]
+      },
+      "mpn": "Raspberry Pi Zero 2 W with headers",
+      "package": "65x30mm-board-with-40-pin-header",
+      "path": "assets/electronics/raspberry-pi/zero-2-wh/1.0.0",
+      "ref": "raspberry-pi.zero-2-wh@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "raspberry-pi.zero-2-wh",
+      "capabilities": {
+        "cpu_cores": 4,
+        "interfaces": [
+          "wifi",
+          "bluetooth",
+          "mini-hdmi",
+          "microsd",
+          "gpio",
+          "micro-usb-power"
+        ],
+        "ram_mb": 512,
+        "recommended_supply_current_a": 2.5,
+        "supply_voltage_v": 5
+      },
+      "category": "linux-single-board-computer",
+      "lifecycle": "active",
+      "manufacturer": "Raspberry Pi Ltd",
+      "mechanical": {
+        "envelope_mm": [
+          65,
+          30,
+          13
+        ]
+      },
+      "mpn": "Raspberry Pi Zero 2 W with headers",
+      "package": "65x30mm-board-with-40-pin-header",
+      "path": "assets/electronics/raspberry-pi/zero-2-wh/1.0.1",
+      "ref": "raspberry-pi.zero-2-wh@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "raspberry-pi.zero-2-wh",
+      "capabilities": {
+        "cpu_cores": 4,
+        "interfaces": [
+          "wifi",
+          "bluetooth",
+          "mini-hdmi",
+          "microsd",
+          "gpio",
+          "micro-usb-power"
+        ],
+        "ram_mb": 512,
+        "recommended_supply_current_a": 2.5,
+        "supply_voltage_v": 5
+      },
+      "category": "linux-single-board-computer",
+      "lifecycle": "active",
+      "manufacturer": "Raspberry Pi Ltd",
+      "mechanical": {
+        "envelope_mm": [
+          65,
+          30,
+          13
+        ]
+      },
+      "mpn": "Raspberry Pi Zero 2 W with headers",
+      "package": "65x30mm-board-with-40-pin-header",
+      "path": "assets/electronics/raspberry-pi/zero-2-wh/1.0.2",
+      "ref": "raspberry-pi.zero-2-wh@1.0.2",
+      "revision": "1.0.2",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "sandisk.sdsqqnr-032g-gn6ia",
+      "capabilities": {
+        "capacity_gb": 32,
+        "interfaces": [
+          "microsd",
+          "uhs-i"
+        ],
+        "sequential_read_mb_s": 100,
+        "sequential_write_mb_s": 40
+      },
+      "category": "microsd-card",
+      "lifecycle": "active",
+      "manufacturer": "SanDisk",
+      "mechanical": {
+        "envelope_mm": [
+          10.92,
+          14.99,
+          1.02
+        ]
+      },
+      "mpn": "SDSQQNR-032G-GN6IA",
+      "package": "microSDHC",
+      "path": "assets/electronics/sandisk/sdsqqnr-032g-gn6ia/1.0.0",
+      "ref": "sandisk.sdsqqnr-032g-gn6ia@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "schneider.xb4bs84425",
+      "capabilities": {
+        "interfaces": [
+          "normally-closed-contact"
+        ]
+      },
+      "category": "emergency-stop",
+      "lifecycle": "active",
+      "manufacturer": "Schneider Electric",
+      "mechanical": {
+        "envelope_mm": [
+          40,
+          40,
+          70
+        ]
+      },
+      "mpn": "XB4BS84425",
+      "package": "22mm-panel",
+      "path": "assets/electronics/schneider/xb4bs84425/1.0.0",
+      "ref": "schneider.xb4bs84425@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "schneider.xb4bs84425",
+      "capabilities": {
+        "interfaces": [
+          "normally-closed-contact"
+        ]
+      },
+      "category": "emergency-stop",
+      "lifecycle": "active",
+      "manufacturer": "Schneider Electric",
+      "mechanical": {
+        "envelope_mm": [
+          40,
+          40,
+          70
+        ]
+      },
+      "mpn": "XB4BS84425",
+      "package": "22mm-panel",
+      "path": "assets/electronics/schneider/xb4bs84425/1.0.1",
+      "ref": "schneider.xb4bs84425@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "sindri-custom.standing-desk-controller",
+      "capabilities": {
+        "interfaces": [
+          "step-dir",
+          "encoder",
+          "i2c",
+          "uart",
+          "safety-input"
+        ],
+        "voltage_v": 24
+      },
+      "category": "controller-board",
+      "lifecycle": "active",
+      "manufacturer": "Sindri Custom",
+      "mechanical": {
+        "envelope_mm": [
+          120,
+          95,
+          28
+        ]
+      },
+      "mpn": "STANDING-DESK-CONTROLLER",
+      "package": "assembly",
+      "path": "assets/electronics/sindri-custom/standing-desk-controller/1.0.0",
+      "ref": "sindri-custom.standing-desk-controller@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "sindri-custom.standing-desk-driver",
+      "capabilities": {
+        "current_a": 4.2,
+        "interfaces": [
+          "step-dir",
+          "motor-4wire"
+        ],
+        "voltage_v": 35
+      },
+      "category": "motor-driver-board",
+      "lifecycle": "custom",
+      "manufacturer": "Sindri Custom",
+      "mechanical": {
+        "envelope_mm": [
+          85,
+          60,
+          25
+        ]
+      },
+      "mpn": "STANDING-DESK-DRIVER",
+      "package": "custom-assembly",
+      "path": "assets/electronics/sindri-custom/standing-desk-driver/1.0.0",
+      "ref": "sindri-custom.standing-desk-driver@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "sindri-custom.standing-desk-handset",
+      "capabilities": {
+        "interfaces": [
+          "uart",
+          "buttons"
+        ],
+        "voltage_v": 24
+      },
+      "category": "operator-panel",
+      "lifecycle": "active",
+      "manufacturer": "Sindri Custom",
+      "mechanical": {
+        "envelope_mm": [
+          105,
+          45,
+          22
+        ]
+      },
+      "mpn": "STANDING-DESK-HANDSET",
+      "package": "assembly",
+      "path": "assets/electronics/sindri-custom/standing-desk-handset/1.0.0",
+      "ref": "sindri-custom.standing-desk-handset@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "sindri-reference.current-sensor-10a",
+      "capabilities": {
+        "current_a": 10,
+        "interfaces": [
+          "analog-output"
+        ],
+        "voltage_v": 24
+      },
+      "category": "current-sensor",
+      "lifecycle": "active",
+      "manufacturer": "Sindri Reference",
+      "mechanical": {
+        "envelope_mm": [
+          35,
+          25,
+          15
+        ]
+      },
+      "mpn": "CURRENT-SENSOR-10A",
+      "package": "assembly",
+      "path": "assets/electronics/sindri-reference/current-sensor-10a/1.0.0",
+      "ref": "sindri-reference.current-sensor-10a@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "sindri-reference.panel-pushbutton",
+      "capabilities": {
+        "interfaces": [
+          "dry-contact"
+        ]
+      },
+      "category": "pushbutton",
+      "lifecycle": "unknown",
+      "manufacturer": "Sindri Reference",
+      "mechanical": {
+        "envelope_mm": [
+          22,
+          22,
+          35
+        ]
+      },
+      "mpn": "PANEL-PUSHBUTTON",
+      "package": "panel-mount",
+      "path": "assets/electronics/sindri-reference/panel-pushbutton/1.0.0",
+      "ref": "sindri-reference.panel-pushbutton@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "st.stm32c011f6p6",
+      "capabilities": {
+        "flash_kb": 32,
+        "interfaces": [
+          "i2c",
+          "spi",
+          "usart",
+          "crc",
+          "watchdog"
+        ],
+        "supply_voltage_max_v": 3.6
+      },
+      "category": "microcontroller",
+      "lifecycle": "active",
+      "manufacturer": "STMicroelectronics",
+      "mechanical": {
+        "envelope_mm": [
+          6.5,
+          6.4,
+          1.2
+        ]
+      },
+      "mpn": "STM32C011F6P6",
+      "package": "TSSOP-20",
+      "path": "assets/electronics/st/stm32c011f6p6/1.0.0",
+      "ref": "st.stm32c011f6p6@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "st.stm32c011f6p6",
+      "capabilities": {
+        "flash_kb": 32,
+        "interfaces": [
+          "i2c",
+          "spi",
+          "usart",
+          "crc",
+          "watchdog"
+        ],
+        "supply_voltage_max_v": 3.6
+      },
+      "category": "microcontroller",
+      "lifecycle": "active",
+      "manufacturer": "STMicroelectronics",
+      "mechanical": {
+        "envelope_mm": [
+          6.5,
+          6.4,
+          1.2
+        ]
+      },
+      "mpn": "STM32C011F6P6",
+      "package": "TSSOP-20",
+      "path": "assets/electronics/st/stm32c011f6p6/1.0.1",
+      "ref": "st.stm32c011f6p6@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "st.stm32g474ret6",
+      "capabilities": {
+        "interfaces": [
+          "gpio",
+          "adc",
+          "i2c",
+          "spi",
+          "uart",
+          "can-fd"
+        ],
+        "temperature_max_c": 85,
+        "temperature_min_c": -40,
+        "voltage_v": 3.6
+      },
+      "category": "microcontroller",
+      "lifecycle": "active",
+      "manufacturer": "STMicroelectronics",
+      "mechanical": {
+        "envelope_mm": [
+          12,
+          12,
+          1.6
+        ]
+      },
+      "mpn": "STM32G474RET6",
+      "package": "LQFP-64",
+      "path": "assets/electronics/st/stm32g474ret6/1.0.0",
+      "ref": "st.stm32g474ret6@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "st.stm32g474ret6",
+      "capabilities": {
+        "interfaces": [
+          "gpio",
+          "adc",
+          "i2c",
+          "spi",
+          "uart",
+          "can-fd"
+        ],
+        "temperature_max_c": 85,
+        "temperature_min_c": -40,
+        "voltage_v": 3.6
+      },
+      "category": "microcontroller",
+      "lifecycle": "active",
+      "manufacturer": "STMicroelectronics",
+      "mechanical": {
+        "envelope_mm": [
+          12,
+          12,
+          1.6
+        ]
+      },
+      "mpn": "STM32G474RET6",
+      "package": "LQFP-64",
+      "path": "assets/electronics/st/stm32g474ret6/1.0.1",
+      "ref": "st.stm32g474ret6@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "stepperonline.23hs45-4204d-e1000",
+      "capabilities": {
+        "current_a": 4.2,
+        "holding_torque_nm": 3.0,
+        "interfaces": [
+          "motor-4wire",
+          "incremental-encoder"
+        ]
+      },
+      "category": "closed-loop-stepper",
+      "lifecycle": "active",
+      "manufacturer": "StepperOnline",
+      "mechanical": {
+        "envelope_mm": [
+          57,
+          57,
+          138
+        ]
+      },
+      "mpn": "23HS45-4204D-E1000",
+      "package": "assembly",
+      "path": "assets/electronics/stepperonline/23hs45-4204d-e1000/1.0.0",
+      "ref": "stepperonline.23hs45-4204d-e1000@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "stepperonline.23hs45-4204d-e1000",
+      "capabilities": {
+        "current_a": 4.2,
+        "holding_torque_nm": 3.0,
+        "interfaces": [
+          "motor-4wire",
+          "incremental-encoder"
+        ]
+      },
+      "category": "closed-loop-stepper",
+      "lifecycle": "active",
+      "manufacturer": "StepperOnline",
+      "mechanical": {
+        "envelope_mm": [
+          57,
+          57,
+          138
+        ]
+      },
+      "mpn": "23HS45-4204D-E1000",
+      "package": "assembly",
+      "path": "assets/electronics/stepperonline/23hs45-4204d-e1000/1.0.1",
+      "ref": "stepperonline.23hs45-4204d-e1000@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "tdk.icm-42688-p",
+      "capabilities": {
+        "axis_count": 6,
+        "interfaces": [
+          "i2c",
+          "spi",
+          "interrupt"
+        ]
+      },
+      "category": "six-axis-imu",
+      "lifecycle": "active",
+      "manufacturer": "TDK InvenSense",
+      "mechanical": {
+        "envelope_mm": [
+          3,
+          2.5,
+          0.91
+        ]
+      },
+      "mpn": "ICM-42688-P",
+      "package": "LGA-14",
+      "path": "assets/electronics/tdk/icm-42688-p/1.0.0",
+      "ref": "tdk.icm-42688-p@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "tdk.icm-42688-p",
+      "capabilities": {
+        "axis_count": 6,
+        "interfaces": [
+          "i2c",
+          "spi",
+          "interrupt"
+        ]
+      },
+      "category": "six-axis-imu",
+      "lifecycle": "active",
+      "manufacturer": "TDK InvenSense",
+      "mechanical": {
+        "envelope_mm": [
+          3,
+          2.5,
+          0.91
+        ]
+      },
+      "mpn": "ICM-42688-P",
+      "package": "LGA-14",
+      "path": "assets/electronics/tdk/icm-42688-p/1.0.1",
+      "ref": "tdk.icm-42688-p@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "tdk.icm-42688-p",
+      "capabilities": {
+        "axis_count": 6,
+        "interfaces": [
+          "i2c",
+          "spi",
+          "interrupt"
+        ]
+      },
+      "category": "six-axis-imu",
+      "lifecycle": "active",
+      "manufacturer": "TDK InvenSense",
+      "mechanical": {
+        "envelope_mm": [
+          3,
+          2.5,
+          0.91
+        ]
+      },
+      "mpn": "ICM-42688-P",
+      "package": "LGA-14",
+      "path": "assets/electronics/tdk/icm-42688-p/1.0.2",
+      "ref": "tdk.icm-42688-p@1.0.2",
+      "revision": "1.0.2",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "tdk.icm-42688-p",
+      "capabilities": {
+        "axis_count": 6,
+        "interfaces": [
+          "i2c",
+          "spi",
+          "interrupt"
+        ]
+      },
+      "category": "six-axis-imu",
+      "lifecycle": "active",
+      "manufacturer": "TDK InvenSense",
+      "mechanical": {
+        "envelope_mm": [
+          3,
+          2.5,
+          0.91
+        ]
+      },
+      "mpn": "ICM-42688-P",
+      "package": "LGA-14",
+      "path": "assets/electronics/tdk/icm-42688-p/1.0.3",
+      "ref": "tdk.icm-42688-p@1.0.3",
+      "revision": "1.0.3",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "ti.am26c32idr",
+      "capabilities": {
+        "interfaces": [
+          "rs-422"
+        ],
+        "receiver_count": 4,
+        "signaling_rate_mbps": 10,
+        "supply_voltage_v": 5
+      },
+      "category": "differential-line-receiver",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          9.9,
+          6,
+          1.75
+        ]
+      },
+      "mpn": "AM26C32IDR",
+      "package": "SOIC-16",
+      "path": "assets/electronics/ti/am26c32idr/1.0.0",
+      "ref": "ti.am26c32idr@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "ti.am26c32idr",
+      "capabilities": {
+        "interfaces": [
+          "rs-422"
+        ],
+        "receiver_count": 4,
+        "signaling_rate_mbps": 10,
+        "supply_voltage_v": 5
+      },
+      "category": "differential-line-receiver",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          9.9,
+          6,
+          1.75
+        ]
+      },
+      "mpn": "AM26C32IDR",
+      "package": "SOIC-16",
+      "path": "assets/electronics/ti/am26c32idr/1.0.1",
+      "ref": "ti.am26c32idr@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "ti.csd18540q5b",
+      "capabilities": {
+        "current_a": 100,
+        "interfaces": [
+          "power-switch"
+        ],
+        "voltage_v": 60
+      },
+      "category": "n-channel-power-mosfet",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          6,
+          5,
+          1
+        ]
+      },
+      "mpn": "CSD18540Q5B",
+      "package": "SON-8-5x6",
+      "path": "assets/electronics/ti/csd18540q5b/1.0.0",
+      "ref": "ti.csd18540q5b@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "ti.csd18540q5b",
+      "capabilities": {
+        "current_a": 100,
+        "interfaces": [
+          "power-switch"
+        ],
+        "voltage_v": 60
+      },
+      "category": "n-channel-power-mosfet",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          6,
+          5,
+          1
+        ]
+      },
+      "mpn": "CSD18540Q5B",
+      "package": "SON-8-5x6",
+      "path": "assets/electronics/ti/csd18540q5b/1.0.1",
+      "ref": "ti.csd18540q5b@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "ti.lm76002rnpr",
+      "capabilities": {
+        "input_voltage_max_v": 60,
+        "interfaces": [
+          "power"
+        ],
+        "output_current_a": 2.5,
+        "output_voltage_v": 5
+      },
+      "category": "buck-regulator",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          6,
+          4,
+          1
+        ]
+      },
+      "mpn": "LM76002RNPR",
+      "package": "WQFN-30",
+      "path": "assets/electronics/ti/lm76002rnpr/1.0.0",
+      "ref": "ti.lm76002rnpr@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "ti.lm76002rnpr",
+      "capabilities": {
+        "input_voltage_max_v": 60,
+        "interfaces": [
+          "power"
+        ],
+        "output_current_a": 2.5,
+        "output_voltage_v": 5
+      },
+      "category": "buck-regulator",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          6,
+          4,
+          1
+        ]
+      },
+      "mpn": "LM76002RNPR",
+      "package": "WQFN-30",
+      "path": "assets/electronics/ti/lm76002rnpr/1.0.1",
+      "ref": "ti.lm76002rnpr@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "ti.lm76002rnpr",
+      "capabilities": {
+        "input_voltage_max_v": 60,
+        "interfaces": [
+          "power"
+        ],
+        "output_current_a": 2.5,
+        "output_voltage_v": 5
+      },
+      "category": "buck-regulator",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          6,
+          4,
+          1
+        ]
+      },
+      "mpn": "LM76002RNPR",
+      "package": "WQFN-30",
+      "path": "assets/electronics/ti/lm76002rnpr/1.0.2",
+      "ref": "ti.lm76002rnpr@1.0.2",
+      "revision": "1.0.2",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "ti.sn74hcs74dr",
+      "capabilities": {
+        "channels": 2,
+        "interfaces": [
+          "logic"
+        ],
+        "supply_voltage_max_v": 6,
+        "supply_voltage_min_v": 2
+      },
+      "category": "safety-latch-logic",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          8.65,
+          6,
+          1.75
+        ]
+      },
+      "mpn": "SN74HCS74DR",
+      "package": "SOIC-14",
+      "path": "assets/electronics/ti/sn74hcs74dr/1.0.0",
+      "ref": "ti.sn74hcs74dr@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "ti.sn74hcs74dr",
+      "capabilities": {
+        "channels": 2,
+        "interfaces": [
+          "logic"
+        ],
+        "supply_voltage_max_v": 6,
+        "supply_voltage_min_v": 2
+      },
+      "category": "safety-latch-logic",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          8.65,
+          6,
+          1.75
+        ]
+      },
+      "mpn": "SN74HCS74DR",
+      "package": "SOIC-14",
+      "path": "assets/electronics/ti/sn74hcs74dr/1.0.1",
+      "ref": "ti.sn74hcs74dr@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "ti.tlv75533pdbvr",
+      "capabilities": {
+        "input_voltage_max_v": 5.5,
+        "interfaces": [
+          "power"
+        ],
+        "output_current_a": 0.5,
+        "output_voltage_v": 3.3
+      },
+      "category": "ldo-regulator",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          3.05,
+          1.75,
+          1.45
+        ]
+      },
+      "mpn": "TLV75533PDBVR",
+      "package": "SOT-23-5",
+      "path": "assets/electronics/ti/tlv75533pdbvr/1.0.0",
+      "ref": "ti.tlv75533pdbvr@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "orthographic-top",
+      "asset_id": "ti.tlv75533pdbvr",
+      "capabilities": {
+        "input_voltage_max_v": 5.5,
+        "interfaces": [
+          "power"
+        ],
+        "output_current_a": 0.5,
+        "output_voltage_v": 3.3
+      },
+      "category": "ldo-regulator",
+      "lifecycle": "active",
+      "manufacturer": "Texas Instruments",
+      "mechanical": {
+        "envelope_mm": [
+          3.05,
+          1.75,
+          1.45
+        ]
+      },
+      "mpn": "TLV75533PDBVR",
+      "package": "SOT-23-5",
+      "path": "assets/electronics/ti/tlv75533pdbvr/1.0.1",
+      "ref": "ti.tlv75533pdbvr@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "vishay.wsk2512r0100fea",
+      "capabilities": {
+        "interfaces": [
+          "kelvin-sense"
+        ],
+        "power_w": 2,
+        "resistance_ohm": 0.01
+      },
+      "category": "current-sense-resistor",
+      "lifecycle": "active",
+      "manufacturer": "Vishay",
+      "mechanical": {
+        "envelope_mm": [
+          6.35,
+          3.18,
+          0.84
+        ]
+      },
+      "mpn": "WSK2512R0100FEA",
+      "package": "2512-4-terminal",
+      "path": "assets/electronics/vishay/wsk2512r0100fea/1.0.0",
+      "ref": "vishay.wsk2512r0100fea@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "vishay.wsk2512r0100fea",
+      "capabilities": {
+        "interfaces": [
+          "kelvin-sense"
+        ],
+        "power_w": 2,
+        "resistance_ohm": 0.01
+      },
+      "category": "current-sense-resistor",
+      "lifecycle": "active",
+      "manufacturer": "Vishay",
+      "mechanical": {
+        "envelope_mm": [
+          6.35,
+          3.18,
+          0.84
+        ]
+      },
+      "mpn": "WSK2512R0100FEA",
+      "package": "2512-4-terminal",
+      "path": "assets/electronics/vishay/wsk2512r0100fea/1.0.1",
+      "ref": "vishay.wsk2512r0100fea@1.0.1",
+      "revision": "1.0.1",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "waveshare.0.96inch-oled-b",
+      "capabilities": {
+        "interfaces": [
+          "i2c",
+          "spi"
+        ],
+        "resolution_x": 128,
+        "resolution_y": 64,
+        "supply_voltage_max_v": 5,
+        "supply_voltage_min_v": 3.3
+      },
+      "category": "oled-display-module",
+      "lifecycle": "active",
+      "manufacturer": "Waveshare",
+      "mechanical": {
+        "envelope_mm": [
+          27,
+          27,
+          4
+        ]
+      },
+      "mpn": "0.96inch OLED (B)",
+      "package": "module",
+      "path": "assets/electronics/waveshare/0.96inch-oled-b/1.0.0",
+      "ref": "waveshare.0.96inch-oled-b@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "waveshare.10.1inch-hdmi-lcd-b-with-case",
+      "capabilities": {
+        "current_a": 0.75,
+        "display_height_mm": 135.6,
+        "display_width_mm": 216.96,
+        "interfaces": [
+          "hdmi",
+          "usb-touch",
+          "5v-dc"
+        ],
+        "resolution_x": 1280,
+        "resolution_y": 800,
+        "voltage_v": 5
+      },
+      "category": "hdmi-display-module",
+      "lifecycle": "active",
+      "manufacturer": "Waveshare",
+      "mechanical": {
+        "envelope_mm": [
+          271.2,
+          187,
+          19.6
+        ]
+      },
+      "mpn": "10.1inch HDMI LCD (B) (with case)",
+      "package": "cased-display-assembly",
+      "path": "assets/electronics/waveshare/10.1inch-hdmi-lcd-b-with-case/1.0.0",
+      "ref": "waveshare.10.1inch-hdmi-lcd-b-with-case@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    },
+    {
+      "appearance_view": "unspecified",
+      "asset_id": "wokwi.mpu6050-module",
+      "capabilities": {
+        "interfaces": [
+          "i2c"
+        ],
+        "voltage_v": 3.3
+      },
+      "category": "imu",
+      "lifecycle": "active",
+      "manufacturer": "Wokwi",
+      "mechanical": {
+        "envelope_mm": [
+          20,
+          15,
+          3
+        ]
+      },
+      "mpn": "MPU6050-MODULE",
+      "package": "breakout-module",
+      "path": "assets/electronics/wokwi/mpu6050-module/1.0.0",
+      "ref": "wokwi.mpu6050-module@1.0.0",
+      "revision": "1.0.0",
+      "status": "SELECTED_UNVERIFIED"
+    }
+  ],
+  "schema_version": "1.0"
+}

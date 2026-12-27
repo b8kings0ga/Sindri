@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "397964ea9504b2e45413b0d6fd1ccb71c5d907eebf0885dd1a21608bd272ddd0",
+    "height": 188,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 300
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "fdcb25e2c35353532b9e520a9e85d3dc8a00be0e17c5e0df47cb5c1275e58a9c",
+      "page_url": "https://www.vishay.com/en/product/30108/",
+      "redistribution": "local-only",
+      "resource_url": "https://www.vishay.com/images/product-images/pt-large/30108-pt-large.jpg",
+      "retrieved_at": "2026-07-18T15:25:59.810508+00:00",
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "asset_id": "espressif.esp32-wroom-32d",
+  "revision": "1.0.0",
+  "manufacturer": "Espressif Systems",
+  "manufacturer_slug": "espressif",
+  "mpn": "ESP32-WROOM-32D",
+  "mpn_slug": "esp32-wroom-32d",
+  "category": "wifi-ble-module",
+  "package": "ESP32-WROOM-32D",
+  "lifecycle": "nrnd",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "ESP32-WROOM-32D 2.4 GHz Wi-Fi/Bluetooth module with PCB antenna",
+  "capabilities": {"interfaces": ["uart", "wifi", "bluetooth", "gpio"], "input_voltage_max_v": 3.6},
+  "mechanical": {"envelope_mm": [18, 25.5, 3.1]},
+  "source": {
+    "page_url": "https://www.espressif.com/products/modules",
+    "url": "https://www.espressif.com/sites/default/files/modules/ESP32-WROOM-32D%20S_0.png",
+    "type": "manufacturer-product-image",
+    "redistribution": "local-only",
+    "selection": {"subject_match": "exact", "subject_level": "radio-module", "image_role": "product", "view": "orthographic-top", "review": "pixel-inspected"}
+  }
+}

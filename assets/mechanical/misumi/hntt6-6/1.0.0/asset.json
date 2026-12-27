@@ -1,0 +1,61 @@
+{
+  "asset_id": "misumi.hntt6-6",
+  "category": "t-nut",
+  "compatibility": "compatibility.yaml",
+  "description": "MISUMI HNTT6-6 pre-assembly insertion M6 T-slot nut for HFS6 8 mm slots.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 117,
+      "path": "compatibility.yaml",
+      "sha256": "86cce23491ff5d316354ec8b45c0d95077c807c643b477687fe6b6425a64cc75"
+    },
+    {
+      "bytes": 241,
+      "path": "engineering.yaml",
+      "sha256": "8c05608e849eba2284f0e089e38b2d4d9616b5919e6d3fb678bf022b0526714e"
+    },
+    {
+      "bytes": 267,
+      "path": "geometry.yaml",
+      "sha256": "c619fa0eee83ad77a86828720ff60b25c7c5bef0d34f4a527aa78ef1b659aefc"
+    },
+    {
+      "bytes": 34045,
+      "path": "model.step",
+      "sha256": "9f2a28b080e2c5ab88f445c1fbe637c19907fa5b0f5dc736f3b4f61a5e77fb3f"
+    },
+    {
+      "bytes": 142896,
+      "path": "preview.glb",
+      "sha256": "fa0427c53d12aca0700da417c85d1b44a2eaada487bf71aaa3ff0d04e1b73bf3"
+    },
+    {
+      "bytes": 468,
+      "path": "sources.yaml",
+      "sha256": "00d3d55713aceb79965df7dfd6dd24912b16b70a974f634ec60c0d6189454dc3"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "MISUMI",
+  "manufacturer_slug": "misumi",
+  "model": "HNTT6-6",
+  "model_file": "model.step",
+  "model_slug": "hntt6-6",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      16.5,
+      14,
+      5.5
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M6"
+  },
+  "sources": "sources.yaml",
+  "status": "SOURCE_VERIFIED"
+}

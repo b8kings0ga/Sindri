@@ -1,0 +1,27 @@
+{
+  "derived": {
+    "appearance_sha256": "8bee5317340d0542bd002bdf61b85a6712aecadb424775b01802a7a4ba61a799",
+    "height": 728,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 970
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/jpeg",
+      "original_sha256": "074809f735972837a3b00b05aef468e0b95bdcf9a3cf1176a20c7570fbc9229d",
+      "page_url": "https://www.adafruit.com/product/4062",
+      "redistribution": "local-only",
+      "resource_url": "https://cdn-shop.adafruit.com/970x728/4062-02.jpg",
+      "retrieved_at": "2026-07-22T08:14:19.275390+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "development-board",
+        "subject_match": "exact",
+        "view": "isometric-front"
+      },
+      "type": "manufacturer-product-image"
+    }
+  ]
+}

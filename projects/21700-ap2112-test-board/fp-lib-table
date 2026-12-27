@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "AP2112_Bench") (type "KiCad") (uri "${KIPRJMOD}/AP2112_Bench.pretty") (options "") (descr "AP2112 bench prototype footprints")))

@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "f58262f106d59f7c47d3c17cbc1f7225761030bd9845d78e34cda50e8b062d73",
+    "height": 600,
+    "processing": "local-neutral-render",
+    "width": 840
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": null,
+      "redistribution": "project-owned",
+      "resource_url": null,
+      "retrieved_at": "2026-07-18T13:27:44.783925+00:00",
+      "type": "project-generated"
+    }
+  ]
+}

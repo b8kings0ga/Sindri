@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "9ad051d6b437f4a31c9365ba30fe6bd9f581d61028e891b027a8fdc6c273f5d8",
+    "height": 137,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 145
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/webp",
+      "original_sha256": "4b68239b917eb0de4996e34a5746e67c5d727e4fce407800bd1e9a9591c94cf6",
+      "page_url": "https://www.mouser.com/en/ProductDetail/STMicroelectronics/STM32C011F6P6?qs=IPgv5n7u5Qb445hYVpG9pg%3D%3D",
+      "redistribution": "local-only",
+      "resource_url": "https://www.mouser.com/images/stmicroelectronics/images/STM32C0-TSSOP-20_SPL.jpg",
+      "retrieved_at": "2026-07-18T15:30:04.031308+00:00",
+      "type": "authorized-distributor-product-image"
+    }
+  ]
+}

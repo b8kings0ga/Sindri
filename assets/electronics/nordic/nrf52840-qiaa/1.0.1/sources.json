@@ -1,0 +1,26 @@
+{
+  "derived": {
+    "appearance_sha256": "7e73e0c6f82f560f861021b4639764b084794d7a422de58b7021e9f4e45926c2",
+    "height": 700,
+    "processing": "manufacturer-package-data,orthographic-top-render",
+    "width": 900
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": "https://docs-be.nordicsemi.com/bundle/nRF52840_PS_v1.7/raw/resource/enus/nRF52840_PS_v1.7.pdf",
+      "redistribution": "local-only",
+      "resource_url": null,
+      "retrieved_at": "2026-07-22T08:02:59.598971+00:00",
+      "selection": {
+        "image_role": "package",
+        "review": "official-datasheet-cross-check",
+        "subject_match": "exact",
+        "view": "orthographic-top"
+      },
+      "type": "manufacturer-package-data-derived"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "21700-simple-holder",
+  "title": "21700 镂空拼装电池盒",
+  "prompt": "你写帮我做一个电池盒，找你搜到的信息， 做一个尽量简单稳定，并且用公用件的结构",
+  "objective": "生成单节横放 21700 的开放式可打印座，使用常见 M3 黄铜柱、螺丝和独立压簧。",
+  "status": "GENERATED_UNVERIFIED",
+  "assumptions": [
+    "裸平头 21700，标称长度 70–70.8 mm、包皮外径不超过 21.3 mm；实际电池需测量。",
+    "外部充电、保护、保险及供电电路不包含在本项目。",
+    "接线螺丝外露，最终设备必须有绝缘遮罩和线缆固定。"
+  ],
+  "openQuestions": [
+    "实际电池型号、接触面尺寸、弹簧力、实际使用电流及安装位置尚未确认。"
+  ],
+  "viewer": {
+    "designHighlights": [
+      "底部与两侧开窗，保留接触端壁和电池支撑横梁",
+      "每相邻两槽用两片连接板和四套 M3×10 沉头螺丝及螺母连接，中心距44 mm",
+      "机械拼装不决定电气串并联方式；每槽保持独立引线",
+      "装配示意补齐参考电池、触点、压簧和五金；BOM 包含单槽、双槽及 N 槽数量"
+    ]
+  },
+  "tasks": [],
+  "artifacts": [
+    {
+      "id": "holder-assembly-guide",
+      "task": "document-assembly",
+      "module": "agent.product-dossier",
+      "type": "assembly.instructions-markdown",
+      "path": "projects/21700-simple-holder/README.md",
+      "bytes": 6394,
+      "sha256": "b4ea05a6cc0814234b150c4e9868f01e64169e7d7e713f63cf76569ccad3bf20",
+      "recordedAt": "2026-11-11T03:16:21.660976+00:00"
+    },
+    {
+      "id": "artifact-0002",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "cad.step",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/model.step",
+      "bytes": 276755,
+      "sha256": "5f37a56ee2d61ebbd3ba56a3653ea0848e50bca5731ae8698b346c1194d97419",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0003",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "mesh.stl",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/model.stl",
+      "bytes": 921884,
+      "sha256": "56ff5b441e9bb606ae1cba3a44df1ad2ed08400bca65b7f108e7419a556fd00a",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0004",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "mesh.3mf",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/model.3mf",
+      "bytes": 216409,
+      "sha256": "611b577009763c0e58470d179738b299fb887bfdc8b628266d4d68e7c417e4cd",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0005",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "preview.glb",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/model.glb",
+      "bytes": 596972,
+      "sha256": "1dd498222970666c9e5e379a05fab70061191aaaead583659f2d729baadbc2f8",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0006",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "topology.cad_glb",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/.model.step.glb",
+      "bytes": 716252,
+      "sha256": "86f46d07ed12aea324130ceb3f4aef7992afd8ba0ce66e9c305dee17916670ad",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0007",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "manifest.cad",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/cad-manifest.json",
+      "bytes": 6957,
+      "sha256": "bc6d2a484503f720ff9980a7fa43c82e2c7361235a7cb26e6147bbc4dc840f12",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0008",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "inspection.cad",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/inspection.json",
+      "bytes": 7531,
+      "sha256": "3175c9f6253b03251803b82488bea0c763802ef966a942aefa7d2c4a8d630b23",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0009",
+      "task": "build-printing-cad",
+      "module": "engineering.cad",
+      "type": "snapshot.cad_png",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/snapshot.png",
+      "bytes": 370455,
+      "sha256": "00f1daea2448a13ae7bbaa4d3774ffaff37be13f262734d0a98e62c50820f822",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0010",
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "print.3mf",
+      "path": "modules/3d-printing/artifacts/21700-simple-holder/v2/print-kit.3mf",
+      "bytes": 591266,
+      "sha256": "2f34c1bd8cb1bb40cac94fc6df4e228a0358c6e5c5284442fedaca0f8a1da54b",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0011",
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "validation.geometry",
+      "path": "modules/3d-printing/artifacts/21700-simple-holder/v2/validation.json",
+      "bytes": 2077,
+      "sha256": "18fdc30fc741d2a45fd0bcf47343a49edc3078548b4ad4ea3cad7ee451bdab95",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0012",
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "manifest.printed_kit",
+      "path": "modules/3d-printing/artifacts/21700-simple-holder/v2/kit.json",
+      "bytes": 4509,
+      "sha256": "fe9685af80d71af6ecbf4af62a82e51d248a71f0958a7387029ef6c84e4bb44a",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "id": "artifact-0013",
+      "task": "build-printing",
+      "module": "manufacturing.3d-printing",
+      "type": "preview.glb",
+      "path": "modules/3d-printing/artifacts/21700-simple-holder/v2/preview.glb",
+      "bytes": 596972,
+      "sha256": "1dd498222970666c9e5e379a05fab70061191aaaead583659f2d729baadbc2f8",
+      "recordedAt": "2026-11-11T03:29:27.869Z"
+    },
+    {
+      "task": "review-two-slot-assembly",
+      "module": "engineering.cad",
+      "type": "preview.assembly_glb",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2-two-slot/model.glb",
+      "bytes": 597100,
+      "sha256": "6c9244f52e81d0931fd1711cb63c5d3dd6901a893fc88128d645c5626fd627f7"
+    },
+    {
+      "task": "review-two-slot-assembly",
+      "module": "engineering.cad",
+      "type": "snapshot.assembly_png",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2-two-slot/snapshot.png",
+      "bytes": 455682,
+      "sha256": "4a558f8209a7e73f09b0f5c8b2eac6068217db12858677866952bc9dc97fff61"
+    },
+    {
+      "task": "review-two-slot-assembly",
+      "module": "engineering.cad",
+      "type": "cad.assembly_step",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2-two-slot/model.step",
+      "bytes": 278259,
+      "sha256": "e94e41d6aff0fe375e711c85d7a4cb3678459b4f3a9277a6197751ef52805248"
+    },
+    {
+      "id": "holder-bom",
+      "task": "installed-assembly-and-bom",
+      "module": "agent.product-dossier",
+      "type": "bom.specification-markdown",
+      "path": "projects/21700-simple-holder/BOM.md",
+      "bytes": 2629,
+      "sha256": "f3d5b9942c0cdc42a32d2ee44045f67429680a7585f06355e17c7324e7ada470",
+      "recordedAt": "2026-11-11T03:36:19.211153+00:00"
+    },
+    {
+      "id": "installed-effect",
+      "task": "installed-assembly-and-bom",
+      "module": "engineering.cad",
+      "type": "snapshot.installed_png",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2-installed/snapshot.png",
+      "bytes": 613217,
+      "sha256": "303943d7efb6af805e80454c5bdd75b110b83f592e709f5af096ee9781c2dc14",
+      "recordedAt": "2026-11-11T03:36:19.212146+00:00"
+    },
+    {
+      "id": "installed-step",
+      "task": "installed-assembly-and-bom",
+      "module": "engineering.cad",
+      "type": "cad.installed_step",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2-installed/model.step",
+      "bytes": 811286,
+      "sha256": "d12a95d4f609863da4169bb57b74674b49f9c22e9fb27bf55ff7a62a8d85e069",
+      "recordedAt": "2026-11-11T03:36:19.212589+00:00"
+    },
+    {
+      "id": "installed-glb",
+      "task": "installed-assembly-and-bom",
+      "module": "engineering.cad",
+      "type": "preview.installed_glb",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2-installed/model.glb",
+      "bytes": 32837516,
+      "sha256": "bff67505f647994ddddb53daa986273369342f22479f022e571bdd63d9db18d4",
+      "recordedAt": "2026-11-11T03:36:19.238218+00:00"
+    }
+  ],
+  "generation": {
+    "status": "generated",
+    "revision": 2,
+    "plannedAt": "2026-11-11T03:29:27.869Z",
+    "generatedAt": "2026-11-11T03:29:27.869Z",
+    "recipe": "projects/21700-simple-holder/generate.json",
+    "steps": [
+      {
+        "id": "printing-cad",
+        "module": "engineering.cad",
+        "command": "generate",
+        "dependsOn": []
+      },
+      {
+        "id": "printing",
+        "module": "manufacturing.3d-printing",
+        "command": "package",
+        "dependsOn": [
+          "printing-cad"
+        ]
+      }
+    ],
+    "outputs": 12
+  },
+  "updatedAt": "2026-11-11T03:29:27.869Z"
+}

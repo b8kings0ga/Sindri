@@ -1,0 +1,36 @@
+{
+  "derived": {
+    "appearance_sha256": "d4b1cf73009762ae82995dbbbe4aff2f4110e814ec1fefe001d5d70af2d72bb8",
+    "height": 104,
+    "processing": "exif-orient,edge-crop,thumbnail",
+    "width": 76
+  },
+  "derived_views": {
+    "primary": {
+      "appearance_sha256": "d4b1cf73009762ae82995dbbbe4aff2f4110e814ec1fefe001d5d70af2d72bb8",
+      "height": 104,
+      "processing": "exif-orient,edge-crop,thumbnail",
+      "width": 76
+    }
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "image/png",
+      "original_sha256": "a4c9689082f47a7e76e0a16a2fc8cf7750bf51d1cf93ed23ff62e0a97866235c",
+      "page_url": "https://www.espressif.com/products/modules",
+      "redistribution": "local-only",
+      "resource_url": "https://www.espressif.com/sites/default/files/modules/ESP32-WROOM-32D%20S_0.png",
+      "retrieved_at": "2026-11-10T11:24:41.792157+00:00",
+      "selection": {
+        "image_role": "product",
+        "review": "pixel-inspected",
+        "subject_level": "radio-module",
+        "subject_match": "exact",
+        "view": "orthographic-top"
+      },
+      "type": "manufacturer-product-image",
+      "view_name": "primary"
+    }
+  ]
+}

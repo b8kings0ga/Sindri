@@ -1,0 +1,50 @@
+{
+  "asset_id": "raspberry-pi.rp2040",
+  "revision": "1.0.1",
+  "manufacturer": "Raspberry Pi Ltd",
+  "manufacturer_slug": "raspberry-pi",
+  "mpn": "RP2040",
+  "mpn_slug": "rp2040",
+  "category": "microcontroller",
+  "package": "QFN56-7x7",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "Dual-core Arm Cortex-M0+ microcontroller with programmable I/O",
+  "capabilities": {
+    "interfaces": ["spi", "i2c", "uart", "usb", "pio"],
+    "cpu": "dual-core-arm-cortex-m0-plus"
+  },
+  "mechanical": {
+    "body_mm": [7, 7],
+    "pin_count": 56
+  },
+  "source": {
+    "page_url": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+    "type": "manufacturer-package-data-derived",
+    "redistribution": "local-only",
+    "selection": {
+      "subject_match": "exact",
+      "image_role": "package",
+      "view": "orthographic-top",
+      "review": "official-datasheet-cross-check"
+    }
+  },
+  "render": {
+    "mode": "package-top-view",
+    "view": "orthographic-top",
+    "body_mm": [7, 7],
+    "pin_count": 56,
+    "package_family": "QFN"
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Raspberry Pi Ltd",
+      "url": "https://www.raspberrypi.com/products/rp2040/"
+    }
+  ]
+}

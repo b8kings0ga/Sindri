@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "catalog": "assets/electronics/catalog.json",
+  "part_types": {
+    "board-desk-psu": "mean-well.lrs-350-24@1.0.0",
+    "board-desk-controller": "sindri-custom.standing-desk-controller@1.0.0",
+    "board-desk-driver": "sindri-custom.standing-desk-driver@1.0.0",
+    "board-desk-motor": "stepperonline.23hs45-4204d-e1000@1.0.1",
+    "board-desk-sensor": "sindri-reference.current-sensor-10a@1.0.0",
+    "board-desk-handset": "sindri-custom.standing-desk-handset@1.0.0",
+    "wokwi-mpu6050": "wokwi.mpu6050-module@1.0.0",
+    "wokwi-pushbutton": "sindri-reference.panel-pushbutton@1.0.0"
+  },
+  "instances": {
+    "limit_l_up": "omron.d2vw-01l1a-1m@1.0.2",
+    "limit_l_dn": "omron.d2vw-01l1a-1m@1.0.2",
+    "limit_r_up": "omron.d2vw-01l1a-1m@1.0.2",
+    "limit_r_dn": "omron.d2vw-01l1a-1m@1.0.2",
+    "estop": "schneider.xb4bs84425@1.0.1"
+  },
+  "bom": {
+    "PS1": "mean-well.lrs-350-24@1.0.0",
+    "TVS1-TVS3": "littelfuse.smcj33a@1.0.1",
+    "QRP1": "ti.csd18540q5b@1.0.1",
+    "PCB1": "sindri-custom.standing-desk-controller@1.0.0",
+    "U1": "st.stm32g474ret6@1.0.1",
+    "U2": "ti.lm76002rnpr@1.0.2",
+    "U3": "ti.tlv75533pdbvr@1.0.1",
+    "U4-U5": "ti.am26c32idr@1.0.1",
+    "K1": "ti.sn74hcs74dr@1.0.1",
+    "U6-U7": "analog-devices.tmc5160a-ta@1.0.1",
+    "Q1-Q16": "ti.csd18540q5b@1.0.1",
+    "RSH1-RSH4": "vishay.wsk2512r0100fea@1.0.1",
+    "M1-M2": "stepperonline.23hs45-4204d-e1000@1.0.1",
+    "LS1-LS2": "omron.d2vw-01l1a-1m@1.0.2",
+    "LS3-LS4": "omron.d2vw-01l1a-1m@1.0.2",
+    "CS1-CS2": "allegro.acs724llctr-20ab-t@1.0.1",
+    "IMU1": "tdk.icm-42688-p@1.0.3",
+    "ES1": "schneider.xb4bs84425@1.0.1",
+    "HMI1": "st.stm32c011f6p6@1.0.1",
+    "DISP1": "waveshare.0.96inch-oled-b@1.0.0",
+    "SW1-SW8": "sindri-reference.panel-pushbutton@1.0.0"
+  }
+}

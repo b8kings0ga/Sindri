@@ -1,0 +1,61 @@
+{
+  "asset_id": "sindri-reference.m12-compression-jack",
+  "category": "compression-jack",
+  "compatibility": "compatibility.yaml",
+  "description": "Representative M12 ceiling compression jack with a 100 mm spreader pad.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 194,
+      "path": "geometry.yaml",
+      "sha256": "df82ed31b38e1af5d95f0e4f6520c36764c8847c21df57d913968148e87b781d"
+    },
+    {
+      "bytes": 175,
+      "path": "engineering.yaml",
+      "sha256": "306c79b5921ee2cd24a23e1d2b53186150013d2a39f080009e2c5b078e5f3442"
+    },
+    {
+      "bytes": 87,
+      "path": "compatibility.yaml",
+      "sha256": "418c4f51eaebd1f51384aa0a53aa3b534921f15a65d4095738fa085a409a226f"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 323516,
+      "path": "preview.glb",
+      "sha256": "9dfd74d98548edefbf85605cb82d506046979a6b744363486cad0dbc9c867415"
+    },
+    {
+      "bytes": 17527,
+      "path": "model.step",
+      "sha256": "37e7b7add84cc1356fad0e582c4a089b12ea4a60be622e6e069bf8219b220491"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "M12 Compression Jack",
+  "model_file": "model.step",
+  "model_slug": "m12-compression-jack",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      100,
+      100,
+      88
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M12"
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

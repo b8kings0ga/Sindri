@@ -1,0 +1,10 @@
+{
+  "length_mm": 98,
+  "width_mm": 29,
+  "floor_mm": 3.2,
+  "wall_mm": 3.5,
+  "side_height_mm": 18,
+  "end_height_mm": 21,
+  "contact_axis_z_mm": 13.9,
+  "screw_hole_mm": 3.4
+}

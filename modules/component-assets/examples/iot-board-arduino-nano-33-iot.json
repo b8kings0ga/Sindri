@@ -1,0 +1,74 @@
+{
+  "asset_id": "arduino.nano-33-iot-abx00027",
+  "revision": "1.0.2",
+  "manufacturer": "Arduino",
+  "manufacturer_slug": "arduino",
+  "mpn": "ABX00027",
+  "mpn_slug": "nano-33-iot-abx00027",
+  "category": "development-board",
+  "package": "arduino-nano",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "Arduino Nano 33 IoT board with Wi-Fi, Bluetooth LE and IMU",
+  "capabilities": {
+    "interfaces": ["wifi", "bluetooth-le", "gpio", "spi", "i2c", "uart", "usb"],
+    "subject_level": "development-board",
+    "onboard_sensors": ["imu"]
+  },
+  "mechanical": {
+    "form_factor": "arduino-nano",
+    "header_rows": 2
+  },
+  "source": {
+    "page_url": "https://store.arduino.cc/products/arduino-nano-33-iot",
+    "url": "https://store.arduino.cc/cdn/shop/files/ABX00027_03.front_1200x900.jpg?v=1727098292",
+    "type": "manufacturer-product-image",
+    "redistribution": "local-only",
+    "selection": {
+      "subject_match": "exact",
+      "subject_level": "development-board",
+      "image_role": "product",
+      "view": "orthographic-top",
+      "review": "pixel-inspected"
+    },
+    "additional_views": [
+      {
+        "name": "isometric",
+        "url": "https://store.arduino.cc/cdn/shop/files/ABX00027_01.iso_934x700.jpg?v=1727098291",
+        "type": "manufacturer-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "isometric-front",
+          "review": "pixel-inspected"
+        }
+      },
+      {
+        "name": "bottom",
+        "url": "https://store.arduino.cc/cdn/shop/files/ABX00027_04.back.jpg?crop=center&height=1024&v=1727098291&width=1024",
+        "type": "manufacturer-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "orthographic-bottom",
+          "review": "pixel-inspected"
+        }
+      }
+    ]
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Arduino",
+      "url": "https://store.arduino.cc/products/arduino-nano-33-iot"
+    }
+  ]
+}

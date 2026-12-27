@@ -1,0 +1,66 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "appearances": [
+    {
+      "image_role": "product",
+      "name": "primary",
+      "path": "appearance.webp",
+      "view": "orthographic-top"
+    }
+  ],
+  "asset_id": "espressif.esp32-wroom-32d",
+  "capabilities": {
+    "input_voltage_max_v": 3.6,
+    "interfaces": [
+      "uart",
+      "wifi",
+      "bluetooth",
+      "gpio"
+    ]
+  },
+  "category": "wifi-ble-module",
+  "description": "ESP32-WROOM-32D 2.4 GHz Wi-Fi/Bluetooth module with PCB antenna",
+  "files": [
+    {
+      "bytes": 6328,
+      "path": "appearance.webp",
+      "sha256": "d4b1cf73009762ae82995dbbbe4aff2f4110e814ec1fefe001d5d70af2d72bb8"
+    },
+    {
+      "bytes": 314,
+      "path": "symbol.svg",
+      "sha256": "b3a6bca49faeb9214be474161d45f6096d0dbdd4b182f555c16a9c08a0453c38"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 1175,
+      "path": "sources.json",
+      "sha256": "afe9f46f0ffac7f8cebe5182589751ff3f7d08b110e962fe1b4827ab7ddd3562"
+    }
+  ],
+  "lifecycle": "nrnd",
+  "manufacturer": "Espressif Systems",
+  "manufacturer_slug": "espressif",
+  "mechanical": {
+    "envelope_mm": [
+      18,
+      25.5,
+      3.1
+    ]
+  },
+  "mpn": "ESP32-WROOM-32D",
+  "mpn_slug": "esp32-wroom-32d",
+  "package": "ESP32-WROOM-32D",
+  "pins": "pins.json",
+  "procurement": [],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

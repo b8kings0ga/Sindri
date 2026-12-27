@@ -1,0 +1,11 @@
+schema_version: '1.0'
+density_kg_per_m3: 700
+elastic_modulus_mpa: 8000
+shear_modulus_mpa: 700
+poisson_ratio: 0.3
+allowable_strength_mpa: 20
+cost_cny_per_sheet: 520
+structural_shear: true
+verified: false
+source: Sindri supplier-neutral engineering baseline; verify against purchased supplier
+  evidence.

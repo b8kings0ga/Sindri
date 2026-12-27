@@ -1,0 +1,27 @@
+{
+  "coordinate_status": "SOURCE_EXTRACTED",
+  "electrical_status": "SOURCE_VERIFIED",
+  "pins": [
+    {
+      "name": "VCC",
+      "x": 0,
+      "y": 0.2
+    },
+    {
+      "name": "GND",
+      "x": 0,
+      "y": 0.4
+    },
+    {
+      "name": "SCL",
+      "x": 0,
+      "y": 0.6
+    },
+    {
+      "name": "SDA",
+      "x": 0,
+      "y": 0.8
+    }
+  ],
+  "schema_version": "1.0"
+}

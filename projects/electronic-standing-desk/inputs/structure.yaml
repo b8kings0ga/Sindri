@@ -1,0 +1,200 @@
+schema_version: "1.0"
+metadata:
+  name: Electronic standing desk generic assembly
+  intended_use: Non-human-support indoor adjustable work surface
+  human_support: false
+verified: false
+fem_input: fem.yaml
+variables_file: interfaces.json
+constraints:
+  max_cost_cny: 3500
+  max_mass_kg: 65
+  max_part_count: 80
+objective_order: [estimated_cost_cny, part_count, estimated_mass_kg]
+candidates:
+  - key: reinforced
+    profile_id: reinforced-60x40x3-rail
+    profile_series: Reinforced 60 x 40 x 3 mm steel frame
+    estimated_cost_cny: 2500
+    estimated_mass_kg: 50
+    part_count: 54
+    variables: {rail_profile: reinforced-60x40x3-rail, rail_height_mm: 60, rail_depth_mm: 40}
+    screening: {estimated_deflection_mm: 0.629, connection_utilization: 0.111, failures: []}
+  - key: heavy-duty
+    profile_id: reinforced-80x40x3-rail
+    profile_series: Heavy-duty 80 x 40 x 3 mm steel frame
+    estimated_cost_cny: 2850
+    estimated_mass_kg: 55
+    part_count: 54
+    variables: {rail_profile: reinforced-80x40x3-rail, rail_height_mm: 80, rail_depth_mm: 40}
+    screening: {estimated_deflection_mm: 0.51, connection_utilization: 0.094, failures: []}
+  - key: economy
+    profile_id: light-60x40x2-rail
+    profile_series: Economy 60 x 40 x 2 mm steel frame
+    estimated_cost_cny: 2200
+    estimated_mass_kg: 44
+    part_count: 50
+    variables: {rail_profile: light-60x40x2-rail, rail_height_mm: 60, rail_depth_mm: 40}
+    screening: {estimated_deflection_mm: 5.8, connection_utilization: 1.21, failures: [deflection, member-capacity]}
+components:
+  - id: desktop
+    role: surface
+    profile_id: desktop-panel
+    primitive: box
+    extents: [width_mm, top_thickness_mm, depth_mm]
+    center: [0, "desktop_height_mm - top_thickness_mm / 2", 0]
+    length: width_mm
+    color: surface
+  - id: "{side}-foot"
+    role: base-rail
+    profile_id: fabricated-t-foot
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: [90, 35, foot_length_mm]
+    center: ["sign * column_spacing_mm / 2", 35, 0]
+    length: foot_length_mm
+    color: primary
+  - id: "{side}-column-outer"
+    role: leg
+    profile_id: fabricated-column-stage-1
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: [column_width_mm, 610, column_depth_mm]
+    center: ["sign * column_spacing_mm / 2", 350, 0]
+    length: 610
+    color: primary
+  - id: "{side}-column-inner"
+    role: leg
+    profile_id: fabricated-column-stage-2
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: ["column_width_mm - 10", 600, "column_depth_mm - 10"]
+    center: ["sign * column_spacing_mm / 2", "desktop_height_mm - top_thickness_mm - 300", 0]
+    length: 600
+    color: secondary
+  - id: "{side}-top-support"
+    role: cross-rail
+    profile_id: fabricated-top-support
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: [80, 28, top_support_length_mm]
+    center: ["sign * column_spacing_mm / 2", "desktop_height_mm - top_thickness_mm - 22", 0]
+    length: top_support_length_mm
+    color: primary
+  - id: "{side}-frame-rail"
+    role: top-rail
+    profile_id: "{rail_profile}"
+    repeat: [{side: front, z: 68}, {side: rear, z: -68}]
+    primitive: box
+    extents: [column_spacing_mm, rail_height_mm, rail_depth_mm]
+    center: [0, "desktop_height_mm - top_thickness_mm - 78", z]
+    length: column_spacing_mm
+    color: primary
+  - id: "{side}-upper-bearing-block"
+    role: drive
+    profile_id: machined-bearing-block
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: [80, 32, 72]
+    center: ["sign * column_spacing_mm / 2", "desktop_height_mm - top_thickness_mm - 112", 0]
+    length: 80
+    color: drive
+  - id: "{side}-safety-nut-carrier"
+    role: drive
+    profile_id: metal-working-and-safety-nut-carrier
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: [72, 38, 58]
+    center: ["sign * column_spacing_mm / 2", 625, 0]
+    length: 72
+    color: drive
+  - id: "{side}-tr12x4-leadscrew"
+    role: drive
+    profile_id: tr12x4-leadscrew
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: cylinder
+    radius: "screw_diameter_mm / 2"
+    height: screw_length_mm
+    axis: y
+    center: ["sign * column_spacing_mm / 2", 480, 0]
+    length: screw_length_mm
+    color: drive
+  - id: "{side}-nema23-motor"
+    role: electronics
+    profile_id: nema23-stepper-with-encoder
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: [57, 57, 57]
+    center: ["sign * column_spacing_mm / 2", "desktop_height_mm - top_thickness_mm - 78", 0]
+    length: 57
+    color: electronics
+  - {id: 24v-power-supply, role: electronics, profile_id: 24v-350w-enclosed-psu, primitive: box, extents: [215, 31, 115], center: [-190, "desktop_height_mm - top_thickness_mm - 42", -170], length: 215, color: electronics}
+  - {id: stm32g4-controller, role: electronics, profile_id: custom-stm32g4-control-pcb, primitive: box, extents: [150, 18, 70], center: [105, "desktop_height_mm - top_thickness_mm - 34", 150], length: 150, color: control}
+  - {id: left-tmc5160-driver, role: electronics, profile_id: tmc5160-stepper-driver, primitive: box, extents: [55, 16, 40], center: [25, "desktop_height_mm - top_thickness_mm - 32", 150], length: 55, color: control}
+  - {id: right-tmc5160-driver, role: electronics, profile_id: tmc5160-stepper-driver, primitive: box, extents: [55, 16, 40], center: [85, "desktop_height_mm - top_thickness_mm - 32", 150], length: 55, color: control}
+  - {id: dual-axis-imu, role: electronics, profile_id: imu-anti-collision-sensor, primitive: box, extents: [28, 10, 20], center: [150, "desktop_height_mm - top_thickness_mm - 28", 150], length: 28, color: control}
+  - id: "{side}-upper-limit"
+    role: electronics
+    profile_id: sealed-limit-switch
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: [24, 12, 18]
+    center: ["sign * (column_spacing_mm / 2 - 48)", "desktop_height_mm - top_thickness_mm - 150", 0]
+    length: 24
+    color: control
+  - {id: controller-enclosure, role: printed-part, profile_id: fdm-controller-enclosure, primitive: box, extents: ["controller_pcb_width_mm + 16", controller_shell_height_mm, "controller_pcb_depth_mm + 16"], center: [105, "desktop_height_mm - top_thickness_mm - 52", 150], length: "controller_pcb_width_mm + 16", color: printed}
+  - id: "{side}-motor-cover"
+    role: printed-part
+    profile_id: fdm-vented-motor-cover
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: ["motor_body_width_mm + 16", motor_cover_height_mm, "motor_body_width_mm + 16"]
+    center: ["sign * column_spacing_mm / 2", "desktop_height_mm - top_thickness_mm - 42", 0]
+    length: "motor_body_width_mm + 16"
+    color: printed
+  - {id: handset-enclosure, role: printed-part, profile_id: fdm-handset-enclosure, primitive: box, extents: ["handset_pcb_width_mm + 14", handset_shell_height_mm, "handset_pcb_depth_mm + 14"], center: ["width_mm / 2 - 105", "desktop_height_mm - top_thickness_mm - 25", "depth_mm / 2 - 72"], length: "handset_pcb_width_mm + 14", color: printed}
+  - id: "{side}-limit-bracket"
+    role: printed-part
+    profile_id: fdm-limit-switch-bracket
+    repeat: [{side: left, sign: -1}, {side: right, sign: 1}]
+    primitive: box
+    extents: [limit_bracket_width_mm, limit_bracket_height_mm, limit_bracket_depth_mm]
+    center: ["sign * (column_spacing_mm / 2 - 45)", "desktop_height_mm - top_thickness_mm - 150", 0]
+    length: limit_bracket_width_mm
+    color: printed
+  - {id: cable-guide-set, role: printed-part, profile_id: fdm-cable-guide-clips, primitive: box, extents: [120, cable_clip_depth_mm, cable_clip_width_mm], center: [0, "desktop_height_mm - top_thickness_mm - 32", -235], length: 120, color: printed}
+markers:
+  - {kind: support, id: left-floor, center: ["-column_spacing_mm / 2", 8, 0], radius: 42, height: 8}
+  - {kind: support, id: right-floor, center: ["column_spacing_mm / 2", 8, 0], radius: 42, height: 8}
+  - {kind: load, id: load-left, center: ["-width_mm / 3", "desktop_height_mm + 65", "-depth_mm / 4"], radius: 10, height: 130}
+  - {kind: load, id: load-center, center: [0, "desktop_height_mm + 65", 0], radius: 10, height: 130}
+  - {kind: load, id: load-right, center: ["width_mm / 3", "desktop_height_mm + 65", "depth_mm / 4"], radius: 10, height: 130}
+  - {kind: keepout, id: lift-sweep, center: [0, "(max_height_mm + min_height_mm) / 2", 0], extents: ["width_mm - 160", "max_height_mm - min_height_mm", "depth_mm - 160"]}
+electronics_requirements:
+  - {id: motor-pair, quantity: 2, selection: NEMA23 stepper with encoder, status: SPECIFIED}
+  - {id: motor-driver-pair, quantity: 2, selection: TMC5160-class external-MOSFET driver, status: SPECIFIED}
+  - {id: main-controller, quantity: 1, selection: STM32G4 control board, status: SPECIFIED}
+  - {id: power-supply, quantity: 1, selection: 24 V 350 W enclosed AC/DC supply, status: SPECIFIED}
+  - {id: limit-switches, quantity: 4, selection: sealed snap-action switches, status: SPECIFIED}
+  - {id: anti-collision, quantity: 1, selection: IMU plus dual motor-current sensing, status: SPECIFIED}
+  - {id: handset, quantity: 1, selection: display keypad and child-lock interface, status: SPECIFIED}
+printed_requirements:
+  - {id: motor-cover-pair, quantity: 2, function: motor-coupler finger and cable guard, load_class: non-structural, status: GENERATED, needs: [coupler measurement, thermal test, first-article fit]}
+  - {id: limit-switch-bracket-pair, quantity: 2, function: adjustable sealed limit-switch mount, load_class: control-only, status: GENERATED, needs: [switch trip tolerance, column hole verification, first-article fit]}
+  - {id: controller-enclosure, quantity: 1, function: touch-safe low-voltage electronics enclosure, load_class: non-structural, status: GENERATED, needs: [PCB connector map, thermal test, first-article fit]}
+  - {id: handset-enclosure, quantity: 1, function: four-memory display and keypad housing, load_class: non-structural, status: GENERATED, needs: [display cutout verification, key layout, first-article fit]}
+  - {id: cable-guide-clips, quantity: 6, function: moving-harness bend-radius control, load_class: non-structural, status: GENERATED, needs: [cable diameter verification, bend-radius test, first-article fit]}
+assembly_steps:
+  - {id: fabricate-columns, title: 加工金属两节柱、导向面和 T 型脚，检查平行度与全行程间隙, depends_on: [], member_ids: [left-column-outer, right-column-outer, left-column-inner, right-column-inner]}
+  - {id: install-drive, title: 安装 TR12×4 丝杆、金属安全螺母、上下轴承座与联轴器, depends_on: [fabricate-columns], member_ids: [left-tr12x4-leadscrew, right-tr12x4-leadscrew, left-safety-nut-carrier, right-safety-nut-carrier]}
+  - {id: install-motors, title: 安装双 NEMA23 编码电机并断电检查同轴度与手动转动阻力, depends_on: [install-drive], member_ids: [left-nema23-motor, right-nema23-motor]}
+  - {id: join-frame, title: 连接双横梁、顶托和桌板，校准柱距与对角线, depends_on: [install-motors], member_ids: [front-frame-rail, rear-frame-rail, left-top-support, right-top-support, desktop]}
+  - {id: install-electronics, title: 安装隔离电源、STM32G4 控制器、双驱动、限位与防碰撞传感, depends_on: [join-frame], member_ids: [24v-power-supply, stm32g4-controller, left-tmc5160-driver, right-tmc5160-driver, left-upper-limit, right-upper-limit]}
+  - {id: install-printed-parts, title: 安装已生成的电机罩、限位支架、控制盒、手控器外壳和线缆夹, depends_on: [install-electronics], member_ids: [left-motor-cover, right-motor-cover, left-limit-bracket, right-limit-bracket, controller-enclosure, handset-enclosure, cable-guide-set]}
+  - {id: commission-cold, title: 逐轴低速点动并验证限位、同步误差、急停与失电保持, depends_on: [install-printed-parts], member_ids: []}
+  - {id: validate-loaded, title: 完成防夹、偏载、循环、热、最高位稳定性与证明载荷测试, depends_on: [commission-cold], member_ids: []}
+engineering_notes:
+  - Candidate geometry, metrics and interfaces come entirely from this project specification; the optimizer contains no standing-desk branch.
+  - TR12x4 screw buckling, motor torque-speed margin, guide friction and anti-drop behavior remain calculation and test items.
+  - Load-bearing carriers, bearing blocks, couplers and column joints must be metal; printed parts are non-structural.
+reference_sources: []

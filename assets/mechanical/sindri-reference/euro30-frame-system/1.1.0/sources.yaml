@@ -1,0 +1,14 @@
+schema_version: '1.0'
+sources:
+- type: manufacturer-product-page
+  url: https://us.misumi-ec.com/vona2/detail/110300442340/?HissuCode=HBLFSN6
+  verified: true
+- type: manufacturer-dimensional-drawing
+  url: https://us.misumi-ec.com/pdf/fa/2019/2019_US_2734.pdf
+  verified: true
+limitations:
+- The profile remains the supplier-neutral Euro 3030 reference Asset; verify purchased
+  profile fit against MISUMI HFS6 slot geometry.
+- Geometry is reconstructed from the official dimensional drawing; casting fillets
+  and screw threads are simplified.
+- This package is not a redistributed MISUMI manufacturing CAD file.

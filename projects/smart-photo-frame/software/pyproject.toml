@@ -1,0 +1,28 @@
+[project]
+name = "sindri-photo-frame"
+version = "0.1.0"
+description = "Local-first upload and slideshow runtime for the Sindri smart photo frame"
+requires-python = ">=3.11"
+dependencies = [
+  "aiohttp>=3.11,<4",
+  "Pillow>=11,<13",
+  "pygame-ce>=2.5,<3",
+]
+
+[project.optional-dependencies]
+gpio = ["gpiozero>=2,<3"]
+
+[project.scripts]
+sindri-photo-frame = "sindri_photo_frame.app:main"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "pytest-asyncio>=0.25,<2"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+asyncio_mode = "auto"

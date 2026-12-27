@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "revision": 2,
+  "commands": [
+    {
+      "id": "printing-cad",
+      "module": "engineering.cad",
+      "command": "generate",
+      "args": [
+        "../../projects/21700-simple-holder/inputs/cad-input.json",
+        "--out",
+        "artifacts/21700-simple-holder/v2"
+      ]
+    },
+    {
+      "id": "printing",
+      "module": "manufacturing.3d-printing",
+      "command": "package",
+      "dependsOn": [
+        "printing-cad"
+      ],
+      "args": [
+        "../../projects/21700-simple-holder/inputs/printing.json",
+        "--cad-manifest",
+        "../cad/artifacts/21700-simple-holder/v2/cad-manifest.json",
+        "--out",
+        "artifacts/21700-simple-holder/v2"
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "module": "engineering.cad",
+      "task": "build-printing-cad",
+      "type": "cad.step",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/model.step"
+    },
+    {
+      "module": "engineering.cad",
+      "task": "build-printing-cad",
+      "type": "mesh.stl",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/model.stl"
+    },
+    {
+      "module": "engineering.cad",
+      "task": "build-printing-cad",
+      "type": "mesh.3mf",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/model.3mf"
+    },
+    {
+      "module": "engineering.cad",
+      "task": "build-printing-cad",
+      "type": "preview.glb",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/model.glb"
+    },
+    {
+      "module": "engineering.cad",
+      "task": "build-printing-cad",
+      "type": "topology.cad_glb",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/.model.step.glb"
+    },
+    {
+      "module": "engineering.cad",
+      "task": "build-printing-cad",
+      "type": "manifest.cad",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/cad-manifest.json"
+    },
+    {
+      "module": "engineering.cad",
+      "task": "build-printing-cad",
+      "type": "inspection.cad",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/inspection.json"
+    },
+    {
+      "module": "engineering.cad",
+      "task": "build-printing-cad",
+      "type": "snapshot.cad_png",
+      "path": "modules/cad/artifacts/21700-simple-holder/v2/snapshot.png"
+    },
+    {
+      "module": "manufacturing.3d-printing",
+      "task": "build-printing",
+      "type": "print.3mf",
+      "path": "modules/3d-printing/artifacts/21700-simple-holder/v2/print-kit.3mf"
+    },
+    {
+      "module": "manufacturing.3d-printing",
+      "task": "build-printing",
+      "type": "validation.geometry",
+      "path": "modules/3d-printing/artifacts/21700-simple-holder/v2/validation.json"
+    },
+    {
+      "module": "manufacturing.3d-printing",
+      "task": "build-printing",
+      "type": "manifest.printed_kit",
+      "path": "modules/3d-printing/artifacts/21700-simple-holder/v2/kit.json"
+    },
+    {
+      "module": "manufacturing.3d-printing",
+      "task": "build-printing",
+      "type": "preview.glb",
+      "path": "modules/3d-printing/artifacts/21700-simple-holder/v2/preview.glb"
+    }
+  ]
+}

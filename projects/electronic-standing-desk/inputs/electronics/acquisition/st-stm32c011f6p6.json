@@ -1,0 +1,12 @@
+{
+  "asset_id": "st.stm32c011f6p6", "revision": "1.0.0",
+  "manufacturer": "STMicroelectronics", "manufacturer_slug": "st",
+  "mpn": "STM32C011F6P6", "mpn_slug": "stm32c011f6p6",
+  "category": "microcontroller", "package": "TSSOP-20", "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED", "description": "48 MHz Cortex-M0+ low-power handset microcontroller",
+  "capabilities": {"interfaces": ["i2c", "spi", "usart", "crc", "watchdog"], "supply_voltage_max_v": 3.6, "flash_kb": 32},
+  "mechanical": {"envelope_mm": [6.5, 6.4, 1.2]},
+  "source": {"url": "https://www.mouser.com/images/stmicroelectronics/images/STM32C0-TSSOP-20_SPL.jpg", "page_url": "https://www.mouser.com/en/ProductDetail/STMicroelectronics/STM32C011F6P6?qs=IPgv5n7u5Qb445hYVpG9pg%3D%3D", "type": "authorized-distributor-product-image", "redistribution": "local-only"},
+  "pin_map": {"coordinate_status": "VISUAL_SUGGESTION", "electrical_status": "UNVERIFIED", "pins": []},
+  "procurement": [{"supplier": "STMicroelectronics", "url": "https://www.st.com/en/microcontrollers-microprocessors/stm32c011f6.html"}]
+}

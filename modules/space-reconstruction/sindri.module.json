@@ -1,0 +1,45 @@
+{
+  "$schema": "../../schemas/module.schema.json",
+  "id": "engineering.space-reconstruction",
+  "name": "Space Reconstruction",
+  "version": "0.1.0",
+  "description": "Validate immutable iPad LiDAR captures and derive confirmed parametric site constraints for product design.",
+  "inputs": [
+    "capture.rgb_video",
+    "capture.depth_frames",
+    "capture.camera_calibration",
+    "capture.camera_poses",
+    "capture.scene_mesh",
+    "capture.plane_anchors",
+    "site.human_confirmations"
+  ],
+  "artifacts": [
+    "space.site_yaml",
+    "model.site_glb",
+    "coverage.site_json",
+    "validation.site_json",
+    "evidence.site_index"
+  ],
+  "commands": {
+    "validate-capture": {
+      "argv": ["uv", "run", "sindri-space", "validate-capture"],
+      "cwd": ".",
+      "effect": "read"
+    },
+    "reconstruct": {
+      "argv": ["uv", "run", "sindri-space", "reconstruct"],
+      "cwd": ".",
+      "effect": "artifacts"
+    },
+    "test": {
+      "argv": ["uv", "run", "pytest"],
+      "cwd": ".",
+      "effect": "artifacts"
+    }
+  },
+  "safety": {
+    "physicalSideEffect": false,
+    "humanApprovalRequired": false,
+    "approvalBinding": []
+  }
+}

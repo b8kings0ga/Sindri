@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "preset_id": "sindri.furniture.euro30-birch-cost-first",
+  "revision": "1.0.0",
+  "name": "Euro 3030 + birch marine plywood, cost first",
+  "description": "Agent-owned furniture design policy preferring locked local Assets, Euro 3030 slot-8 framing, 18 mm birch marine plywood, lowest cost and ESP32 control.",
+  "status": "GENERATED_UNVERIFIED",
+  "policy": "policy.yaml",
+  "files": [
+    {
+      "path": "policy.yaml",
+      "bytes": 1745,
+      "sha256": "38b6692b2832e9343d45577fc00405784719548be07524d4f2c7d0636613951f"
+    }
+  ],
+  "search": {
+    "product_families": ["furniture", "cabinet", "workbench", "equipment-rack", "enclosure"],
+    "frame_series": "3030",
+    "panel_material": "birch-marine-plywood",
+    "controller_preference": "ESP32",
+    "objective": "cost"
+  }
+}

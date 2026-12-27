@@ -1,0 +1,61 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "allegro.acs724llctr-20ab-t",
+  "capabilities": {
+    "bandwidth_khz": 120,
+    "current_a": 20,
+    "interfaces": [
+      "analog"
+    ],
+    "supply_voltage_v": 5
+  },
+  "category": "isolated-current-sensor",
+  "description": "Isolated bidirectional 20 A Hall-effect current sensor",
+  "files": [
+    {
+      "bytes": 25188,
+      "path": "appearance.webp",
+      "sha256": "d5c4a2eded792197f216ebdda09e8c361e817c0112f29d4c09eb669166900f4a"
+    },
+    {
+      "bytes": 317,
+      "path": "symbol.svg",
+      "sha256": "8727f45c21842e2d4e27fdb813e64b047d2b856631a58c83bbc6a51e2980a450"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 781,
+      "path": "sources.json",
+      "sha256": "316045a7b71cb1ae0b1fd36a440fa15b427b518d4775ee1f07df9a80990eaa31"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Allegro MicroSystems",
+  "manufacturer_slug": "allegro",
+  "mechanical": {
+    "envelope_mm": [
+      10,
+      7.5,
+      2.5
+    ]
+  },
+  "mpn": "ACS724LLCTR-20AB-T",
+  "mpn_slug": "acs724llctr-20ab-t",
+  "package": "SOIC-8-LC",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Allegro MicroSystems",
+      "url": "https://www.allegromicro.com/en/products/sense/current-sensor-ics/integrated-current-sensors/acs724-5"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

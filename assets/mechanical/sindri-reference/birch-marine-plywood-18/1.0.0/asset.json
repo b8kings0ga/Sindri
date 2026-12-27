@@ -1,0 +1,58 @@
+{
+  "asset_id": "sindri-reference.birch-marine-plywood-18",
+  "category": "panel-stock",
+  "compatibility": "compatibility.yaml",
+  "description": "Supplier-neutral 18 mm birch marine plywood sheet, 1220 x 2440 mm.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 199,
+      "path": "geometry.yaml",
+      "sha256": "2e5f2da43d140e0dbbd9ee8f435e02b1b9249a0e9bfa7c1bce865d2b952c1025"
+    },
+    {
+      "bytes": 303,
+      "path": "engineering.yaml",
+      "sha256": "ddfcc16f178060dcbc94e94a2d4451a2094301994eb7f78988839073cc4f5f71"
+    },
+    {
+      "bytes": 35,
+      "path": "compatibility.yaml",
+      "sha256": "ff2ca8b32155466eea7a156c68352ce1e83c667272b45843a0683bbe2d554e7c"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 1492,
+      "path": "preview.glb",
+      "sha256": "22591365056be3da0218ed5f588ee9bfc1caa459f2dd9d533d26e8c9c6769277"
+    },
+    {
+      "bytes": 18475,
+      "path": "model.step",
+      "sha256": "49e22f015ee5ded882d38be0e6ad1cdbfa8f4da09d2b8adb8b3773b63d3ae920"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Birch Marine Plywood 18 mm",
+  "model_file": "model.step",
+  "model_slug": "birch-marine-plywood-18",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      1220,
+      2440,
+      18
+    ]
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

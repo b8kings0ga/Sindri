@@ -1,0 +1,58 @@
+{
+  "appearance": "appearance.webp",
+  "asset_id": "omron.d2vw-01l1a-1m",
+  "capabilities": {
+    "interfaces": [
+      "normally-closed-contact"
+    ]
+  },
+  "category": "limit-switch",
+  "description": "",
+  "files": [
+    {
+      "bytes": 17428,
+      "path": "appearance.webp",
+      "sha256": "eba1f560240b5f375132e4f2058a7f1e22a53b3fd872d1ac4e5b59bcf1bdbf64"
+    },
+    {
+      "bytes": 312,
+      "path": "symbol.svg",
+      "sha256": "2cc780447f021d74bf7fc8769486e22af1b4a7a25c575124039f85c89438e2d8"
+    },
+    {
+      "bytes": 253,
+      "path": "pins.json",
+      "sha256": "acfd86f17fee22bebca627617ecb8460c2fe7abceb58b4622e9cf3c0e7d95ad7"
+    },
+    {
+      "bytes": 722,
+      "path": "sources.json",
+      "sha256": "11b42821205f4c0d841fed656de911fb31797518f1b960121c4d010c64b52deb"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Omron",
+  "manufacturer_slug": "omron",
+  "mechanical": {
+    "envelope_mm": [
+      27.8,
+      10.3,
+      15.9
+    ]
+  },
+  "mpn": "D2VW-01L1A-1M",
+  "mpn_slug": "d2vw-01l1a-1m",
+  "package": "sealed-lever-switch",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Omron",
+      "url": "https://components.omron.com/sg-en/products/switches/D2VW"
+    }
+  ],
+  "revision": "1.0.1",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

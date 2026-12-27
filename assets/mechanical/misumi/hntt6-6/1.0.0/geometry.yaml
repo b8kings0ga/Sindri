@@ -1,0 +1,16 @@
+schema_version: '1.0'
+kind: t-nut
+units: mm
+visual_fidelity: official-drawing-derived
+parameters:
+  length_mm: 16.5
+  width_mm: 14
+  height_mm: 5.5
+  neck_width_mm: 7.8
+  neck_height_mm: 2
+  thread_diameter_mm: 6
+  thread: M6x1
+  envelope_mm:
+  - 16.5
+  - 14
+  - 5.5

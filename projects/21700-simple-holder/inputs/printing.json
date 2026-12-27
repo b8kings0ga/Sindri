@@ -1,0 +1,35 @@
+{
+  "schema_version": "2.0",
+  "design_id": "21700-simple-holder",
+  "title": "21700 single cell open cradle",
+  "revision": 2,
+  "package": "print-kit.3mf",
+  "printer_envelope_mm": [
+    170,
+    170,
+    170
+  ],
+  "engineering_notes": [
+    "PETG prototype; print flat on the bottom, no supports expected.",
+    "First-article fit, contact resistance, insulation, temperature and cycling must be measured before use.",
+    "Unprotected flat-top 21700 nominal 70 to 70.8 mm long, maximum 21.3 mm diameter; confirm actual cell.",
+    "No rated current; external lithium-ion protection and proper charging required."
+  ],
+  "parts": [
+    {
+      "id": "cradle",
+      "quantity": 1,
+      "interface": "single flat-top 21700 cell with two M3 brass standoffs"
+    },
+    {
+      "id": "link-front",
+      "quantity": 1,
+      "interface": "M3 bridge, 8 mm hole pitch, neighbour at 44 mm centre pitch"
+    },
+    {
+      "id": "link-rear",
+      "quantity": 1,
+      "interface": "M3 bridge, 8 mm hole pitch, neighbour at 44 mm centre pitch"
+    }
+  ]
+}

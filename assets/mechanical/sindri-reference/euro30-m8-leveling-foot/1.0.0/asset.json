@@ -1,0 +1,61 @@
+{
+  "asset_id": "sindri-reference.euro30-m8-leveling-foot",
+  "category": "leveling-foot",
+  "compatibility": "compatibility.yaml",
+  "description": "Representative M8 adjustable leveling foot with load spreader.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 189,
+      "path": "geometry.yaml",
+      "sha256": "457b3bc9092ac5bdda62b140b5b0d65c986ba59af592b8a89d3a0f6fd48204e7"
+    },
+    {
+      "bytes": 175,
+      "path": "engineering.yaml",
+      "sha256": "b4c6971ba6733394dd08ab9c6fa0654e455ce42b086347970224957c7583338b"
+    },
+    {
+      "bytes": 86,
+      "path": "compatibility.yaml",
+      "sha256": "1669520a4a3def599271349d227ee54bcc5026d88b86a4a78cabba485c9b309d"
+    },
+    {
+      "bytes": 201,
+      "path": "sources.yaml",
+      "sha256": "f3f0333231c6de46b49455ee49f9d1df13316b1c041cb0573ee6b669c38305b7"
+    },
+    {
+      "bytes": 323520,
+      "path": "preview.glb",
+      "sha256": "077c71808e7c0afd9714b95d6f3db6b5af9d917f00539c6f46625a40dc60af46"
+    },
+    {
+      "bytes": 17524,
+      "path": "model.step",
+      "sha256": "d42ef5ee2bacdd420ddad0ecee21ce1f1a1f55238bcadf50054a3dfcdeb4ce68"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 M8 Leveling Foot",
+  "model_file": "model.step",
+  "model_slug": "euro30-m8-leveling-foot",
+  "preview": "preview.glb",
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      38,
+      38,
+      51
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M8"
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

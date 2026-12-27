@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "catalog": "assets/electronics/catalog.json",
+  "part_types": {},
+  "instances": {},
+  "bom": {}
+}

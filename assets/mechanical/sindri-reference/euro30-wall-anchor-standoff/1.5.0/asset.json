@@ -1,0 +1,61 @@
+{
+  "asset_id": "sindri-reference.euro30-wall-anchor-standoff",
+  "category": "wall-anchor-plate",
+  "compatibility": "compatibility.yaml",
+  "description": "Supplier-neutral wall support with a visible 50 mm round wall foot, central standoff and U-shaped clamp around a 3030 upright.",
+  "domain": "mechanical",
+  "engineering": "engineering.yaml",
+  "files": [
+    {
+      "bytes": 75,
+      "path": "compatibility.yaml",
+      "sha256": "72781b407eee90b36d061b6e249f68cccb2edd27341be30d8a65203bbcca3284"
+    },
+    {
+      "bytes": 294,
+      "path": "engineering.yaml",
+      "sha256": "b8df9c5d474586947b9eb0b6d138b9df6a4686018dffa7f2ff65b733d5f36c07"
+    },
+    {
+      "bytes": 595,
+      "path": "geometry.yaml",
+      "sha256": "be75b7c4149597eee999d2041b1e321b98789b4b981ccde5c833b283305f3ed8"
+    },
+    {
+      "bytes": 169070,
+      "path": "model.step",
+      "sha256": "9bbc3b1af00a81b98ed69782d0b69e2f4beac8c1ca787965e46d700737b88421"
+    },
+    {
+      "bytes": 300296,
+      "path": "preview.glb",
+      "sha256": "25ff1791372e43dc0bc0cb284ca0b8d173c7e20b6f67fc9dc7a80d70fda8f830"
+    },
+    {
+      "bytes": 508,
+      "path": "sources.yaml",
+      "sha256": "cc24d5657c53f040da1b99e6a4c384b6f1ad1fe3941d855b0ee1f3e20a6a7ddd"
+    }
+  ],
+  "geometry": "geometry.yaml",
+  "manufacturer": "Sindri Reference",
+  "manufacturer_slug": "sindri-reference",
+  "model": "Euro 30 Wall Anchor Standoff",
+  "model_file": "model.step",
+  "model_slug": "euro30-wall-anchor-standoff",
+  "preview": "preview.glb",
+  "revision": "1.5.0",
+  "schema_version": "1.0",
+  "search": {
+    "envelope_mm": [
+      54,
+      50,
+      37
+    ],
+    "series": "3030",
+    "slot_width_mm": 8,
+    "thread": "M6"
+  },
+  "sources": "sources.yaml",
+  "status": "GENERATED_UNVERIFIED"
+}

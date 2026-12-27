@@ -9,6 +9,8 @@ const version = {
   id: "v999_test",
   printValidation: {
     valid: true,
+    artifactIntegrity: true,
+    partLabelGate: true,
     layout_mm: [10, 10, 1],
     safe_area_mm: [170, 170],
     support_strategy: "none",

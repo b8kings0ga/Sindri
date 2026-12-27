@@ -1,0 +1,8 @@
+schema_version: '1.0'
+sources:
+- type: generated-reference
+  retrieved_at: null
+  redistribution: repository
+  verified: false
+limitations:
+- Representative geometry is not supplier manufacturing CAD.

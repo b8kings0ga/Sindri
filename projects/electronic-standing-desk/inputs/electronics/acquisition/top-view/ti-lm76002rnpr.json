@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.2",
+  "source": {"page_url": "https://www.ti.com/product/LM76002/part-details/LM76002RNPR", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [6, 4], "pin_count": 30, "edge_pin_counts": [8, 7, 8, 7], "package_family": "WQFN"}
+}

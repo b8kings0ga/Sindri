@@ -1,0 +1,20 @@
+{
+  "derived": {
+    "appearance_sha256": "725e365e0cd274641e9b97f4a6f0eb30a9c876690afb0cf9613a80d9fa04cc2b",
+    "height": 420,
+    "processing": "local-neutral-render",
+    "width": 640
+  },
+  "schema_version": "1.0",
+  "sources": [
+    {
+      "media_type": "generated",
+      "original_sha256": null,
+      "page_url": "https://www.omc-stepperonline.com/nema-23-closed-loop-stepper-motor-3-0nm-424oz-in-encoder-1000ppr-4000cpr-23hs45-4204d-e1000",
+      "redistribution": "local-only",
+      "resource_url": null,
+      "retrieved_at": "2026-07-18T00:00:00+08:00",
+      "type": "manufacturer-page"
+    }
+  ]
+}

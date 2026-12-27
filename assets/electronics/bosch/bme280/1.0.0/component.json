@@ -1,0 +1,66 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "asset_id": "bosch.bme280",
+  "capabilities": {
+    "interfaces": [
+      "i2c",
+      "spi"
+    ],
+    "measurements": [
+      "humidity",
+      "pressure",
+      "temperature"
+    ]
+  },
+  "category": "environmental-sensor",
+  "description": "Digital humidity, barometric pressure and temperature sensor",
+  "files": [
+    {
+      "bytes": 3234,
+      "path": "appearance.webp",
+      "sha256": "e4cd28f08bb597481705f7a3abcc196df605cbf05848437467325c863fa9a3cf"
+    },
+    {
+      "bytes": 305,
+      "path": "symbol.svg",
+      "sha256": "f9ad4a0d4060b34585cfa354ccc6e15d49870fb950f04978b9f19f9aca87691d"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 820,
+      "path": "sources.json",
+      "sha256": "6a4e392308f0d86c28c44a8a222ac8e17108f10eda958e30587bd084acbc7288"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Bosch Sensortec",
+  "manufacturer_slug": "bosch",
+  "mechanical": {
+    "envelope_mm": [
+      2.5,
+      2.5,
+      0.93
+    ],
+    "pin_count": 8
+  },
+  "mpn": "BME280",
+  "mpn_slug": "bme280",
+  "package": "LGA8-2.5x2.5",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Bosch Sensortec",
+      "url": "https://www.bosch-sensortec.com/products/environmental-sensors/humidity-sensors-bme280/"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

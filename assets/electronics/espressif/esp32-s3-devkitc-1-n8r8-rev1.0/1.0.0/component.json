@@ -1,0 +1,104 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "orthographic-top",
+  "appearances": [
+    {
+      "image_role": "product",
+      "name": "primary",
+      "path": "appearance.webp",
+      "view": "orthographic-top"
+    },
+    {
+      "image_role": "product",
+      "name": "isometric",
+      "path": "appearance-isometric.webp",
+      "view": "isometric-front"
+    },
+    {
+      "image_role": "product",
+      "name": "bottom",
+      "path": "appearance-bottom.webp",
+      "view": "orthographic-bottom"
+    }
+  ],
+  "asset_id": "espressif.esp32-s3-devkitc-1-n8r8-rev1.0",
+  "capabilities": {
+    "buttons": [
+      "reset",
+      "boot"
+    ],
+    "interfaces": [
+      "wifi-4",
+      "bluetooth-le",
+      "gpio",
+      "spi",
+      "i2c",
+      "uart",
+      "usb",
+      "usb-to-uart"
+    ],
+    "pcb_revision": "1.0",
+    "rgb_led_gpio": 48,
+    "subject_level": "development-board"
+  },
+  "category": "development-board",
+  "description": "ESP32-S3-DevKitC-1 initial PCB revision with ESP32-S3-WROOM-1 N8R8 and RGB LED on GPIO48",
+  "files": [
+    {
+      "bytes": 576592,
+      "path": "appearance.webp",
+      "sha256": "f9a6d3acd56586466e52472d0e2c21f44c9f7790b8ae33611c5b8fa02350cb3e"
+    },
+    {
+      "bytes": 469392,
+      "path": "appearance-isometric.webp",
+      "sha256": "d4b15dad21253996cc293709642ffeeb3f80661c3d2c2b25cfac0e50cee2699d"
+    },
+    {
+      "bytes": 541544,
+      "path": "appearance-bottom.webp",
+      "sha256": "bfddea86ff6cafe4bcffe74e6edc764836abad42261ea3faf62c66bae99bfc14"
+    },
+    {
+      "bytes": 329,
+      "path": "symbol.svg",
+      "sha256": "bc1a3ec9b07e8bb19eadeaf45868b4b1e66f7615fd064e88aba11c732ab66b9f"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 3141,
+      "path": "sources.json",
+      "sha256": "31efa239db6aaf6206eb8326274cd27275bb5afd0629fb9f05ce90a0e80f91b6"
+    }
+  ],
+  "lifecycle": "unknown",
+  "manufacturer": "Espressif Systems",
+  "manufacturer_slug": "espressif",
+  "mechanical": {
+    "envelope_mm": [
+      62.74,
+      25.4
+    ],
+    "form_factor": "breadboard-development-board",
+    "header_rows": 2
+  },
+  "mpn": "ESP32-S3-DevKitC-1-N8R8 rev1.0",
+  "mpn_slug": "esp32-s3-devkitc-1-n8r8-rev1.0",
+  "package": "dual-row-dev-board",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Adafruit Industries",
+      "url": "https://www.adafruit.com/product/5336"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

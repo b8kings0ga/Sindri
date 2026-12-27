@@ -1,0 +1,8 @@
+schema_version: '1.0'
+profile_series: '3030'
+slot_width_mm: 8
+thread: M6
+compatible_system: MISUMI HFS6
+requires:
+- misumi.cbm6-12@1.0.0
+- misumi.hntt6-6@1.0.0

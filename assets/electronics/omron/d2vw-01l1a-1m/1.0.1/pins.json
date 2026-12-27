@@ -1,0 +1,17 @@
+{
+  "coordinate_status": "VISUAL_SUGGESTION",
+  "electrical_status": "UNVERIFIED",
+  "pins": [
+    {
+      "name": "COM",
+      "x": 0,
+      "y": 0.35
+    },
+    {
+      "name": "NC",
+      "x": 0,
+      "y": 0.7
+    }
+  ],
+  "schema_version": "1.0"
+}

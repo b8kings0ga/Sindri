@@ -1,0 +1,107 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://sindri.local/schemas/product.schema.json",
+  "title": "Sindri linked product DSL",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "revision", "product", "systems", "interfaces"],
+  "properties": {
+    "$schema": { "type": "string" },
+    "schemaVersion": { "enum": [2, 3] },
+    "revision": { "type": "integer", "minimum": 1 },
+    "product": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["id", "title", "prompt", "objective"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+        "title": { "type": "string", "minLength": 1 },
+        "prompt": { "type": "string", "minLength": 1 },
+        "objective": { "type": "string", "minLength": 1 }
+      }
+    },
+    "variables": {
+      "type": "object",
+      "additionalProperties": { "type": "number" }
+    },
+    "site": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source"],
+      "properties": {
+        "source": { "type": "string", "minLength": 1 }
+      }
+    },
+    "systems": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "properties": {
+        "structure": { "$ref": "#/definitions/system" },
+        "electronics": { "$ref": "#/definitions/system" },
+        "printing": { "$ref": "#/definitions/printingSystem" },
+        "firmware": { "$ref": "#/definitions/system" }
+      }
+    },
+    "interfaces": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+      "additionalProperties": { "$ref": "#/definitions/interface" }
+    }
+  },
+  "definitions": {
+    "system": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "command": { "type": "string", "minLength": 1 },
+        "source": { "type": "string", "minLength": 1 },
+        "spec": { "type": "object" },
+        "assetLock": { "type": "object" }
+      },
+      "anyOf": [
+        { "required": ["source"] },
+        { "required": ["spec"] }
+      ]
+    },
+    "printingSystem": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "command": { "type": "string", "minLength": 1 },
+        "source": { "type": "string", "minLength": 1 },
+        "spec": { "type": "object" },
+        "assetLock": { "type": "object" },
+        "cadSource": { "type": "string", "pattern": "\\.py$" }
+      },
+      "anyOf": [
+        { "required": ["source"] },
+        { "required": ["spec"] }
+      ]
+    },
+    "interface": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["systems", "values"],
+      "properties": {
+        "kind": { "type": "string", "minLength": 1 },
+        "systems": {
+          "type": "array",
+          "minItems": 2,
+          "uniqueItems": true,
+          "items": { "enum": ["structure", "electronics", "printing", "firmware"] }
+        },
+        "values": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "type": "number" }
+        },
+        "notes": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    }
+  }
+}

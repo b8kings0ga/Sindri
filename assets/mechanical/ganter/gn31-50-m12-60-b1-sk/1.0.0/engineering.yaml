@@ -1,0 +1,11 @@
+schema_version: '1.0'
+material:
+  base_plate: AISI 304 stainless steel
+  threaded_stem: AISI 303 stainless steel
+  rubber_pad: black NBR, 80 +/- 5 Shore A
+static_load_n: 20000
+unit_mass_kg: 0
+unit_cost_cny: 0
+verified: true
+source: https://live-katalog.ganternorm.com/pdf/ganter/EN/31.pdf
+application_note: Static rating is for perpendicular load at the base; Sindri's inverted ceiling-compression use remains project engineering responsibility.

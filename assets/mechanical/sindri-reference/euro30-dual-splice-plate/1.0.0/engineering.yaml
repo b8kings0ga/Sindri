@@ -1,0 +1,6 @@
+schema_version: '1.0'
+unit_mass_kg: 0.1
+unit_cost_cny: 15
+verified: false
+source: Sindri supplier-neutral engineering baseline; verify against purchased supplier
+  evidence.

@@ -1,0 +1,6 @@
+schema_version: '1.0'
+material: zinc-plated steel baseline
+unit_mass_kg: 0.32
+unit_cost_cny: 48
+verified: false
+source: Sindri supplier-neutral round wall-foot, central standoff and U-clamp geometry baseline; verify side-slot fasteners, wall substrate and anchor selection before installation.

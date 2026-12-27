@@ -1,0 +1,103 @@
+{
+  "asset_id": "adafruit.feather-nrf52840-express-4062",
+  "revision": "1.0.2",
+  "manufacturer": "Adafruit Industries",
+  "manufacturer_slug": "adafruit",
+  "mpn": "4062",
+  "mpn_slug": "feather-nrf52840-express-4062",
+  "category": "development-board",
+  "package": "adafruit-feather",
+  "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED",
+  "description": "Adafruit Feather nRF52840 Express Bluetooth LE development board",
+  "capabilities": {
+    "interfaces": ["bluetooth-le", "gpio", "spi", "i2c", "uart", "usb", "swd"],
+    "subject_level": "development-board",
+    "battery_charging": true
+  },
+  "mechanical": {
+    "envelope_mm": [51, 23, 7.2],
+    "form_factor": "adafruit-feather",
+    "header_rows": 2
+  },
+  "source": {
+    "page_url": "https://www.adafruit.com/product/4062",
+    "url": "https://cdn-shop.adafruit.com/970x728/4062-03.jpg",
+    "type": "manufacturer-product-image",
+    "redistribution": "local-only",
+    "selection": {
+      "subject_match": "exact",
+      "subject_level": "development-board",
+      "image_role": "product",
+      "view": "orthographic-top",
+      "review": "pixel-inspected",
+      "context": "official-kit-photo-with-loose-headers"
+    },
+    "additional_views": [
+      {
+        "name": "isometric",
+        "url": "https://cdn-shop.adafruit.com/970x728/4062-02.jpg",
+        "type": "manufacturer-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "isometric-front",
+          "review": "pixel-inspected"
+        }
+      },
+      {
+        "name": "connector-front",
+        "url": "https://cdn-shop.adafruit.com/970x728/4062-00.jpg",
+        "type": "manufacturer-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "connector-front",
+          "review": "pixel-inspected"
+        }
+      },
+      {
+        "name": "connector-side",
+        "url": "https://cdn-shop.adafruit.com/970x728/4062-01.jpg",
+        "type": "manufacturer-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "connector-side",
+          "review": "pixel-inspected"
+        }
+      },
+      {
+        "name": "bottom",
+        "url": "https://cdn-shop.adafruit.com/970x728/4062-04.jpg",
+        "type": "manufacturer-product-image",
+        "redistribution": "local-only",
+        "selection": {
+          "subject_match": "exact",
+          "subject_level": "development-board",
+          "image_role": "product",
+          "view": "orthographic-bottom",
+          "review": "pixel-inspected",
+          "context": "official-scale-reference-photo"
+        }
+      }
+    ]
+  },
+  "pin_map": {
+    "coordinate_status": "VISUAL_SUGGESTION",
+    "electrical_status": "UNVERIFIED",
+    "pins": []
+  },
+  "procurement": [
+    {
+      "supplier": "Adafruit Industries",
+      "url": "https://www.adafruit.com/product/4062"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "revision": "1.0.1",
+  "source": {"page_url": "https://www.st.com/en/microcontrollers-microprocessors/stm32c011f6.html", "type": "manufacturer-package-data-derived", "redistribution": "local-only"},
+  "render": {"mode": "package-top-view", "view": "orthographic-top", "body_mm": [6.5, 4.4], "pin_count": 20, "package_family": "TSSOP"}
+}

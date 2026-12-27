@@ -1,0 +1,23 @@
+[Unit]
+Description=Sindri Smart Photo Frame
+After=network-online.target graphical.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=sindri-frame
+Group=sindri-frame
+WorkingDirectory=/opt/sindri-photo-frame
+Environment=SDL_VIDEODRIVER=wayland
+Environment=PYGAME_HIDE_SUPPORT_PROMPT=1
+ExecStart=/opt/sindri-photo-frame/.venv/bin/sindri-photo-frame --display --gpio-pin 17
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/sindri-photo-frame
+
+[Install]
+WantedBy=graphical.target

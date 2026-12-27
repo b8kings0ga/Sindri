@@ -1,0 +1,12 @@
+{
+  "asset_id": "vishay.wsk2512r0100fea", "revision": "1.0.1",
+  "manufacturer": "Vishay", "manufacturer_slug": "vishay",
+  "mpn": "WSK2512R0100FEA", "mpn_slug": "wsk2512r0100fea",
+  "category": "current-sense-resistor", "package": "2512-4-terminal", "lifecycle": "active",
+  "status": "SELECTED_UNVERIFIED", "description": "10 milliohm four-terminal Power Metal Strip current-sense resistor",
+  "capabilities": {"interfaces": ["kelvin-sense"], "resistance_ohm": 0.01, "power_w": 2},
+  "mechanical": {"envelope_mm": [6.35, 3.18, 0.84]},
+  "source": {"url": "https://www.vishay.com/images/product-images/pt-large/30108-pt-large.jpg", "page_url": "https://www.vishay.com/en/product/30108/", "type": "manufacturer-product-image", "redistribution": "local-only"},
+  "pin_map": {"coordinate_status": "VISUAL_SUGGESTION", "electrical_status": "UNVERIFIED", "pins": []},
+  "procurement": [{"supplier": "Vishay", "url": "https://www.vishay.com/en/product/30108/"}]
+}

@@ -1,0 +1,68 @@
+{
+  "appearance": "appearance.webp",
+  "appearance_view": "isometric-front",
+  "asset_id": "espressif.esp32-s3-devkitc-1-v1.1",
+  "capabilities": {
+    "buttons": [
+      "reset",
+      "boot"
+    ],
+    "interfaces": [
+      "wifi-4",
+      "bluetooth-le",
+      "gpio",
+      "spi",
+      "i2c",
+      "uart",
+      "usb",
+      "usb-to-uart"
+    ],
+    "subject_level": "development-board"
+  },
+  "category": "development-board",
+  "description": "Official ESP32-S3 development board with ESP32-S3-WROOM module and dual USB ports",
+  "files": [
+    {
+      "bytes": 286432,
+      "path": "appearance.webp",
+      "sha256": "2699b743325ce0cf4c5827d582c93c3cdfbaa3e40047542fba103f9132aa1a1d"
+    },
+    {
+      "bytes": 322,
+      "path": "symbol.svg",
+      "sha256": "16bdf4b915fec8e0a833f6e611d1f2bfc98654041db8b91374c5658dc86bc2d1"
+    },
+    {
+      "bytes": 125,
+      "path": "pins.json",
+      "sha256": "99540a4c2737470cbf428caa1c796d5b3850d4ca02a131131d4b3478fbee8ced"
+    },
+    {
+      "bytes": 1009,
+      "path": "sources.json",
+      "sha256": "a4a42fefba6219c2e7f6581d7af567a6fcbfd6b3649895c0e803b1c9a51f7bcb"
+    }
+  ],
+  "lifecycle": "active",
+  "manufacturer": "Espressif Systems",
+  "manufacturer_slug": "espressif",
+  "mechanical": {
+    "form_factor": "breadboard-development-board",
+    "header_rows": 2
+  },
+  "mpn": "ESP32-S3-DevKitC-1 v1.1",
+  "mpn_slug": "esp32-s3-devkitc-1-v1.1",
+  "package": "dual-row-dev-board",
+  "pins": "pins.json",
+  "procurement": [
+    {
+      "supplier": "Espressif Systems",
+      "url": "https://www.espressif.com/en/products/devkits/esp32-s3-devkitc-1/overview"
+    }
+  ],
+  "revision": "1.0.0",
+  "schema_version": "1.0",
+  "sources": "sources.json",
+  "status": "SELECTED_UNVERIFIED",
+  "symbol": "symbol.svg"
+}

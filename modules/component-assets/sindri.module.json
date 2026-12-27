@@ -1,0 +1,27 @@
+{
+  "$schema": "../../schemas/module.schema.json",
+  "id": "engineering.component-assets",
+  "name": "Component Assets",
+  "version": "0.1.0",
+  "description": "Search, acquire, validate and version reusable electronic and mechanical assets before product generation.",
+  "inputs": ["component.requirements", "component.source", "component.pin_map", "mechanical.asset_requirements", "mechanical.asset_source", "preset.requirements", "assembly.asset_requirements"],
+  "artifacts": ["catalog.component_assets", "asset.component_package", "catalog.mechanical_assets", "asset.mechanical_package", "catalog.product_presets", "report.asset_coverage"],
+  "commands": {
+    "search": {"argv": ["uv", "run", "python", "asset_tool.py", "search"], "cwd": ".", "effect": "read"},
+    "show": {"argv": ["uv", "run", "python", "asset_tool.py", "show"], "cwd": ".", "effect": "read"},
+    "validate": {"argv": ["uv", "run", "python", "asset_tool.py", "validate"], "cwd": ".", "effect": "read"},
+    "acquire": {"argv": ["uv", "run", "python", "asset_tool.py", "acquire"], "cwd": ".", "effect": "artifacts"},
+    "refresh": {"argv": ["uv", "run", "python", "asset_tool.py", "refresh"], "cwd": ".", "effect": "artifacts"},
+    "calibrate": {"argv": ["uv", "run", "python", "asset_tool.py", "calibrate"], "cwd": ".", "effect": "artifacts"},
+    "compare": {"argv": ["uv", "run", "python", "asset_tool.py", "compare"], "cwd": ".", "effect": "read"},
+    "coverage": {"argv": ["uv", "run", "python", "asset_tool.py", "coverage"], "cwd": ".", "effect": "read"},
+    "parse-page": {"argv": ["uv", "run", "python", "asset_tool.py", "parse-page"], "cwd": ".", "effect": "read"},
+    "provider-search": {"argv": ["uv", "run", "python", "step_parts_provider.py", "search"], "cwd": ".", "effect": "read"},
+    "provider-acquire": {"argv": ["uv", "run", "python", "step_parts_provider.py", "acquire"], "cwd": ".", "effect": "artifacts"},
+    "preset-search": {"argv": ["uv", "run", "python", "asset_tool.py", "preset-search"], "cwd": ".", "effect": "read"},
+    "preset-show": {"argv": ["uv", "run", "python", "asset_tool.py", "preset-show"], "cwd": ".", "effect": "read"},
+    "preset-validate": {"argv": ["uv", "run", "python", "asset_tool.py", "preset-validate"], "cwd": ".", "effect": "read"},
+    "test": {"argv": ["uv", "run", "pytest"], "cwd": ".", "effect": "artifacts"}
+  },
+  "safety": {"physicalSideEffect": false, "humanApprovalRequired": false, "approvalBinding": []}
+}
